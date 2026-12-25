@@ -6,7 +6,7 @@ const hasStable=h=>!!(h.trainer||h.stableContext);
 let PAIR_RESULTS=null;
 async function loadPairResults(){
  try{
-  const response=await fetch(assetURL('pair-results.json','20261220-52week-1'));
+  const response=await fetch(assetURL('pair-results.json','20261226-52week-1'));
   if(!response.ok)throw new Error('pair results');
   const data=await response.json();
   if(data.schemaVersion!==1||data.periodDays!==364||!data.editions)throw new Error('pair results schema');

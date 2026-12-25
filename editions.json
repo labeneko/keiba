@@ -97,6 +97,14 @@
       "coursePath": "2026-12-20/course-data.json",
       "lastStartAt": "2026-12-20T16:25:00+09:00",
       "revision": "independent-odds-v7-20261220"
+    },
+    {
+      "date": "2026-12-26",
+      "dataPath": "2026-12-26/data.json",
+      "auditPath": "2026-12-26/input-audit.json",
+      "coursePath": "2026-12-26/course-data.json",
+      "lastStartAt": "2026-12-26T16:25:00+09:00",
+      "revision": "independent-odds-v7-20261226"
     }
   ]
 }
