@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-12",
+  "declarations": {
+    "races": [
+      {
+        "venue": "nakayama",
+        "race": 1,
+        "horses": 16,
+        "historyRecords": 41,
+        "rawSha256": "6dddee0e329223983a9dbda479dde67f61446fa23f5c58be28d166c84f12a11b"
+      },
+      {
+        "venue": "nakayama",
+        "race": 2,
+        "horses": 16,
+        "historyRecords": 34,
+        "rawSha256": "3837b31628244ffb0c6dcc46486c1d4278b4cde1fb7b2d793a7d235edf0074fd"
+      },
+      {
+        "venue": "nakayama",
+        "race": 3,
+        "horses": 14,
+        "historyRecords": 34,
+        "rawSha256": "7dc265b8e2dbb55bb14c725070fddca8500d3aa64da4c781a6833bded1969b6e"
+      },
+      {
+        "venue": "nakayama",
+        "race": 4,
+        "horses": 18,
+        "historyRecords": 39,
+        "rawSha256": "7b66f595137a450f4930c8493a6a13af7e6d47781463d6d7fe4111ddb3cce7d5"
+      },
+      {
+        "venue": "nakayama",
+        "race": 5,
+        "horses": 16,
+        "historyRecords": 0,
+        "rawSha256": "e2774b5dafd1ab67e18c64c9470fa4b615a4a503803846688ac466a1056a8a5f"
+      },
+      {
+        "venue": "nakayama",
+        "race": 6,
+        "horses": 9,
+        "historyRecords": 0,
+        "rawSha256": "f182cc7b1e75d223cb73404f1e17cfada25f00414961d3ab26a15ca10d2254b5"
+      },
+      {
+        "venue": "nakayama",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 63,
+        "rawSha256": "032f8f2293357f758d12ddaaf41a2e782c5b18928dc06633309fe89587f5c503"
+      },
+      {
+        "venue": "nakayama",
+        "race": 8,
+        "horses": 12,
+        "historyRecords": 48,
+        "rawSha256": "fc0d7992459b0385650924c1007983bd02af3952762817a622f4c49b4eb8ef40"
+      },
+      {
+        "venue": "nakayama",
+        "race": 9,
+        "horses": 10,
+        "historyRecords": 28,
+        "rawSha256": "286bbb71b4fb0f49ee2bbcc1a254c92d5264288bf69430c7a736d74813c8d906"
+      },
+      {
+        "venue": "nakayama",
+        "race": 10,
+        "horses": 14,
+        "historyRecords": 56,
+        "rawSha256": "4e44ba9eeec61aca6f4b0d268ac6bc8a7a15dac3d545b2c7ca151bf1fb6e6d43"
+      },
+      {
+        "venue": "nakayama",
+        "race": 11,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "7f447e278696b510e8f0a47750ecdd5b60371f00775272229427e52f5af6d32f"
+      },
+      {
+        "venue": "nakayama",
+        "race": 12,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "838852cbf43a0b1eee5c1557ac717c7edc977507d68fe3285fe6b26b232d769b"
+      },
+      {
+        "venue": "chukyo",
+        "race": 1,
+        "horses": 14,
+        "historyRecords": 34,
+        "rawSha256": "c71b26f04661eeb60a59422aaeaab7c6dfe7722137a587d5cf6abbdc00eb2dfb"
+      },
+      {
+        "venue": "chukyo",
+        "race": 2,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "2920e0243affc32642c5e42d0f4a24636d319cc49943b0e588e85a1d9eb8e464"
+      },
+      {
+        "venue": "chukyo",
+        "race": 3,
+        "horses": 11,
+        "historyRecords": 44,
+        "rawSha256": "a1920ef070f14e601a69bbc6bf0bb27379dca3d28f3a99b566daf2c3f7c9e480"
+      },
+      {
+        "venue": "chukyo",
+        "race": 4,
+        "horses": 16,
+        "historyRecords": 19,
+        "rawSha256": "1a90a029f38434459c25395cfeaff16e4613ea4064281d1fc78775389b8776e2"
+      },
+      {
+        "venue": "chukyo",
+        "race": 5,
+        "horses": 11,
+        "historyRecords": 0,
+        "rawSha256": "eda3e66c568ef941e76b9f760ffe5c80dd5bbfbf376d3742054055bd44aa7cf7"
+      },
+      {
+        "venue": "chukyo",
+        "race": 6,
+        "horses": 12,
+        "historyRecords": 48,
+        "rawSha256": "4f8b19c3fe1326d60bbc9246e4feaa160f81e07279ed20cf134b6a09bf658429"
+      },
+      {
+        "venue": "chukyo",
+        "race": 7,
+        "horses": 18,
+        "historyRecords": 70,
+        "rawSha256": "6dc5624b2f7456c67d322b4369fda4ed9a1bdc251c795eec9cdfc1d7c02f40f4"
+      },
+      {
+        "venue": "chukyo",
+        "race": 8,
+        "horses": 7,
+        "historyRecords": 14,
+        "rawSha256": "9f8822e4198b17cfed655353aa1360f21338c0dc01bc967abe39fd6994f9cc83"
+      },
+      {
+        "venue": "chukyo",
+        "race": 9,
+        "horses": 12,
+        "historyRecords": 46,
+        "rawSha256": "4c058d23766232a65a6ea8da5a9acf18ce83defe5922975a9e758799e824710b"
+      },
+      {
+        "venue": "chukyo",
+        "race": 10,
+        "horses": 13,
+        "historyRecords": 51,
+        "rawSha256": "ad0e6859944880b62530b6b7116b19305c56921d9b7078dcfd6830467042b776"
+      },
+      {
+        "venue": "chukyo",
+        "race": 11,
+        "horses": 18,
+        "historyRecords": 72,
+        "rawSha256": "d13bde9f516e49b4fb8275ec6096a8f860907d5b7266bdfa27007ad50b5a49e3"
+      },
+      {
+        "venue": "chukyo",
+        "race": 12,
+        "horses": 16,
+        "historyRecords": 63,
+        "rawSha256": "74754d7cbec1275c3827f8aca2bf372cff3e9d5091e8927c8bd3848a1e0f0885"
+      },
+      {
+        "venue": "hanshin",
+        "race": 1,
+        "horses": 14,
+        "historyRecords": 24,
+        "rawSha256": "310e2a51977a108c2192631368d85663ff8dbb39548b3b77120644db47b665ee"
+      },
+      {
+        "venue": "hanshin",
+        "race": 2,
+        "horses": 18,
+        "historyRecords": 28,
+        "rawSha256": "bbb2e1728a49d4b6e37b13e8d640498facd5b849be8dc06194e9f1c54360045e"
+      },
+      {
+        "venue": "hanshin",
+        "race": 3,
+        "horses": 11,
+        "historyRecords": 23,
+        "rawSha256": "92a4557fe91bf1e6e979e543c59c7af3ec8b56ba78192552e7509349d8b51ff5"
+      },
+      {
+        "venue": "hanshin",
+        "race": 4,
+        "horses": 10,
+        "historyRecords": 40,
+        "rawSha256": "7d604a56b42f30cc09a12d8d4fa12abbee8bd77e86d25d10a7dc261308eb6fbf"
+      },
+      {
+        "venue": "hanshin",
+        "race": 5,
+        "horses": 15,
+        "historyRecords": 0,
+        "rawSha256": "92afe872d871cc967936a3960db02d4afa3fae4cc80f97f52289426c09e6dd6f"
+      },
+      {
+        "venue": "hanshin",
+        "race": 6,
+        "horses": 10,
+        "historyRecords": 0,
+        "rawSha256": "ddf754adb297d5a1dd2666584e3a81b86e5d6e03fbf720814791c8cd2cfbc203"
+      },
+      {
+        "venue": "hanshin",
+        "race": 7,
+        "horses": 13,
+        "historyRecords": 49,
+        "rawSha256": "6ba47a591f064d476488a11b45a3defd834d36d4ed35529e85d7247c18418a07"
+      },
+      {
+        "venue": "hanshin",
+        "race": 8,
+        "horses": 11,
+        "historyRecords": 44,
+        "rawSha256": "110bfa89584958631ff6ff03c7aa71abbe5ec34619f6f8d595ddfe8ef64097b7"
+      },
+      {
+        "venue": "hanshin",
+        "race": 9,
+        "horses": 11,
+        "historyRecords": 31,
+        "rawSha256": "9ddaed990bb52577034296b157deb942a35f37c8df351fd3d63afdb7a024e1d4"
+      },
+      {
+        "venue": "hanshin",
+        "race": 10,
+        "horses": 10,
+        "historyRecords": 40,
+        "rawSha256": "e7d0eb25983a0ed8abcd381a824faccf4c9cafcd1e31ed889e78330d0e27b52a"
+      },
+      {
+        "venue": "hanshin",
+        "race": 11,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "2a921677b2fd9c720cea3920c8af821a651bd1a301754f9a4c520c333fd251ca"
+      },
+      {
+        "venue": "hanshin",
+        "race": 12,
+        "horses": 9,
+        "historyRecords": 36,
+        "rawSha256": "bf80c8a2b7fb7542c262c3035060afe4807c1d2a850991a9322946eeefbbb877"
+      }
+    ],
+    "sourcePolicy": "DOM allowlist; odds and current/past popularity nodes never read; 12/12 results not fetched"
+  },
+  "latestCardCheck": {
+    "initialFetchedAt": "2026-12-11T12:25:18+09:00",
+    "latestFetchedAt": "2026-12-11T12:31:34+09:00",
+    "unchangedFacts": true,
+    "racesChecked": 36,
+    "inputChanges": [],
+    "changesInSourceBytes": 0,
+    "trainerRosterUnchanged": true,
+    "cardHashes": {
+      "nakayama": [
+        "3b00571a9ddc5c99f03b932ebae629205e1c9507b882bc1124d1c85c94e901ac",
+        "52b7c7c97ccc14fa7819a925695f9fab6384961668e89f9a8b55efe9dcfe2fbe"
+      ],
+      "hanshin": [
+        "57c59b7adf24f0d3e22d17a1c84875b554b178e81a1ee57c4a34845c8b60bc8a",
+        "a17302ba46070bf33a9d34fc8812ca177a67ffdfafad3723a6df7394408ada5e"
+      ],
+      "chukyo": [
+        "b77c28ac60fb2b7fe326fb2e04a3e7dceed4027b7c7f4a7e8a9f570f24aae7ca",
+        "aded0c99453f727658b515bf613623f24f238aeaca991e1eec8a43bec3fe072b"
+      ]
+    }
+  },
+  "resultsSources": [
+    "https://www.jra.go.jp/datafile/seiseki/report/2025.html",
+    "https://www.jra.go.jp/datafile/seiseki/report/2026.html"
+  ],
+  "snapshot": "12月11日 12:31（日本時間）に取得したJRA出馬表。公式馬場情報は確認できた範囲で掲載し、当日の確定馬場・出走変更は各レースの公式リンクで確認できます。",
+  "statisticsWindow": {
+    "kind": "rolling52Weeks",
+    "start": "2025-12-13",
+    "end": "2026-12-11",
+    "latestHeldAt": "2026-12-06"
+  },
+  "sourcePolicy": "出馬表の許可項目と競走成績の着順・騎手・厩舎から集計。市場オッズ・人気・払戻・投票情報と開催日当日の結果はモデル入力にない。",
+  "historyRecords": 1363,
+  "historyIssues": [],
+  "counts": {
+    "races": 36,
+    "declared": 482,
+    "active": 482
+  },
+  "inputHashes": {
+    "input/chukyo.json": "e24a0ade5aba3f2410e0793c06e2775ef0cd2268f9e9b1ca746b80da77ee4273",
+    "input/current-trainers.json": "68bb0d50464e6b36cbf926cf324588aed668585f14e8c15b5576573114753a1f",
+    "input/edition-config.json": "3e35b05d2ec6c51948eb52160dc913f950b2e26dbeb7544016b854ff5ca7aa88",
+    "input/hanshin.json": "7e81dc3422212d15f4f1c5b6e087fe3332fd55e6f2f7297c737dea9c51ddb24a",
+    "input/horse-demographics.json": "9e4150996509fbba89d02bdd78a34725c892093736674c4c052aa269f98acf61",
+    "input/jockey-annual-courses.json": "c33bab27454caa249300d5a3f47230ab32f1e6ae4ceaf829294abead2c0fecd5",
+    "input/jockey-annual.json": "471afea16791239e7f582e9e60a4cd3db7d5225c8c13a4e3a66aa29f3530a3f4",
+    "input/jockey-history.json": "840d1d9a36b5dbd7a8a9515fe4b6e16d26a7824f0428d6539694e5ed29e11ce2",
+    "input/jockey-recent.json": "535e117cb7f5634e3672ebe442cab79dafbd13ecebdc6d62efbabe3a0b63eeae",
+    "input/nakayama.json": "68647c5dc3667d844a0ca6327a9cc506d0ee16453fae4b2b62c45226cc6029b5",
+    "input/trainer-annual.json": "d9af423cc5350beffe7375dcc3e8372688de749bb8a14ed12dbb3d2502baa049",
+    "input/trainer-enriched-recent.json": "2ddd5c525c8cf80ebb28f5890d68264c7c5591395b1723bd5258c695498c097c",
+    "input/trainer-pair-52w.json": "15d421ecd83262a0ba0f7f03988a8beccb26ea35131d228f26d660401e4e4fdc",
+    "scored/chukyo.json": "35b77dd850063c4577e6e5a9a2ecdff783f21a68aea24a577faa65d7b0b800e0",
+    "scored/hanshin.json": "03b635f386d9e786f7af2ee74837eb548ef355e8f6859dd9907f1bb4780a4c6f",
+    "scored/nakayama.json": "040e2999e3d7331ff9bff6347fd839ce663b374271cec910770c0c667de05da5"
+  },
+  "outputHashes": {
+    "2026-12-12/data.json": "50338de4e0a53f8136996fd631ba0ee986ac1f1aa24e80a4c81bb22eb1b06867",
+    "2026-12-12/course-data.json": "a9422865fe1ee29cff466fd4d2fe4d5bdac308c0eb9b26d8633785ff956e697d",
+    "rolling-52w/2026-12-12.json": "253b7b371da16827f088bf6ca3cefff884c337c9970c09bde921453b31664c3a",
+    "pair-results.json": "faab601c5c95c318cda7b675df451ad71c308054f7aa112e1f50da2292a8edb2"
+  },
+  "modelHashes": {
+    "assemble-edition.py": "17bcd2bb633a13fb0437346e5ff16813d8dacf566e6ba71eb04c2eaafa908170",
+    "jockey_model.py": "94e48fe9cf4d7e4f578800ab80e4861117af22825ac55e302521fecbbbc82af4",
+    "contextual_rider.py": "e3af556b8d789a80171d5c4ae6bdb27a4ac77e45a88770be8da6131ca438efa8",
+    "stable_model.py": "6560f92fac710a099b17e8dfe56d6d1d306e965536912d53ca733b7517fd6cb2",
+    "straight_model.py": "99d331c300d2d1a4f329d2e7d928fc5edd54bdbdbd279c8a5f75cd5af2df10ad",
+    "odds_forecast.py": "4cc9ae75b5c0de33bed40b9432c2ec08fe51d00365d995467f8e8a6e83098c02"
+  },
+  "jraWindow": {
+    "start": "2025-12-13",
+    "end": "2026-12-11",
+    "races": 3462,
+    "starts": 47632,
+    "latestRace": "2026-12-06"
+  },
+  "arithmeticVerification": {
+    "verified": true,
+    "dataSha256": "50338de4e0a53f8136996fd631ba0ee986ac1f1aa24e80a4c81bb22eb1b06867",
+    "races": 36,
+    "registeredRunners": 482,
+    "historyRecords": 1363,
+    "positionRecords": 482,
+    "positionsWithLane": 406,
+    "slotRaceCounts": {
+      "3": 35,
+      "2": 1
+    },
+    "placePartnerCombinations": 39660,
+    "returnRate": 0.8,
+    "rollingPeriod": [
+      "2025-12-13",
+      "2026-12-11"
+    ],
+    "rollingRaceCount": 3462,
+    "rollingStarts": 47632,
+    "individualAndPairRosterCoverage": 482,
+    "archiveFilesUnchanged": 32
+  },
+  "displayVerification": {
+    "passed": true,
+    "rowCount": 482,
+    "pairCount": 482,
+    "trackCount": 482,
+    "nextRaceChecks": 36
+  },
+  "discoveryNote": "出馬表のURLを探した際の検索結果に過去の人気表記が表示された。出馬表の抽出と予想計算は許可項目に限定した。"
+}

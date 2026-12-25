@@ -1,0 +1,886 @@
+{
+  "date": "2026-11-21",
+  "retained": "出馬表の馬名・馬番・枠・性齢・負担重量・騎手・管理厩舎・血統・過去最大4走の許可項目。今回の取消・除外。騎手・厩舎の11月20日までの年間・直近成績。",
+  "excluded": "現在と過去の市場オッズ・人気・投票額・払戻、および11月21日の結果。過去公開版の馬評価・点数・展開文は流用しない。",
+  "files": [
+    {
+      "file": "kyoto.json",
+      "sha256": "31febb72632bea4610b20469f3133fbe3cebbde25350d9e49a12625587d7fbc1",
+      "races": 12,
+      "runners": 164
+    },
+    {
+      "file": "fukushima.json",
+      "sha256": "2b4d5e582bafc1f7a00304b9a6d395fe35d0997094a75e676b8b07883fc4c7d4",
+      "races": 12,
+      "runners": 183
+    }
+  ],
+  "historyRecords": 1070,
+  "declaredHorses": 347,
+  "activeHorses": 345,
+  "withdrawals": [
+    {
+      "venue": "京都",
+      "race": 3,
+      "number": 10,
+      "name": "スパイスオブライフ",
+      "status": "除外"
+    },
+    {
+      "venue": "福島",
+      "race": 11,
+      "number": 5,
+      "name": "フィーリウス",
+      "status": "取消"
+    }
+  ],
+  "raceCount": 24,
+  "factCutoff": "2026-11-20",
+  "researchStartedAt": "2026-11-21T12:48:11+09:00",
+  "browserInspection": "このチャットではローカルブラウザー接続が利用できないため未実施。",
+  "positionPolicy": "過去の最終コーナー通過順と今回の隊列を合わせる。内外は枠・脚質・コース形状に基づく仮説。新馬・不足資料・障害最終接続未確認は配置保留。映像は使用しない。",
+  "missingRiderAnnual": [
+    "M.バルザローナ",
+    "細川智史"
+  ],
+  "verifiedZeroRiderAnnual": [
+    "J.モレイラ"
+  ],
+  "missingTrainerAnnual": [
+    "沖田明子"
+  ],
+  "cardParsingAudit": {
+    "races": [
+      {
+        "venue": "kyoto",
+        "race": 1,
+        "horses": 15,
+        "historyRecords": 31,
+        "rawSha256": "f0cf130fe102c68509614e6fd423ceced2a21c1a89449920580c382e9fbbcdea"
+      },
+      {
+        "venue": "kyoto",
+        "race": 2,
+        "horses": 13,
+        "historyRecords": 21,
+        "rawSha256": "0eb856da418c52f0f5da72d8ab29d2991c074e1940a4e580b352c5a78d8425c0"
+      },
+      {
+        "venue": "kyoto",
+        "race": 3,
+        "horses": 18,
+        "historyRecords": 41,
+        "rawSha256": "b6cf0139d6eb19010efa93c278733a442f089fccbd4929fccf9b2ad6924bff4a"
+      },
+      {
+        "venue": "kyoto",
+        "race": 4,
+        "horses": 12,
+        "historyRecords": 23,
+        "rawSha256": "784cdb145648fe7f1ed8d10f90093e5b875588687d1ac72b3817c889116866e1"
+      },
+      {
+        "venue": "kyoto",
+        "race": 5,
+        "horses": 16,
+        "historyRecords": 0,
+        "rawSha256": "a4c45daab32b876bb8c485d3863aeffdd46421c46073a73fa53323cac98ce880"
+      },
+      {
+        "venue": "kyoto",
+        "race": 6,
+        "horses": 7,
+        "historyRecords": 0,
+        "rawSha256": "6374f97b74ea83ae82535211db9cad971eb380fc087aa359615b33165813b661"
+      },
+      {
+        "venue": "kyoto",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 63,
+        "rawSha256": "34d55453c268e652e5da953603be7e81c938298763ae7ba98d2ebf08ff24fa8e"
+      },
+      {
+        "venue": "kyoto",
+        "race": 8,
+        "horses": 15,
+        "historyRecords": 60,
+        "rawSha256": "ac38de458f4a05c4a3053eaaac6a007f820b48247146239f92785a20ad6388b8"
+      },
+      {
+        "venue": "kyoto",
+        "race": 9,
+        "horses": 8,
+        "historyRecords": 23,
+        "rawSha256": "6a38812573aa75a36e2f0411936ddee0003ebec2ce433149a573b115c55d1541"
+      },
+      {
+        "venue": "kyoto",
+        "race": 10,
+        "horses": 15,
+        "historyRecords": 60,
+        "rawSha256": "42169cce32789eabb3cca168991d1f8670f9f0a9705a84d5b09ab839354def16"
+      },
+      {
+        "venue": "kyoto",
+        "race": 11,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "115125a4d2504803c55acc77a561aadeb45449f7706f189d0ccc0889a3930b2f"
+      },
+      {
+        "venue": "kyoto",
+        "race": 12,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "3fc62ec7a96ecc0bf100e0d1587e5a64c7e23ef70ff910274da949359588666e"
+      },
+      {
+        "venue": "fukushima",
+        "race": 1,
+        "horses": 15,
+        "historyRecords": 33,
+        "rawSha256": "970c292c1eadec0b5683af3c1cfcbb2abf568ae45f1ef196c16bfa5ae58f9cc2"
+      },
+      {
+        "venue": "fukushima",
+        "race": 2,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "ae10757f9dbb26238f8f5fb9f67c349b76431f8f4cae936aaeaac3382a587563"
+      },
+      {
+        "venue": "fukushima",
+        "race": 3,
+        "horses": 15,
+        "historyRecords": 24,
+        "rawSha256": "b8f2b057542097a5b087f21a6a64f9821f31f5f54f8f72a1a0d77ac188f5cfe3"
+      },
+      {
+        "venue": "fukushima",
+        "race": 4,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "010bc4b754fcb79fce66404f9bacaabab84330ddf189bf9c70bccb9ce8f3f300"
+      },
+      {
+        "venue": "fukushima",
+        "race": 5,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "e0ce74d6feb5f7ae2906b93d13abc60794cada851eafba8b0c6d92b3f1321706"
+      },
+      {
+        "venue": "fukushima",
+        "race": 6,
+        "horses": 15,
+        "historyRecords": 59,
+        "rawSha256": "510d31e35ce2894a354168b5fc3240808ed9793212b02791cda940056a9be156"
+      },
+      {
+        "venue": "fukushima",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 32,
+        "rawSha256": "bf5ddec1decb79758438d699ce4a560c0ed37df4f89251bb89a8d10621185507"
+      },
+      {
+        "venue": "fukushima",
+        "race": 8,
+        "horses": 16,
+        "historyRecords": 61,
+        "rawSha256": "4834c3603398cd018923deb01b24eb00ddf44e67a1b6357758e7b0eca2f5991e"
+      },
+      {
+        "venue": "fukushima",
+        "race": 9,
+        "horses": 16,
+        "historyRecords": 63,
+        "rawSha256": "2e9c67e835b9b7222eb7709e051733e3ae46fc689a0957c030c06e64def443c6"
+      },
+      {
+        "venue": "fukushima",
+        "race": 10,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "d72ea483c15655a1a878da79b2c49a2717915050198d4813a3e37b72efd6508a"
+      },
+      {
+        "venue": "fukushima",
+        "race": 11,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "91592d03a6cc9d2778cbb9f089e6feaa83016fdb58970467f4e2eb87d66ef633"
+      },
+      {
+        "venue": "fukushima",
+        "race": 12,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "4cb84ff6dbde98e6a5246af411974606f0ff1de95b62c96f312fdfcfe2218fbd"
+      }
+    ],
+    "sourcePolicy": "DOM allowlist; odds and current/past popularity nodes never read; 11/21 results not fetched"
+  },
+  "annualCoverageAudit": {
+    "cutoff": "2026-11-20",
+    "annualJockeys": 178,
+    "annualTrainers": 228,
+    "jockeySplitVerified": 129,
+    "trainerSplitVerified": 187,
+    "checks": {
+      "annualSum": 406,
+      "rate": 1218,
+      "categorySum": 2212,
+      "categoryStarts": 632,
+      "courseAnnualUpperBound": 2583
+    },
+    "currentRunnerCoverage": {
+      "registeredHorses": 347,
+      "activeHorses": 345,
+      "currentJockeys": 104,
+      "jockeyAnnualVerified": 102,
+      "jockeySplitVerified": 102,
+      "missingJockeys": [
+        "M.バルザローナ",
+        "細川智史"
+      ],
+      "missingJockeySplits": [],
+      "currentTrainers": 160,
+      "trainerAnnualVerified": 159,
+      "trainerSplitVerified": 159,
+      "missingTrainers": [
+        "沖田明子"
+      ],
+      "missingPolicy": "Unobserved annual stays null; no zero imputation."
+    },
+    "inputOddsOrPopularity": false
+  },
+  "recentAnnualDeltaAudit": {
+    "status": "passed",
+    "startCutoff": "2026-11-14",
+    "endCutoff": "2026-11-20",
+    "addedRaceDate": "2026-11-15",
+    "addedRaces": 36,
+    "addedStarts": 504,
+    "checks": {
+      "jockey": {
+        "names": 177,
+        "integerComparisons": 1239
+      },
+      "trainer": {
+        "names": 228,
+        "integerComparisons": 1596
+      }
+    },
+    "method": "Every 11/20 minus 11/14 annual integer count equals independently extracted 11/15 result count, including 4th/5th/unplaced and nonfinishers."
+  },
+  "domAllowlistAudit": {
+    "passed": true,
+    "horses": 347,
+    "active": 345,
+    "historyRecords": 1070,
+    "races": 24,
+    "marketNodeReads": 0,
+    "guardedClasses": [
+      "odds",
+      "odds_line",
+      "pop",
+      "pop_rank"
+    ],
+    "allSexAgeFromCurrentJockeyCell": true,
+    "allHistoryDatesBeforeTarget": true,
+    "withdrawals": [
+      {
+        "venue": "京都",
+        "race": 3,
+        "number": 10,
+        "name": "スパイスオブライフ",
+        "status": "除外"
+      },
+      {
+        "venue": "福島",
+        "race": 11,
+        "number": 5,
+        "name": "フィーリウス",
+        "status": "取消"
+      }
+    ],
+    "declarationTimeOverrides": [
+      {
+        "venue": "京都",
+        "race": 1,
+        "calendarTime": "10:00",
+        "declarationTime": "10:01"
+      },
+      {
+        "venue": "京都",
+        "race": 10,
+        "calendarTime": "15:00",
+        "declarationTime": "15:01"
+      }
+    ],
+    "noSourceMutation": true
+  },
+  "courseAudit": {
+    "date": "2026-11-21",
+    "raceCount": 24,
+    "calendarUrl": "https://own.jra.jp/keiba/calendar2026/2026/11/1121.html",
+    "rails": {
+      "京都": "C",
+      "福島": "B"
+    },
+    "dimensions": {
+      "京都": {
+        "turf-inner": {
+          "straightM": 323.4,
+          "lapM": 1821.1,
+          "widthM": [
+            21,
+            32
+          ],
+          "totalRiseM": 3.1
+        },
+        "turf-outer": {
+          "straightM": 398.7,
+          "lapM": 1932.4,
+          "widthM": [
+            18,
+            32
+          ],
+          "totalRiseM": 4.3
+        },
+        "dirt": {
+          "straightM": 329.1,
+          "lapM": 1607.6,
+          "widthM": [
+            25,
+            25
+          ],
+          "totalRiseM": 3.0
+        }
+      },
+      "福島": {
+        "turf": {
+          "straightM": 297.5,
+          "lapM": 1614.1,
+          "widthM": [
+            22.5,
+            25
+          ],
+          "totalRiseM": 1.9
+        },
+        "dirt": {
+          "straightM": 295.7,
+          "lapM": 1444.6,
+          "widthM": [
+            20,
+            25
+          ],
+          "totalRiseM": 2.1
+        }
+      }
+    },
+    "sources": [
+      {
+        "venue": "京都",
+        "course": "https://www.jra.go.jp/facilities/race/kyoto/course/",
+        "schedule": "https://www.jra.go.jp/keiba/baba/overview/2026_4-5_kyoto.html",
+        "weekly": "https://www.jra.go.jp/keiba/baba/index2.html"
+      },
+      {
+        "venue": "福島",
+        "course": "https://www.jra.go.jp/facilities/race/fukushima/course/",
+        "schedule": "https://www.jra.go.jp/keiba/baba/overview/2026_3_fukushima.html",
+        "weekly": "https://www.jra.go.jp/keiba/baba/index3.html"
+      }
+    ],
+    "checkedAgainstCleanCards": true
+  },
+  "recentAnnualAudit": {
+    "status": "passed",
+    "cutoff": "2026-11-20",
+    "jockeysChecked": 129,
+    "jockeysComparedOrExplicitlyMissing": 131,
+    "trainersChecked": 190,
+    "checks": {
+      "jockeyTotals": 516,
+      "jockeyDisciplineSplits": 504,
+      "trainerTotals": 760,
+      "trainerDisciplineSplits": 1480
+    },
+    "trainersWithUnavailableAnnualSplits": [
+      "小国博行",
+      "山崎裕也",
+      "笹野博司",
+      "荒山勝徳",
+      "飯田弘道"
+    ],
+    "jockeysWithUnavailableAnnualSplits": [
+      "山本政聡",
+      "岡田祥嗣",
+      "渡辺竜也",
+      "石川倭",
+      "野畑凌"
+    ],
+    "zeroRecentJockeysAbsentAnnualTable": [
+      "M.バルザローナ",
+      "細川智史"
+    ],
+    "missingSplitPolicy": "Total counts checked; unavailable profile split remains missing, never zero.",
+    "sourceJockeys": "https://www.jra.go.jp/JRAEN/AP/leading/jockeys",
+    "sourceTrainers": "https://www.jra.go.jp/JRADB/accessK.html"
+  },
+  "modelVersion": "independent-odds-v7",
+  "verification": {
+    "races": 24,
+    "registeredHorses": 347,
+    "activeHorses": 345,
+    "placeSlotRaces": {
+      "3": 23,
+      "2": 1
+    },
+    "placePartnerCombinationsChecked": 31017,
+    "maximumProbabilityError": 6.661338147750939e-16,
+    "minimumPlace": 1.0,
+    "riderNoEvidenceNeutralHorses": 14,
+    "allFactsPreserved": true,
+    "allProbabilityAndOddsChecksPassed": true,
+    "nonFiniteValues": 0,
+    "floatValuesChecked": 48305,
+    "archiveFilesUnchanged": [
+      "dist/data.json",
+      "dist/input-audit.json",
+      "dist/course-data.json",
+      "dist/2026-11-15/data.json",
+      "dist/2026-11-15/input-audit.json",
+      "dist/2026-11-15/course-data.json"
+    ]
+  },
+  "uiVerification": {
+    "missingAnnualHorseChecks": 7,
+    "verifiedZeroHorseChecks": 7,
+    "editions": 3,
+    "raceChecks": 96,
+    "horseChecks": 1368,
+    "sortChecks": 288,
+    "startChecks": 96,
+    "positionChecks": 852,
+    "stableChecks": 852,
+    "scratched": 3,
+    "defaultAt1248": "京都-6",
+    "legacyDate": "2026-11-14",
+    "archiveDateSwitch": true,
+    "latestCourseRails": {
+      "京都": "C",
+      "福島": "B"
+    }
+  },
+  "mapVerification": {
+    "rasterRenderAvailable": false,
+    "totals": {
+      "races": 24,
+      "total": 347,
+      "mapped": 293,
+      "unplaced": 54
+    },
+    "minimumCenterDistance": 11.99106750877503,
+    "markerOuterDiameter": 11.8,
+    "minimumEdgeGap": 0.19106750877502954,
+    "closestPair": {
+      "race": "福島-9",
+      "numbers": [
+        15,
+        16
+      ]
+    },
+    "allMarkersWithinViewBox": true,
+    "noOverlaps": true,
+    "sameColor": true,
+    "noOddsSelection": true,
+    "results": [
+      {
+        "race": "京都-1",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.021064844679923
+      },
+      {
+        "race": "京都-2",
+        "total": 13,
+        "mapped": 13,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.001066619263472
+      },
+      {
+        "race": "京都-3",
+        "total": 18,
+        "mapped": 17,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 11.995403286259263
+      },
+      {
+        "race": "京都-4",
+        "total": 12,
+        "mapped": 12,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.052427141451707
+      },
+      {
+        "race": "京都-5",
+        "total": 16,
+        "mapped": 0,
+        "unplaced": 16,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "京都-6",
+        "total": 7,
+        "mapped": 0,
+        "unplaced": 7,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "京都-7",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 11.999266644257899
+      },
+      {
+        "race": "京都-8",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 11.999266644257899
+      },
+      {
+        "race": "京都-9",
+        "total": 8,
+        "mapped": 8,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.315262887977665
+      },
+      {
+        "race": "京都-10",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.084237667308614
+      },
+      {
+        "race": "京都-11",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.04907050356997
+      },
+      {
+        "race": "京都-12",
+        "total": 13,
+        "mapped": 12,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.010828447696682
+      },
+      {
+        "race": "福島-1",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.000816638879204
+      },
+      {
+        "race": "福島-2",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.030935125749787
+      },
+      {
+        "race": "福島-3",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.060932799746462
+      },
+      {
+        "race": "福島-4",
+        "total": 13,
+        "mapped": 0,
+        "unplaced": 13,
+        "reason": "obstacle",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "福島-5",
+        "total": 13,
+        "mapped": 0,
+        "unplaced": 13,
+        "reason": "obstacle",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "福島-6",
+        "total": 15,
+        "mapped": 14,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.030935125749787
+      },
+      {
+        "race": "福島-7",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.010936682873647
+      },
+      {
+        "race": "福島-8",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.010936682873647
+      },
+      {
+        "race": "福島-9",
+        "total": 16,
+        "mapped": 15,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 11.99106750877503
+      },
+      {
+        "race": "福島-10",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.000816638879234
+      },
+      {
+        "race": "福島-11",
+        "total": 16,
+        "mapped": 15,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.27162988359741
+      },
+      {
+        "race": "福島-12",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.010936682873647
+      }
+    ]
+  },
+  "straightCoverage": {
+    "horses": 347,
+    "acceptedHistoryRuns": 994,
+    "confidenceCounts": {
+      "低": 219,
+      "中": 74,
+      "保留": 54
+    },
+    "mapped": 293,
+    "unplaced": 54,
+    "laneIsHypothesis": true,
+    "videoUsed": false
+  },
+  "inputFileHashes": [
+    {
+      "file": "audit.json",
+      "sha256": "5c089e202eb791469dfb4812c9f5b1466da44d2175f55ef38307bd560dce490a"
+    },
+    {
+      "file": "current-trainers.json",
+      "sha256": "5ac0ccfb13165142e546514ee81559158e4e5985a099cb13efce89914df623c4"
+    },
+    {
+      "file": "edition-config.json",
+      "sha256": "565679cd18d614d4c96b270c551564dfaab1ebbbf18cd0d01b192425b974bb77"
+    },
+    {
+      "file": "fukushima.json",
+      "sha256": "2b4d5e582bafc1f7a00304b9a6d395fe35d0997094a75e676b8b07883fc4c7d4"
+    },
+    {
+      "file": "horse-demographics.json",
+      "sha256": "b9f8bbf84f56c8cf65ab09ab6cce7123b03a2e407b32943bca7f1645bcd8c031"
+    },
+    {
+      "file": "jockey-annual-courses.json",
+      "sha256": "892590a5115ccf0c890a719c6b6ecd912257e4183a6b92274b47814d6ddddc6f"
+    },
+    {
+      "file": "jockey-annual.json",
+      "sha256": "5ef50d73e8b73569ecf69a76787b8d237cc3eda5ffecac43642e4a2728d408d7"
+    },
+    {
+      "file": "jockey-history.json",
+      "sha256": "9f797ad7e7345f54d47bbb2dc3975b545f930b92cb8657e61402a0d6920be48b"
+    },
+    {
+      "file": "jockey-recent.json",
+      "sha256": "e8fc95b99d7226cfe59d13650ed98439c163d1bfc2bde4133c5e3b40c0c19dae"
+    },
+    {
+      "file": "kyoto.json",
+      "sha256": "31febb72632bea4610b20469f3133fbe3cebbde25350d9e49a12625587d7fbc1"
+    },
+    {
+      "file": "trainer-annual.json",
+      "sha256": "e55d9fa2eceac7e863ee2a927f6a51682dfaa9b5ee9488088c22c4c6f9595f29"
+    },
+    {
+      "file": "trainer-enriched-recent.json",
+      "sha256": "ed79f8132ce6e368f9f4172e24e331da5561f9178f573d8588a01c3a7e5fbf15"
+    },
+    {
+      "file": "trainer-recent.json",
+      "sha256": "11dd93c1d1a68e0b5f31cbb061d823c102b7911f36709fc4b88fc140fee8c45b"
+    },
+    {
+      "file": "trainer-rider-pairs.json",
+      "sha256": "64c09dd4db42f99a771d979cb5353d1ce0d688df03a91d2ac711987a91edd26d"
+    }
+  ],
+  "modelFileHashes": [
+    {
+      "file": "assemble-edition.py",
+      "sha256": "2699ce4e41ca884aed17b4da10dec2545389c6f87c130b2790e35ba2fabbeb94"
+    },
+    {
+      "file": "jockey_model.py",
+      "sha256": "658edb043d07a0a5680b2d6e2fedf3937d7c9396bc60d4b7130d3389fdc7ea96"
+    },
+    {
+      "file": "contextual_rider.py",
+      "sha256": "34b7c0b8a5f24a263153ecd4f5ea3a1327d0f435ab05bfc0bf81a12969933b9b"
+    },
+    {
+      "file": "stable_model.py",
+      "sha256": "80a65dd61fb87b625afc78af88dfdf2cdbbf33b17f768f7c0e024d0e36757f3d"
+    },
+    {
+      "file": "straight_model.py",
+      "sha256": "126d6e0e7a117e000910fa9400caaf66f03116d9561685cda5f56164928950c2"
+    },
+    {
+      "file": "odds_forecast.py",
+      "sha256": "4cc9ae75b5c0de33bed40b9432c2ec08fe51d00365d995467f8e8a6e83098c02"
+    }
+  ],
+  "componentVerification": {
+    "status": "passed",
+    "horsesVerified": 347,
+    "counts": {
+      "horsesVerified": 347,
+      "missingAnnualHorseRows": 7,
+      "neutralNoEvidence": 14,
+      "verifiedZeroAnnualHorseRows": 7,
+      "missingTrainerAnnualHorseRows": 1
+    },
+    "maximumStableFactorError": 0.0,
+    "allRatePairsChecked": 15385,
+    "nullEvidenceCases": [
+      {
+        "horse": "キャンディリヒト",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "アメリカンノヴァ",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ティンタアマレラ",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ゾンネシュトラール",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ルージュアルミーラ",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "フランキーバローズ",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ワザオギ",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "ポートデラメール",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ジャスパーレーブ",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "ロードガレリア",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "クルミナーレ",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      },
+      {
+        "horse": "ポッドロゴ",
+        "jockey": "M.バルザローナ",
+        "annualMissing": true
+      },
+      {
+        "horse": "ステイクラッシー",
+        "jockey": "細川智史",
+        "annualMissing": true
+      },
+      {
+        "horse": "ロールザダイス",
+        "jockey": "J.モレイラ",
+        "annualMissing": false
+      }
+    ],
+    "originalRecentInputsAgree": true,
+    "allInputDatesBeforeEdition": true,
+    "horseBaseScoresRecomputed": true,
+    "forecastSharesMatch": true,
+    "currentRiderStagesRecomputed": true,
+    "stableFactorsRecomputed": true,
+    "reviewScope": "Data accounting and arithmetic, not out-of-sample predictive accuracy."
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "date": "2026-11-15",
+  "retained": "出馬表の条件・馬名・性齢・騎手・斤量・厩舎、近走事実、公式騎手/厩舎成績と組合せ実績。取消確認済みの馬も記録。",
+  "excluded": "現在/過去の市場オッズ、人気、投票額、払戻。11月14日旧予想は明日版に流用していない。11月15日v6の独立した馬評価・隊列見立てを基礎に、v7で厩舎と直線位置を拡張。",
+  "files": [
+    {
+      "file": "tokyo.json",
+      "sha256": "4b71da833a3a4899a9abfa0d2d4701990aa78545fcf427b00d2e07ca9dd63fef",
+      "races": 12,
+      "runners": 176
+    },
+    {
+      "file": "kyoto.json",
+      "sha256": "dd73ee7302180af3cd59f386f8d819a0b8a615505186bb0628b0128adf4c74c0",
+      "races": 12,
+      "runners": 161
+    },
+    {
+      "file": "fukushima.json",
+      "sha256": "fbecfd9d84d4e9cbd2adeb0609f9abded8b394f11732bd08322cf6b047f41ed5",
+      "races": 12,
+      "runners": 168
+    }
+  ],
+  "historyRecords": 1467,
+  "declaredHorses": 505,
+  "activeHorses": 504,
+  "withdrawals": [
+    {
+      "venue": "京都",
+      "race": 10,
+      "number": 6,
+      "name": "アートレスマインド",
+      "status": "取消"
+    }
+  ],
+  "jockeyCoverage": {
+    "targetDate": "2026-11-15",
+    "verifiedCutoff": "2026-11-14",
+    "declaredJockeys": 108,
+    "declaredAnnualCoverage": 108,
+    "declaredFlatJumpAnnualCoverage": 108,
+    "declaredRecentCoverage": 108,
+    "allAnnualRows": 177,
+    "allAvailableAnnualSplits": 129,
+    "unresolvedDeclaredNames": [],
+    "currentDayRaceCount": 36,
+    "currentDayStarts": 515,
+    "currentDayRiders": 107,
+    "currentDaySevenIntegerCountsMatchOfficialAnnualDelta": true,
+    "annualSplitSevenIntegerCountsMatchNational": true,
+    "courses": {
+      "東京": 129,
+      "京都": 123,
+      "福島": 114
+    },
+    "recentPeriodStart": "2026-10-18",
+    "recentPeriodEnd": "2026-11-14",
+    "recentRaces": 264,
+    "recentDayVenues": 22,
+    "recentStarts": 3512,
+    "recentObservedRiders": 126,
+    "recentMetadataCoverageVerified": true,
+    "missingPolicy": "Only non-declared riders lacking official annual profile categories remain null; all declared riders have verified annual split and recent coverage. Course absences are not imputed as zero.",
+    "declaredNames": [
+      "A.プーシャン",
+      "C.デムーロ",
+      "C.ルメール",
+      "M.デムーロ",
+      "T.マーカンド",
+      "三浦皇成",
+      "上野翔",
+      "中井裕二",
+      "中村将之",
+      "丸山元気",
+      "丸田恭介",
+      "丹内祐次",
+      "亀田温心",
+      "五十嵐雄祐",
+      "今村聖奈",
+      "伊藤工真",
+      "伴啓太",
+      "佐々木大輔",
+      "佐藤翔馬",
+      "内田博幸",
+      "北村友一",
+      "原優介",
+      "原田和真",
+      "古川吉洋",
+      "古川奈穂",
+      "吉村誠之助",
+      "吉田豊",
+      "吉田隼人",
+      "和田陽希",
+      "国分優作",
+      "国分恭介",
+      "坂井瑠星",
+      "坂口智康",
+      "大久保友雅",
+      "大江原圭",
+      "大野拓弥",
+      "太宰啓介",
+      "富田暁",
+      "小崎綾也",
+      "小林凌大",
+      "小林美駒",
+      "小林脩斗",
+      "小沢大仁",
+      "小牧加矢太",
+      "小野寺祐太",
+      "岩田康誠",
+      "岩田望来",
+      "嶋田純次",
+      "川又賢治",
+      "川田将雅",
+      "川須栄彦",
+      "幸英明",
+      "戸崎圭太",
+      "斎藤新",
+      "木幡初也",
+      "木幡巧也",
+      "杉原誠人",
+      "松山弘平",
+      "松岡正海",
+      "松本大輝",
+      "松若風馬",
+      "柴田大知",
+      "柴田裕一郎",
+      "森田誠也",
+      "横山典弘",
+      "横山和生",
+      "横山武史",
+      "横山琉人",
+      "武藤雅",
+      "武豊",
+      "水沼元輝",
+      "永島まなみ",
+      "江田照男",
+      "池添謙一",
+      "河原田菜々",
+      "泉谷楓真",
+      "津村明秀",
+      "浜中俊",
+      "田口貫太",
+      "田山旺佑",
+      "田村太雅",
+      "田辺裕信",
+      "石川裕紀人",
+      "石橋脩",
+      "石田拓郎",
+      "石神深道",
+      "秋山稔樹",
+      "草野太郎",
+      "荻野極",
+      "荻野琢真",
+      "菅原明良",
+      "菊沢一樹",
+      "菱田裕二",
+      "藤懸貴志",
+      "西塚洸二",
+      "西村淳也",
+      "角田大和",
+      "遠藤汰月",
+      "酒井学",
+      "野中悠太郎",
+      "長岡禎仁",
+      "長浜鴻緒",
+      "高杉吏麒",
+      "高田潤",
+      "鮫島克駿",
+      "鮫島良太",
+      "黒岩悠",
+      "黛弘人"
+    ]
+  },
+  "courseScheduleSources": [
+    {
+      "venue": "tokyo",
+      "url": "https://www.jra.go.jp/keiba/baba/overview/2026_4-5_tokyo.html"
+    },
+    {
+      "venue": "kyoto",
+      "url": "https://www.jra.go.jp/keiba/baba/overview/2026_4-5_kyoto.html"
+    },
+    {
+      "venue": "fukushima",
+      "url": "https://www.jra.go.jp/keiba/baba/overview/2026_3_fukushima.html"
+    }
+  ],
+  "forecastPolicy": "馬の個別評価は、市場情報と旧予想を見ない別担当が、許可項目だけの入力で新規作成。騎手の直近成績には11/14結果の着順・騎手等だけを使用し、11/15結果は含まない。",
+  "jockeyInputHashes": [
+    {
+      "file": "jockey-annual.json",
+      "sha256": "fdb531b06b57e1772688df7828cc7ca3e32d07c9fe0c5c1f6e665bb22b5cdfc4"
+    },
+    {
+      "file": "jockey-history.json",
+      "sha256": "b739ac377a9c1b1a51c87c4ad1595e02bf73180e422ea98db7d017cd0bd82c75"
+    },
+    {
+      "file": "jockey-recent.json",
+      "sha256": "edbcde67dad865419e0bf647b687583aac526d8367731e74759ea435af99025d"
+    },
+    {
+      "file": "jockey-annual-courses.json",
+      "sha256": "bba5bd2a3665ee16b98ef1b1ac9d4044b514600c0b662221f0f52ebc60448757"
+    }
+  ],
+  "demographicsInputHash": "810c33193c5e31b582a0cb4bf1fc67018d34f6b63ae11d82e50d1d8af2417b58",
+  "trainerCoverage": {
+    "verifiedAt": "2026-11-14T11:44:41+00:00",
+    "races": 36,
+    "registeredRunners": 505,
+    "activeRunners": 504,
+    "uniqueCurrentTrainers": 176,
+    "officialAnnualListedTrainers": 228,
+    "currentTrainerDictionaryMatches": 505,
+    "currentTrainerAnnualMatches": 176,
+    "currentAffiliationProfileMatches": 505,
+    "currentAffiliations": {
+      "美浦": 253,
+      "栗東": 252
+    },
+    "cutoff": "2026-11-14",
+    "profileCutoffCounts": {
+      "2026-11-14": 176
+    },
+    "profileSplitTotalCountChecks": 1232,
+    "performanceRateChecks": 1740,
+    "missingCurrentTrainers": [],
+    "missingProfiles": [],
+    "rawPagesRetained": false,
+    "note": "Early provisional name parsing was replaced by unique official-name suffix matching before the training-center label; all final outputs use corrected identities."
+  },
+  "trainerRecentAudit": {
+    "periodStart": "2026-10-18",
+    "periodEnd": "2026-11-14",
+    "calendarDays": 28,
+    "lastRaceDate": "2026-11-14",
+    "coverageStatus": "complete",
+    "races": 264,
+    "registered": 3522,
+    "starts": 3512,
+    "scope": "All JRA races at all venues in the 28-day period; includes JRA starts by local trainers. Flat/jump splits are separate.",
+    "missingTrainerRecords": 0,
+    "observedTrainerCount": 190,
+    "declaredTomorrowTrainerCount": 176,
+    "includedTrainerCount": 190,
+    "zeroPolicy": "Zero rides means no started rides in the complete JRA period; missing/unknown is never encoded as zero. Rates with zero denominator are null. Unlisted venue/course groups have zero observed starts within this complete period.",
+    "interpretation": "Unadjusted descriptive outcomes. Trainer/horse mix and placement differ; these are not causal estimates of trainer skill or intent. A 28-day usage leader is not an established year-round principal rider.",
+    "samplePolicy": "Always retain starts/sampleSize; under 10 is marked small, 10–29 limited; thresholds are display cautions, not significance tests.",
+    "inputSha256": "edbcde67dad865419e0bf647b687583aac526d8367731e74759ea435af99025d",
+    "matchedRegistered": 3522,
+    "matchedStarted": 3512,
+    "pdfFiles": 19,
+    "pdfRaces": 228,
+    "pdfRegistered": 3006,
+    "resultTableFiles": 36,
+    "resultTableRaces": 36,
+    "resultTableRegistered": 516,
+    "observedPairCount": 2238,
+    "observedStartedPairCount": 2232,
+    "pairCountIncludingDeclared": 2464,
+    "declaredPairCount": 464,
+    "originalRaceRecordsPreserved": true,
+    "allOriginalResultFieldsPreserved": true,
+    "pairShareSumsVerified": true,
+    "aggregationTotalsVerified": true,
+    "annualCrossCheck": {
+      "status": "passed",
+      "cutoff": "2026-11-14",
+      "trainersChecked": 190,
+      "observedTrainersChecked": 190,
+      "fields": [
+        "starts",
+        "wins",
+        "seconds",
+        "thirds"
+      ],
+      "source": "https://www.jra.go.jp/JRADB/accessK.html",
+      "inputSha256": "ba97da10972f72dc94b6b82d973375652fb418f4a253c07e5e57fcc2949a5f73",
+      "method": "Every complete recent total is no greater than the same trainer official annual total; no annual ranks, affiliations or prize fields used.",
+      "disciplineSplits": {
+        "status": "passed",
+        "cutoff": "2026-11-14",
+        "trainersChecked": 176,
+        "declaredTomorrowTrainersChecked": 176,
+        "disciplines": [
+          "flat",
+          "jump"
+        ],
+        "fields": [
+          "starts",
+          "wins",
+          "seconds",
+          "thirds"
+        ],
+        "trainerDisciplineComparisons": 352,
+        "integerComparisons": 1408,
+        "unavailableNonDeclaredTrainers": [
+          "堀宣行",
+          "奥村武",
+          "小国博行",
+          "山崎裕也",
+          "林徹",
+          "柴田卓",
+          "武英智",
+          "清水英克",
+          "笹野博司",
+          "荒山勝徳",
+          "荒川義之",
+          "鈴木孝志",
+          "飯田弘道",
+          "高橋康之"
+        ],
+        "unavailablePolicy": "Non-declared trainers without fetched annual profiles retain total checks; unavailable split references are not treated as zero.",
+        "inputSha256": "1a38ecf36e18701556d9c26a9ac078e2c9af7b09cb8b58d91799a37120be6560"
+      }
+    }
+  },
+  "trainerInputHashes": [
+    {
+      "file": "current-trainers.json",
+      "sha256": "3361c36c12ab7e164bf076385a39f6c570b8b0443eaa3947a6d57b0d8e04e8f9"
+    },
+    {
+      "file": "trainer-annual.json",
+      "sha256": "1a38ecf36e18701556d9c26a9ac078e2c9af7b09cb8b58d91799a37120be6560"
+    },
+    {
+      "file": "trainer-enriched-recent.json",
+      "sha256": "26e59a3b1d04dfe935f126204af79fa76bd8bc8708f63e226b22c095fe5eb343"
+    },
+    {
+      "file": "trainer-recent.json",
+      "sha256": "0b077b5c995e280e0eaf23e86429d29abb582734aed9f91b20968b7626f1b264"
+    },
+    {
+      "file": "trainer-rider-pairs.json",
+      "sha256": "9309282acbb0a006c90b4caf72e8ff5dcc993b0966804fccbc5362dda4aa8779"
+    }
+  ],
+  "positionPolicy": "過去最大4走の成績表の通過順を頭数・条件・今回騎手との組み合わせで照合。内外の実走位置は未確認のため、コースと隊列に基づく仮説として表示。",
+  "riderReaudit": "既存504出走予定馬の直近成績に基づく騎手補正、単複確率、オッズを原入力から再生成して完全一致を確認。",
+  "modelVersion": "independent-odds-v7",
+  "modelFileHashes": [
+    {
+      "file": "assemble-tomorrow.py",
+      "sha256": "6a7b59d38cbbdca43b139dfcb720c64bc3ac3fcf273c094449efe44e267b12de"
+    },
+    {
+      "file": "contextual_rider.py",
+      "sha256": "64136438b150a60ea00505486d18cfb96661f8f6af5f8b2a0554fcef49f6c589"
+    },
+    {
+      "file": "stable_model.py",
+      "sha256": "79c23c8c662cf8f2765c75bb5ee9a10c6ed55a93e8ff865e192a8843cdc0e3f9"
+    },
+    {
+      "file": "straight_model.py",
+      "sha256": "919dbd74e13067fea5cf35b74c5d9ebc577868e516765b776e4d4c1eb6362b66"
+    },
+    {
+      "file": "odds_forecast.py",
+      "sha256": "4cc9ae75b5c0de33bed40b9432c2ec08fe51d00365d995467f8e8a6e83098c02"
+    }
+  ],
+  "straightVerification": {
+    "horses": 505,
+    "acceptedPastRuns": 1372,
+    "changedPositions": 8,
+    "confidenceCounts": {
+      "低": 280,
+      "中": 134,
+      "保留": 91
+    },
+    "source": "成績表の通過順・今回騎手との実走・コース形状・枠・隊列",
+    "lanesMeasured": false
+  },
+  "v7Verification": {
+    "races": 36,
+    "activeHorses": 504,
+    "registeredHorses": 505,
+    "placePartnerCombinationsChecked": 45762,
+    "allPlaceBoundsMatchIndependentCalculation": true,
+    "archive20261114Unchanged": true,
+    "newEditionMarkers": 414,
+    "unplacedHorses": 91,
+    "allMarkersWithinViewBox": true,
+    "markerOverlap": false,
+    "browserInspection": "Macがロック中のため未実施。数値・生成HTML・SVGの検証を実施。",
+    "uiRacesChecked": 72,
+    "uiHorseRowsChecked": 1021,
+    "uiSortOrdersChecked": 216,
+    "automaticRaceTimeBoundariesChecked": 72
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "date": "2026-11-14",
+  "sourcePolicy": "JRA公式コース紹介・平面図・当日の馬場情報のみ。オッズ・人気・当日レース結果は取得していない。",
+  "coordinateSystem": "Source-image pixels, x right, y down. See imageSize per venue. All hand traces are approximate and not to scale.",
+  "displayCaveat": "JRA公式コース図に基づく概形（縮尺・幅は模式化）。馬番の位置は直線入口の予測で、実測の位置・馬間距離ではありません。",
+  "venues": {
+    "東京": {
+      "id": "tokyo",
+      "direction": "left",
+      "directionLabel": "左回り",
+      "turfRail": "B",
+      "railOffsetM": 3,
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index.html",
+      "dimensions": {
+        "turf": {
+          "straightM": 525.9,
+          "lapM": 2101.9,
+          "widthM": [
+            28,
+            38
+          ],
+          "totalRiseM": 2.7
+        },
+        "dirt": {
+          "straightM": 501.6,
+          "lapM": 1899,
+          "widthM": [
+            25,
+            25
+          ],
+          "totalRiseM": 2.5
+        },
+        "jump": {
+          "straightM": null,
+          "lapM": 1674.7,
+          "widthM": [
+            25,
+            25
+          ],
+          "totalRiseM": 3.4,
+          "finishSurface": "turf"
+        }
+      },
+      "slope": "芝直線は残り460〜300mで上り（高低差2m）。ダート直線の上りは高低差2.4m。",
+      "imageSize": [
+        568,
+        386
+      ],
+      "geometry": {
+        "turf": {
+          "path": "M399 279 C470 279 520 232 530 178 C543 116 489 59 422 58 L142 58 C68 58 26 114 26 184 C26 242 58 282 112 282 L399 279 Z",
+          "finish": [
+            399,
+            279
+          ],
+          "straightEntry": [
+            112,
+            282
+          ],
+          "straightPath": "M112 282 L399 279"
+        },
+        "dirt": {
+          "path": "M399 262 C458 262 481 218 481 171 C481 119 441 77 391 77 L142 77 C77 77 43 123 43 186 C43 232 71 263 114 263 L399 262 Z",
+          "finish": [
+            399,
+            262
+          ],
+          "straightEntry": [
+            114,
+            263
+          ],
+          "straightPath": "M114 263 L399 262"
+        },
+        "jump": {
+          "path": "M399 243 C443 243 459 203 459 168 C459 125 433 96 390 96 L142 93 C90 92 60 134 60 186 C60 220 80 247 112 247 L399 243 Z",
+          "finish": null,
+          "straightEntry": null,
+          "straightPath": null
+        }
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M538 238 L538 159 L476 112",
+          "distanceM": 2000
+        },
+        {
+          "surface": "turf",
+          "path": "M534 156 L471 113",
+          "distanceM": 1800
+        },
+        {
+          "surface": "dirt",
+          "path": "M485 86 L442 79",
+          "distanceM": 1600
+        }
+      ],
+      "jumpNote": "障害3110mは芝で決勝。専用障害コースの形状のみ確認。最終周の芝コースへの接続点・実測直線長はこの調査では未確認。平地の525.9mを障害の直線距離として表示しない。",
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/tokyo/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/tokyo/course/img/pic_course_heimenzu.gif",
+      "mapImageLocal": "tokyo-official-map.png",
+      "railDate": "2026-11-14",
+      "babaWeeklyAsOf": "2026-11-14T08:00:00+09:00",
+      "straightDirection": "left-to-right",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した手描きの概形。元画像と同じ座標系。縮尺・曲率・コース幅・柵移動量は正確な測量を表さない。",
+      "markerMethod": "各馬の前後・内外は予測を概略位置に変換するための表示座標。実測位置・着順・馬間距離ではない。"
+    },
+    "京都": {
+      "id": "kyoto",
+      "direction": "right",
+      "directionLabel": "右回り",
+      "turfRail": "B",
+      "railOffsetM": {
+        "straight": 4,
+        "curve": 3
+      },
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index2.html",
+      "dimensions": {
+        "turf-inner": {
+          "straightM": 323.4,
+          "lapM": 1802.2,
+          "widthM": [
+            24,
+            35
+          ],
+          "totalRiseM": 3.1
+        },
+        "turf-outer": {
+          "straightM": 398.7,
+          "lapM": 1913.6,
+          "widthM": [
+            21,
+            35
+          ],
+          "totalRiseM": 4.3
+        },
+        "dirt": {
+          "straightM": 329.1,
+          "lapM": 1607.6,
+          "widthM": [
+            25,
+            25
+          ],
+          "totalRiseM": 3.0
+        }
+      },
+      "slope": "向正面から3コーナーへ上り、4コーナーへ下る。最後の直線は平坦。",
+      "imageSize": [
+        571,
+        306
+      ],
+      "geometry": {
+        "turf-outer": {
+          "path": "M280 205 L231 205 C187 205 163 177 163 138 C163 101 187 78 225 70 L456 23 C504 13 533 37 538 88 C546 138 530 181 491 205 L280 205 Z",
+          "finish": [
+            280,
+            205
+          ],
+          "straightEntry": [
+            491,
+            205
+          ],
+          "straightPath": "M491 205 L280 205"
+        },
+        "turf-inner": {
+          "path": "M280 205 L231 205 C187 205 163 177 163 138 C163 101 187 78 225 70 L431 30 C485 20 512 63 515 111 C518 161 490 202 434 205 L280 205 Z",
+          "finish": [
+            280,
+            205
+          ],
+          "straightEntry": [
+            434,
+            205
+          ],
+          "straightPath": "M434 205 L280 205"
+        },
+        "dirt": {
+          "path": "M280 195 L234 195 C195 195 176 172 176 140 C176 108 192 90 229 82 L431 42 C480 33 501 71 504 114 C508 158 484 193 439 195 L280 195 Z",
+          "finish": [
+            280,
+            195
+          ],
+          "straightEntry": [
+            439,
+            195
+          ],
+          "straightPath": "M439 195 L280 195"
+        }
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M22 103 L225 70",
+          "distanceM": 1800
+        },
+        {
+          "surface": "turf",
+          "path": "M113 88 L225 70",
+          "distanceM": 1600
+        },
+        {
+          "surface": "dirt",
+          "path": "M145 99 L229 82",
+          "distanceM": 1400
+        }
+      ],
+      "routeNote": "内外回りは3コーナーで分岐し4コーナーで合流。今回4・8R1800m、11R1600m、12R1400mは外回り、5・10R2000mは内回り（既存出馬表のcourse欄に基づく）。距離だけで1400/1600/2000の内外を判定しない。",
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/kyoto/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/kyoto/course/img/pic_course_heimenzu.gif",
+      "mapImageLocal": "kyoto-official-map.png",
+      "railDate": "2026-11-14",
+      "babaWeeklyAsOf": "2026-11-14T08:00:00+09:00",
+      "straightDirection": "right-to-left",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した手描きの概形。元画像と同じ座標系。縮尺・曲率・コース幅・柵移動量は正確な測量を表さない。",
+      "markerMethod": "各馬の前後・内外は予測を概略位置に変換するための表示座標。実測位置・着順・馬間距離ではない。"
+    },
+    "福島": {
+      "id": "fukushima",
+      "direction": "right",
+      "directionLabel": "右回り",
+      "turfRail": "A",
+      "railOffsetM": 0,
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index3.html",
+      "dimensions": {
+        "turf": {
+          "straightM": 292.0,
+          "lapM": 1600,
+          "widthM": [
+            25,
+            27
+          ],
+          "totalRiseM": 1.9
+        },
+        "dirt": {
+          "straightM": 295.7,
+          "lapM": 1444.6,
+          "widthM": [
+            20,
+            25
+          ],
+          "totalRiseM": 2.1
+        }
+      },
+      "slope": "芝は4コーナーから残り170m付近まで下り、残り170〜50m付近で高低差1.2mの上り。3・4コーナーはスパイラルカーブ。",
+      "imageSize": [
+        571,
+        355
+      ],
+      "geometry": {
+        "turf": {
+          "path": "M207 274 L139 274 C67 274 30 229 30 169 C30 99 81 50 151 50 L387 50 C466 50 531 104 531 168 C531 232 489 274 421 274 L207 274 Z",
+          "finish": [
+            207,
+            274
+          ],
+          "straightEntry": [
+            421,
+            274
+          ],
+          "straightPath": "M421 274 L207 274"
+        },
+        "dirt": {
+          "path": "M207 256 L141 256 C78 256 48 222 48 169 C48 112 87 76 146 76 L358 76 C382 76 374 64 391 71 C465 83 512 116 512 168 C512 221 480 256 419 256 L207 256 Z",
+          "finish": [
+            207,
+            256
+          ],
+          "straightEntry": [
+            419,
+            256
+          ],
+          "straightPath": "M419 256 L207 256"
+        }
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M25 50 L151 50",
+          "distanceM": 1200
+        },
+        {
+          "surface": "dirt",
+          "path": "M31 77 L146 76",
+          "distanceM": 1150
+        },
+        {
+          "surface": "turf",
+          "path": "M548 274 L421 274",
+          "distanceM": 2000
+        }
+      ],
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/fukushima/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/fukushima/course/img/pic_course_heimenzu.gif?version=202407",
+      "mapImageLocal": "fukushima-official-map.png",
+      "railDate": "2026-11-14",
+      "babaWeeklyAsOf": "2026-11-14T08:00:00+09:00",
+      "straightDirection": "right-to-left",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した手描きの概形。元画像と同じ座標系。縮尺・曲率・コース幅・柵移動量は正確な測量を表さない。",
+      "markerMethod": "各馬の前後・内外は予測を概略位置に変換するための表示座標。実測位置・着順・馬間距離ではない。"
+    }
+  },
+  "races": [
+    {
+      "venue": "東京",
+      "number": 1,
+      "course": "ダート",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 501.6
+    },
+    {
+      "venue": "東京",
+      "number": 2,
+      "course": "芝",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "東京",
+      "number": 3,
+      "course": "ダート",
+      "distance": 1600,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 501.6
+    },
+    {
+      "venue": "東京",
+      "number": 4,
+      "course": "芝",
+      "distance": 2000,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "東京",
+      "number": 5,
+      "course": "芝",
+      "distance": 1800,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "東京",
+      "number": 6,
+      "course": "芝",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "東京",
+      "number": 7,
+      "course": "ダート",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 501.6
+    },
+    {
+      "venue": "東京",
+      "number": 8,
+      "course": "障害芝",
+      "distance": 3110,
+      "geometryKey": "jump",
+      "rail": null,
+      "straightM": null
+    },
+    {
+      "venue": "東京",
+      "number": 9,
+      "course": "ダート",
+      "distance": 1600,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 501.6
+    },
+    {
+      "venue": "東京",
+      "number": 10,
+      "course": "芝",
+      "distance": 1400,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "東京",
+      "number": 11,
+      "course": "ダート",
+      "distance": 1600,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 501.6
+    },
+    {
+      "venue": "東京",
+      "number": 12,
+      "course": "芝",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "B",
+      "straightM": 525.9
+    },
+    {
+      "venue": "京都",
+      "number": 1,
+      "course": "ダート・右",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 2,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 3,
+      "course": "ダート・右",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 4,
+      "course": "芝・右 外",
+      "distance": 1800,
+      "geometryKey": "turf-outer",
+      "rail": "B",
+      "straightM": 398.7
+    },
+    {
+      "venue": "京都",
+      "number": 5,
+      "course": "芝・右",
+      "distance": 2000,
+      "geometryKey": "turf-inner",
+      "rail": "B",
+      "straightM": 323.4
+    },
+    {
+      "venue": "京都",
+      "number": 6,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 7,
+      "course": "ダート・右",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 8,
+      "course": "芝・右 外",
+      "distance": 1800,
+      "geometryKey": "turf-outer",
+      "rail": "B",
+      "straightM": 398.7
+    },
+    {
+      "venue": "京都",
+      "number": 9,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 329.1
+    },
+    {
+      "venue": "京都",
+      "number": 10,
+      "course": "芝・右",
+      "distance": 2000,
+      "geometryKey": "turf-inner",
+      "rail": "B",
+      "straightM": 323.4
+    },
+    {
+      "venue": "京都",
+      "number": 11,
+      "course": "芝・右 外",
+      "distance": 1600,
+      "geometryKey": "turf-outer",
+      "rail": "B",
+      "straightM": 398.7
+    },
+    {
+      "venue": "京都",
+      "number": 12,
+      "course": "芝・右 外",
+      "distance": 1400,
+      "geometryKey": "turf-outer",
+      "rail": "B",
+      "straightM": 398.7
+    },
+    {
+      "venue": "福島",
+      "number": 1,
+      "course": "ダート・右",
+      "distance": 1700,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 295.7
+    },
+    {
+      "venue": "福島",
+      "number": 2,
+      "course": "芝・右",
+      "distance": 2000,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 3,
+      "course": "芝・右",
+      "distance": 1200,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 4,
+      "course": "ダート・右",
+      "distance": 1150,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 295.7
+    },
+    {
+      "venue": "福島",
+      "number": 5,
+      "course": "芝・右",
+      "distance": 2000,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 6,
+      "course": "芝・右",
+      "distance": 1200,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 7,
+      "course": "ダート・右",
+      "distance": 1700,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 295.7
+    },
+    {
+      "venue": "福島",
+      "number": 8,
+      "course": "芝・右",
+      "distance": 2600,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 9,
+      "course": "芝・右",
+      "distance": 1800,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    },
+    {
+      "venue": "福島",
+      "number": 10,
+      "course": "ダート・右",
+      "distance": 1700,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 295.7
+    },
+    {
+      "venue": "福島",
+      "number": 11,
+      "course": "ダート・右",
+      "distance": 1150,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 295.7
+    },
+    {
+      "venue": "福島",
+      "number": 12,
+      "course": "芝・右",
+      "distance": 1200,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 292.0
+    }
+  ]
+}

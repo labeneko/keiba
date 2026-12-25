@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-06",
+  "checkedAt": "2026-12-05T20:49:37+09:00",
+  "sourcePolicy": "JRA公式12/6出馬表と事前番組、コース紹介・平面図、開催別使用コース予定を照合。12/5取得の動的馬場表示は観測日時がない参考情報で、12/6当日値には使用しない。静的ページの12/4正午発表とも区別。対象日結果、市場オッズ・人気・払戻、レース映像は参照していない。",
+  "coordinateSystem": "Official map image coordinate origin is upper-left; paths and horse positions are schematic.",
+  "displayCaveat": "直線内外は枠順・脚質・通過順・騎手を総合した仮定。未確認の実走進路や新馬・障害の座標は補完しない。",
+  "venues": {
+    "中山": {
+      "id": "nakayama",
+      "direction": "right",
+      "directionLabel": "右回り",
+      "imageSize": [
+        572,
+        438
+      ],
+      "overviewHeight": 363,
+      "directionArrow": "M455 65 L482 88",
+      "labelPosition": [
+        300,
+        199
+      ],
+      "dimensions": {
+        "turf-inner": {
+          "straightM": 310,
+          "lapM": 1667.1,
+          "widthM": [
+            20,
+            32
+          ],
+          "totalRiseM": 5.3
+        },
+        "turf-outer": {
+          "straightM": 310,
+          "lapM": 1839.7,
+          "widthM": [
+            24,
+            32
+          ],
+          "totalRiseM": 5.3
+        },
+        "dirt": {
+          "straightM": 308,
+          "lapM": 1493,
+          "widthM": [
+            20,
+            25
+          ],
+          "totalRiseM": 4.5
+        },
+        "jump": {
+          "straightM": null,
+          "lapM": 1456.4,
+          "widthM": [
+            20,
+            30
+          ],
+          "totalRiseM": null,
+          "finishSurface": "dirt"
+        }
+      },
+      "geometry": {
+        "turf-outer": {
+          "path": "M235 320 L193 320 C126 320 94 294 94 249 L109 130 C123 65 154 20 199 20 C286 20 365 52 416 95 C429 105 438 113 447 125 C489 150 514 180 514 219 C514 278 480 315 424 320 L235 320 Z",
+          "finish": [
+            235,
+            320
+          ],
+          "straightEntry": [
+            424,
+            320
+          ],
+          "straightPath": "M424 320 L235 320"
+        },
+        "turf-inner": {
+          "path": "M235 320 L193 320 C129 320 94 291 94 249 C94 194 98 158 134 139 C155 127 174 123 206 123 L397 123 C416 123 433 123 447 125 C489 150 514 180 514 219 C514 278 480 315 424 320 L235 320 Z",
+          "finish": [
+            235,
+            320
+          ],
+          "straightEntry": [
+            424,
+            320
+          ],
+          "straightPath": "M424 320 L235 320"
+        },
+        "dirt": {
+          "path": "M235 297 L191 297 C139 297 116 265 116 221 C116 171 151 139 196 139 L397 139 C452 139 490 171 490 219 C490 265 461 297 422 297 L235 297 Z",
+          "finish": [
+            235,
+            297
+          ],
+          "straightEntry": [
+            422,
+            297
+          ],
+          "straightPath": "M422 297 L235 297"
+        }
+      },
+      "routeControls": {
+        "turf-outer": [
+          [
+            514,
+            216
+          ],
+          [
+            515,
+            279
+          ],
+          [
+            480,
+            320
+          ],
+          [
+            424,
+            320
+          ],
+          [
+            354,
+            320
+          ]
+        ],
+        "turf-inner": [
+          [
+            514,
+            216
+          ],
+          [
+            515,
+            279
+          ],
+          [
+            480,
+            320
+          ],
+          [
+            424,
+            320
+          ],
+          [
+            354,
+            320
+          ]
+        ],
+        "dirt": [
+          [
+            486,
+            185
+          ],
+          [
+            502,
+            257
+          ],
+          [
+            458,
+            297
+          ],
+          [
+            422,
+            297
+          ],
+          [
+            352,
+            297
+          ]
+        ]
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M35 250 L96 188",
+          "distanceM": 1600
+        },
+        {
+          "surface": "dirt",
+          "path": "M62 137 L196 139",
+          "distanceM": 1200
+        }
+      ],
+      "jumpFinishGeometryKey": "dirt",
+      "slope": "芝は残り180〜70mで高低差2.2mの急坂。ダートにも同程度の上り坂。",
+      "factNarratives": {
+        "turf-inner": "右回り・芝内回りAコース。最後の直線310m、残り180〜70mに高低差2.2mの上り。内回りと外回りは2コーナーで分かれ、3コーナーで合流します。",
+        "turf-outer": "右回り・芝外回りAコース。最後の直線310m、残り180〜70mに高低差2.2mの上り。外回りも最終3・4コーナーと決勝直線は内回りと共通です。",
+        "dirt": "右回り・ダート。直線308m、全体の高低差4.5m。ゴール前に急な上り坂があります。"
+      },
+      "inferenceNarratives": {
+        "default": "短い直線とゴール前の坂を踏まえ、後方組は4コーナーから差を詰める形を仮定します。前方組にも坂まで脚を残す必要があります。"
+      },
+      "jumpNote": "4R障害2880mは芝からダートへ入り決勝。障害の最終接続区間と実測直線長を未確認のため全頭の座標配置を保留。平地ダート308mを障害の直線長に転用しません。",
+      "turfRail": "A",
+      "railOffsetM": 0,
+      "railDate": "2026-12-05",
+      "railTargetDate": "2026-12-06",
+      "babaWeeklyAsOf": "2026-12-04T12:00:00+09:00",
+      "trackConditionAsOf": null,
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/nakayama/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/nakayama/course/img/pic_course_heimenzu.gif",
+      "mapImageSha256": "f53f65245716d44a8494dbf1ad8c9e94d0c8b1faf52cd4ce4d28cc44541f1be2",
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index.html",
+      "railScheduleUrl": "https://www.jra.go.jp/keiba/baba/overview/2026_5_nakayama.html",
+      "currentGoing": {
+        "raceDate": "2026-12-06",
+        "turf": null,
+        "dirt": null,
+        "weather": null,
+        "isTargetDayCondition": false,
+        "status": "当日未公表"
+      },
+      "applicabilityNote": "12月6日の使用柵はAコース（12月5日確認）。当日の馬場状態は未公表。12月5日取得の動的表示は芝良・ダート良ですが観測日時がなく、12月6日の確定値として扱いません。静的ページの12月4日正午の発表とは区別します。取得後の変化は自動更新しません。",
+      "turfConditionNote": "正面直線と4コーナーの一部の芝を張り替え。洋芝の生育は順調で全体的に良好との12月4日公表。",
+      "straightDirection": "right-to-left",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した概形。元画像に対応する座標系で、縮尺・曲率・幅・柵移動量は模式化し正確な測量を表さない。",
+      "markerMethod": "前後・内外予測を概略座標へ変換。実測位置・着順・馬間距離ではない。",
+      "priorNoticeGoing": {
+        "asOf": "2026-12-04T12:00:00+09:00",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "良",
+        "sourceUrl": "https://www.jra.go.jp/keiba/baba/index.html"
+      },
+      "referenceGoingSnapshot": {
+        "fetchedAt": "2026-12-05T20:47:52+09:00",
+        "observationAsOf": null,
+        "meetingDate": "2026-12-06",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "良",
+        "isTargetDayCondition": false,
+        "sourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html?CNAME=pw01iwtS3%2FCD",
+        "note": "12月5日取得の参考情報。対象開催日は12月6日だが観測日時は未記載。当日の馬場状態として使用しない。"
+      }
+    },
+    "阪神": {
+      "id": "hanshin",
+      "direction": "right",
+      "directionLabel": "右回り",
+      "imageSize": [
+        567,
+        379
+      ],
+      "overviewHeight": 326,
+      "directionArrow": "M58 86 L84 76",
+      "labelPosition": [
+        287,
+        190
+      ],
+      "dimensions": {
+        "turf-inner": {
+          "straightM": 356.5,
+          "lapM": 1689,
+          "widthM": [
+            24,
+            28
+          ],
+          "totalRiseM": 1.9
+        },
+        "turf-outer": {
+          "straightM": 473.6,
+          "lapM": 2089,
+          "widthM": [
+            24,
+            29
+          ],
+          "totalRiseM": 2.4
+        },
+        "dirt": {
+          "straightM": 352.7,
+          "lapM": 1517.6,
+          "widthM": [
+            22,
+            25
+          ],
+          "totalRiseM": 1.6
+        }
+      },
+      "geometry": {
+        "turf-outer": {
+          "path": "M168 282 L129 282 C85 282 74 245 74 202 C74 161 95 138 133 126 L414 24 C470 10 508 42 536 93 C562 145 558 201 526 244 C507 267 485 283 453 283 L168 282 Z",
+          "finish": [
+            168,
+            282
+          ],
+          "straightEntry": [
+            453,
+            283
+          ],
+          "straightPath": "M453 283 L168 282"
+        },
+        "turf-inner": {
+          "path": "M168 282 L129 282 C85 282 74 245 74 202 C74 161 95 138 133 126 L325 76 C366 64 392 87 420 127 C444 169 451 204 437 234 C427 265 401 282 367 282 L168 282 Z",
+          "finish": [
+            168,
+            282
+          ],
+          "straightEntry": [
+            367,
+            282
+          ],
+          "straightPath": "M367 282 L168 282"
+        },
+        "dirt": {
+          "path": "M168 265 L145 265 C111 265 98 239 98 206 C98 174 114 155 141 145 L326 94 C360 84 384 106 406 145 C425 177 433 208 419 233 C409 253 389 265 365 265 L168 265 Z",
+          "finish": [
+            168,
+            265
+          ],
+          "straightEntry": [
+            365,
+            265
+          ],
+          "straightPath": "M365 265 L168 265"
+        }
+      },
+      "routeControls": {
+        "turf-outer": [
+          [
+            550,
+            162
+          ],
+          [
+            551,
+            229
+          ],
+          [
+            502,
+            283
+          ],
+          [
+            453,
+            283
+          ],
+          [
+            383,
+            282.75
+          ]
+        ],
+        "turf-inner": [
+          [
+            433,
+            165
+          ],
+          [
+            456,
+            248
+          ],
+          [
+            408,
+            282
+          ],
+          [
+            367,
+            282
+          ],
+          [
+            297,
+            282
+          ]
+        ],
+        "dirt": [
+          [
+            411,
+            154
+          ],
+          [
+            449,
+            229
+          ],
+          [
+            405,
+            265
+          ],
+          [
+            365,
+            265
+          ],
+          [
+            295,
+            265
+          ]
+        ]
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M42 155 L133 126",
+          "distanceM": 1800
+        },
+        {
+          "surface": "dirt",
+          "path": "M10 181 L141 145",
+          "distanceM": 1400
+        }
+      ],
+      "slope": "芝内回りは残り800m、外回りは残り600mから下り、直線後半に高低差1.8mの上り。ダートは残り200mから高低差1.6mの坂。",
+      "factNarratives": {
+        "turf-inner": "右回り・芝内回りAコース。直線356.5m。残り800m付近から直線半ばまで下り、ゴール前に高低差1.8mの上り坂があります。",
+        "turf-outer": "右回り・芝外回りAコース。ゆったりした3・4コーナーから直線473.6mへ。残り600m付近からの下りの後、ゴール前に高低差1.8mの上り坂があります。",
+        "dirt": "右回り・ダート。直線352.7m。残り900m付近から直線へ下り、残り200m付近に高低差1.6mの上り坂があります。"
+      },
+      "inferenceNarratives": {
+        "turf-outer": "大きな4コーナーと長い直線を使う形を仮定します。差し馬も直線で進出できますが、最後の坂まで脚を持続させる必要があります。",
+        "default": "下りから直線へ加速する形を仮定します。内回り・ダートは外回りより直線が短く、後方組は4コーナーから進出する場合の距離損も見込みます。"
+      },
+      "turfRail": "A",
+      "railOffsetM": 0,
+      "railDate": "2026-12-05",
+      "railTargetDate": "2026-12-06",
+      "babaWeeklyAsOf": "2026-12-04T12:00:00+09:00",
+      "trackConditionAsOf": null,
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/hanshin/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/hanshin/course/img/pic_course_heimenzu.gif",
+      "mapImageSha256": "1c2db45c8f10246e3feb7caf8770e240cc6ae0a593c0f9c5a01e72765652505a",
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index2.html",
+      "railScheduleUrl": "https://www.jra.go.jp/keiba/baba/overview/2026_5_hanshin.html",
+      "currentGoing": {
+        "raceDate": "2026-12-06",
+        "turf": null,
+        "dirt": null,
+        "weather": null,
+        "isTargetDayCondition": false,
+        "status": "当日未公表"
+      },
+      "applicabilityNote": "12月6日の使用柵はAコース（12月5日確認）。当日の馬場状態は未公表。12月5日取得の動的表示は芝良・ダート稍重ですが観測日時がなく、12月6日の確定値として扱いません。静的ページの12月4日正午の発表とは区別します。取得後の変化は自動更新しません。",
+      "turfConditionNote": "洋芝をオーバーシードし、野芝・洋芝とも生育は順調で全体的に良好との12月4日公表。",
+      "straightDirection": "right-to-left",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した概形。元画像に対応する座標系で、縮尺・曲率・幅・柵移動量は模式化し正確な測量を表さない。",
+      "markerMethod": "前後・内外予測を概略座標へ変換。実測位置・着順・馬間距離ではない。",
+      "priorNoticeGoing": {
+        "asOf": "2026-12-04T12:00:00+09:00",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "重",
+        "sourceUrl": "https://www.jra.go.jp/keiba/baba/index2.html"
+      },
+      "referenceGoingSnapshot": {
+        "fetchedAt": "2026-12-05T20:47:52+09:00",
+        "observationAsOf": null,
+        "meetingDate": "2026-12-06",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "稍重",
+        "isTargetDayCondition": false,
+        "sourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html?CNAME=pw01iwtS3%2FCD",
+        "note": "12月5日取得の参考情報。対象開催日は12月6日だが観測日時は未記載。当日の馬場状態として使用しない。"
+      }
+    },
+    "中京": {
+      "id": "chukyo",
+      "direction": "left",
+      "directionLabel": "左回り",
+      "imageSize": [
+        571,
+        317
+      ],
+      "overviewHeight": 273,
+      "directionArrow": "M40 37 L17 61",
+      "labelPosition": [
+        280,
+        139
+      ],
+      "dimensions": {
+        "turf": {
+          "straightM": 412.5,
+          "lapM": 1705.9,
+          "widthM": [
+            28,
+            30
+          ],
+          "totalRiseM": 3.5
+        },
+        "dirt": {
+          "straightM": 410.7,
+          "lapM": 1530,
+          "widthM": [
+            25,
+            25
+          ],
+          "totalRiseM": 3.4
+        }
+      },
+      "geometry": {
+        "turf": {
+          "path": "M381 231 L124 231 C58 231 19 190 19 137 C19 77 70 23 129 25 L408 53 C461 61 488 94 488 144 C488 194 476 231 448 231 L381 231 Z",
+          "finish": [
+            381,
+            231
+          ],
+          "straightEntry": [
+            124,
+            231
+          ],
+          "straightPath": "M124 231 L381 231"
+        },
+        "dirt": {
+          "path": "M381 214 L125 214 C70 214 35 180 35 138 C35 87 75 45 127 44 L396 69 C442 75 469 104 469 144 C469 185 440 214 396 214 L381 214 Z",
+          "finish": [
+            381,
+            214
+          ],
+          "straightEntry": [
+            125,
+            214
+          ],
+          "straightPath": "M125 214 L381 214"
+        }
+      },
+      "routeControls": {
+        "turf": [
+          [
+            19,
+            136
+          ],
+          [
+            19,
+            193
+          ],
+          [
+            65,
+            231
+          ],
+          [
+            124,
+            231
+          ],
+          [
+            194,
+            231
+          ]
+        ],
+        "dirt": [
+          [
+            35,
+            137
+          ],
+          [
+            35,
+            185
+          ],
+          [
+            78,
+            214
+          ],
+          [
+            125,
+            214
+          ],
+          [
+            195,
+            214
+          ]
+        ]
+      },
+      "chutes": [
+        {
+          "surface": "turf",
+          "path": "M39 231 L124 231",
+          "distanceM": 2200
+        },
+        {
+          "surface": "dirt",
+          "path": "M541 79 L396 69",
+          "distanceM": 1400
+        }
+      ],
+      "slope": "芝・ダートとも向正面半ばから直線入口へ下り、直線入口近くで約2mの上り。上り切っても約200m残る。",
+      "factNarratives": {
+        "turf": "左回り・芝Aコース。直線412.5m。3・4コーナーはスパイラルカーブで、下りから直線入口近くの約2mの坂へ入り、上り切っても約200m残ります。",
+        "dirt": "左回り・ダート。直線410.7m。3・4コーナーはスパイラルカーブで、直線入口近くの急坂とその後の長い直線を通ります。"
+      },
+      "inferenceNarratives": {
+        "default": "下りの4コーナーから長い直線に向く形を仮定します。直線入口近くの坂で余力が必要なため、直線進入時の位置だけで先着順は決まりません。"
+      },
+      "turfRail": "A",
+      "railOffsetM": 0,
+      "railDate": "2026-12-05",
+      "railTargetDate": "2026-12-06",
+      "babaWeeklyAsOf": "2026-12-04T12:00:00+09:00",
+      "trackConditionAsOf": null,
+      "sourceUrl": "https://www.jra.go.jp/facilities/race/chukyo/course/",
+      "mapImageUrl": "https://www.jra.go.jp/facilities/race/chukyo/course/img/pic_course_heimenzu.gif",
+      "mapImageSha256": "ae62d9639615410b7cc6b56c762875b64b31d2ea6281d834a823e4b8ecbf78eb",
+      "babaUrl": "https://www.jra.go.jp/keiba/baba/index3.html",
+      "railScheduleUrl": "https://www.jra.go.jp/keiba/baba/overview/2026_4_chukyo.html",
+      "currentGoing": {
+        "raceDate": "2026-12-06",
+        "turf": null,
+        "dirt": null,
+        "weather": null,
+        "isTargetDayCondition": false,
+        "status": "当日未公表"
+      },
+      "applicabilityNote": "12月6日の使用柵はAコース（12月5日確認）。当日の馬場状態は未公表。12月5日取得の動的表示は芝良・ダート良ですが観測日時がなく、12月6日の確定値として扱いません。静的ページの12月4日正午の発表とは区別します。取得後の変化は自動更新しません。",
+      "turfConditionNote": "洋芝をオーバーシードし、野芝・洋芝とも生育は順調で全体的に良好との12月4日公表。",
+      "straightDirection": "left-to-right",
+      "insideOnStraight": "top",
+      "outsideOnStraight": "bottom",
+      "geometryMethod": "JRA公式平面図を目視参照した概形。元画像に対応する座標系で、縮尺・曲率・幅・柵移動量は模式化し正確な測量を表さない。",
+      "markerMethod": "前後・内外予測を概略座標へ変換。実測位置・着順・馬間距離ではない。",
+      "priorNoticeGoing": {
+        "asOf": "2026-12-04T12:00:00+09:00",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "稍重",
+        "sourceUrl": "https://www.jra.go.jp/keiba/baba/index3.html"
+      },
+      "referenceGoingSnapshot": {
+        "fetchedAt": "2026-12-05T20:47:52+09:00",
+        "observationAsOf": null,
+        "meetingDate": "2026-12-06",
+        "weather": "晴",
+        "turf": "良",
+        "dirt": "良",
+        "isTargetDayCondition": false,
+        "sourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html?CNAME=pw01iwtS3%2FCD",
+        "note": "12月5日取得の参考情報。対象開催日は12月6日だが観測日時は未記載。当日の馬場状態として使用しない。"
+      }
+    }
+  },
+  "races": [
+    {
+      "venue": "中山",
+      "number": 1,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "中山",
+      "number": 2,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "中山",
+      "number": 3,
+      "course": "芝・右",
+      "distance": 1800,
+      "geometryKey": "turf-inner",
+      "rail": "A",
+      "straightM": 310
+    },
+    {
+      "venue": "中山",
+      "number": 4,
+      "course": "障害・芝→ダート",
+      "distance": 2880,
+      "geometryKey": "jump",
+      "rail": null,
+      "straightM": null,
+      "finishSurface": "dirt",
+      "finishGeometryKey": "dirt"
+    },
+    {
+      "venue": "中山",
+      "number": 5,
+      "course": "芝・右外",
+      "distance": 1200,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 310
+    },
+    {
+      "venue": "中山",
+      "number": 6,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "中山",
+      "number": 7,
+      "course": "芝・右",
+      "distance": 2500,
+      "geometryKey": "turf-inner",
+      "rail": "A",
+      "straightM": 310
+    },
+    {
+      "venue": "中山",
+      "number": 8,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "中山",
+      "number": 9,
+      "course": "芝・右外",
+      "distance": 1200,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 310
+    },
+    {
+      "venue": "中山",
+      "number": 10,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "中山",
+      "number": 11,
+      "course": "芝・右外",
+      "distance": 1200,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 310
+    },
+    {
+      "venue": "中山",
+      "number": 12,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 308
+    },
+    {
+      "venue": "阪神",
+      "number": 1,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 2,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 3,
+      "course": "芝・右",
+      "distance": 1400,
+      "geometryKey": "turf-inner",
+      "rail": "A",
+      "straightM": 356.5
+    },
+    {
+      "venue": "阪神",
+      "number": 4,
+      "course": "芝・右",
+      "distance": 2000,
+      "geometryKey": "turf-inner",
+      "rail": "A",
+      "straightM": 356.5
+    },
+    {
+      "venue": "阪神",
+      "number": 5,
+      "course": "芝・右外",
+      "distance": 1600,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 473.6
+    },
+    {
+      "venue": "阪神",
+      "number": 6,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 7,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 8,
+      "course": "ダート・右",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 9,
+      "course": "芝・右外",
+      "distance": 1800,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 473.6
+    },
+    {
+      "venue": "阪神",
+      "number": 10,
+      "course": "芝・右外",
+      "distance": 1800,
+      "geometryKey": "turf-outer",
+      "rail": "A",
+      "straightM": 473.6
+    },
+    {
+      "venue": "阪神",
+      "number": 11,
+      "course": "ダート・右",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 352.7
+    },
+    {
+      "venue": "阪神",
+      "number": 12,
+      "course": "芝・右",
+      "distance": 1400,
+      "geometryKey": "turf-inner",
+      "rail": "A",
+      "straightM": 356.5
+    },
+    {
+      "venue": "中京",
+      "number": 1,
+      "course": "ダート・左",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 2,
+      "course": "ダート・左",
+      "distance": 1200,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 3,
+      "course": "ダート・左",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 4,
+      "course": "芝・左",
+      "distance": 1200,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 412.5
+    },
+    {
+      "venue": "中京",
+      "number": 5,
+      "course": "芝・左",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 412.5
+    },
+    {
+      "venue": "中京",
+      "number": 6,
+      "course": "ダート・左",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 7,
+      "course": "芝・左",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 412.5
+    },
+    {
+      "venue": "中京",
+      "number": 8,
+      "course": "ダート・左",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 9,
+      "course": "芝・左",
+      "distance": 2200,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 412.5
+    },
+    {
+      "venue": "中京",
+      "number": 10,
+      "course": "芝・左",
+      "distance": 1600,
+      "geometryKey": "turf",
+      "rail": "A",
+      "straightM": 412.5
+    },
+    {
+      "venue": "中京",
+      "number": 11,
+      "course": "ダート・左",
+      "distance": 1800,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    },
+    {
+      "venue": "中京",
+      "number": 12,
+      "course": "ダート・左",
+      "distance": 1400,
+      "geometryKey": "dirt",
+      "rail": null,
+      "straightM": 410.7
+    }
+  ]
+}

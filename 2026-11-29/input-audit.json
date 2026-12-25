@@ -1,0 +1,3596 @@
+{
+  "date": "2026-11-29",
+  "retained": "Race conditions, horse age/sex, jockey, weight, pedigree, historical performance only. Current scratches retained.",
+  "excluded": "Current/historical market odds, popularity, ticket counts and payouts. Independent venue evaluators read only clean facts. No previous-day forecast reused.",
+  "files": [
+    {
+      "file": "tokyo.json",
+      "sha256": "39cde36cf5ad8497cc08f49b232ce1026e7044071262976ea06bd5e811db1ba3",
+      "races": 12,
+      "runners": 176
+    },
+    {
+      "file": "kyoto.json",
+      "sha256": "2a0fa50f82563120372f0cea3194fd01feb94feb5724ee4a2729501452013122",
+      "races": 12,
+      "runners": 151
+    }
+  ],
+  "historyRecords": 908,
+  "declaredHorses": 327,
+  "activeHorses": 326,
+  "withdrawals": [
+    {
+      "venue": "京都",
+      "race": 12,
+      "number": 16,
+      "name": "ビッグシーザー",
+      "status": "取消"
+    }
+  ],
+  "raceCount": 24,
+  "researchStartedAt": "2026-11-29T10:40:29+09:00",
+  "factSnapshot": "11月29日10:42〜10:43取得・10:50再確認の東京・京都全24レースの公式出馬表。327登録、京都12Rビッグシーザーの出走取消を除く326頭。騎手・厩舎の年間は11月28日締め、直近4週間は11月1〜28日全264レース・3,703実出走。当日10:43時点は両場とも曇・芝良・ダート良。11月29日の結果、市場オッズ・人気は使用しない。馬体重・調教時計・映像は未反映。公開後の取消・乗替・馬場変更は自動更新されない。発走後に作成したレースは事前予想の実績には含めない。",
+  "annualUpdateNote": "公式年間は11月28日締め。騎手・調教師の全国表を取得し、11月22日までの確認済み合計に11月23日・28日の全48レース・696実出走を加算して整合を確認。平地・障害別は11月28日更新プロフィールを優先し、未掲載分のみ過去の確認済み基準と両日の実走で補完しています。",
+  "positionPolicy": "過去通過順・今回騎手との実走・条件別成績・厩舎の起用・隊列と実コースから推定。内外は仮説。新馬・障害・資料不足・取消は全頭を理由付き保留欄に掲載。映像は不使用。",
+  "cardParsingAudit": {
+    "races": [
+      {
+        "venue": "tokyo",
+        "race": 1,
+        "horses": 16,
+        "historyRecords": 38,
+        "rawSha256": "96bb3437df0adeac63c5e251eae7ca431753e63fcbf1bf46ca69a2fd54b8357b"
+      },
+      {
+        "venue": "tokyo",
+        "race": 2,
+        "horses": 15,
+        "historyRecords": 24,
+        "rawSha256": "d94a5cfc590d91e712bc291d83598ae8a6a33b7546cf898e13239064f7318a01"
+      },
+      {
+        "venue": "tokyo",
+        "race": 3,
+        "horses": 13,
+        "historyRecords": 30,
+        "rawSha256": "f092a87c1c513f0d4680cce7201837cb795467cdb248a98b5090af513da846a0"
+      },
+      {
+        "venue": "tokyo",
+        "race": 4,
+        "horses": 18,
+        "historyRecords": 45,
+        "rawSha256": "063c9fe3f403fc1c83a1f483cf7f89195f3629c5169e1b04c603bc46244f3276"
+      },
+      {
+        "venue": "tokyo",
+        "race": 5,
+        "horses": 11,
+        "historyRecords": 0,
+        "rawSha256": "d9c6e4c76dc76f0f7fc6f9b6b287f8db11d1e6416fef17eeb4dee7f80c5c749c"
+      },
+      {
+        "venue": "tokyo",
+        "race": 6,
+        "horses": 11,
+        "historyRecords": 0,
+        "rawSha256": "e760a3e0761b92a5bd2359f6b1e5ab7fde63d0873ee9d0e9ee6eb25e836e825e"
+      },
+      {
+        "venue": "tokyo",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 60,
+        "rawSha256": "3a5550c796b9b57dad88ec4d5dca365ddfd3175c01cd2427b83dfbd633e70cb8"
+      },
+      {
+        "venue": "tokyo",
+        "race": 8,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "360dc4b4cb460075bb524ffb127efc7bd0cc9ac6e85d706bc6a567ba32c98b13"
+      },
+      {
+        "venue": "tokyo",
+        "race": 9,
+        "horses": 16,
+        "historyRecords": 35,
+        "rawSha256": "9ab1e05516643af170d4da69ae329c9e5025669716e820f806a543b3699153ca"
+      },
+      {
+        "venue": "tokyo",
+        "race": 10,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "9d74b6947058ee037a2e858400081e75e2194b85b617895b7164782f3d47fe4b"
+      },
+      {
+        "venue": "tokyo",
+        "race": 11,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "cb79b802378a8acba99d26aac7c28756389f54686972eb45e5516396c5df971e"
+      },
+      {
+        "venue": "tokyo",
+        "race": 12,
+        "horses": 18,
+        "historyRecords": 72,
+        "rawSha256": "95942f7c1e7295433d5e9ec8fc8abae60570ac29ff049e95b47e6e556c7c39f6"
+      },
+      {
+        "venue": "kyoto",
+        "race": 1,
+        "horses": 12,
+        "historyRecords": 21,
+        "rawSha256": "85fe2f9c1be4ad1568694521074a2738e7d2c2c7efc050a7dc241b93b3191f53"
+      },
+      {
+        "venue": "kyoto",
+        "race": 2,
+        "horses": 10,
+        "historyRecords": 19,
+        "rawSha256": "b04639855d219e9fce657e51816ab19e05487a725604e73c49e52218048dc3a5"
+      },
+      {
+        "venue": "kyoto",
+        "race": 3,
+        "horses": 13,
+        "historyRecords": 0,
+        "rawSha256": "276660d80e98f6a9583f9e4befeb17ed8f65c936ed6a2cbfa92c61eae8646a5c"
+      },
+      {
+        "venue": "kyoto",
+        "race": 4,
+        "horses": 14,
+        "historyRecords": 56,
+        "rawSha256": "ec06b568eca1e9b8236f9ec32dc51085e2d0f768118fd4b4881b4757cc6ee468"
+      },
+      {
+        "venue": "kyoto",
+        "race": 5,
+        "horses": 9,
+        "historyRecords": 36,
+        "rawSha256": "6babaafe85e13f11b010a86227804275f4fae4ad1a47337a3182eb5c2d8f7d9a"
+      },
+      {
+        "venue": "kyoto",
+        "race": 6,
+        "horses": 14,
+        "historyRecords": 0,
+        "rawSha256": "d048ce515b5d25b214a30334bcb447c9cc6f01f4fc9ea3f4c2178f56bc5eb6e8"
+      },
+      {
+        "venue": "kyoto",
+        "race": 7,
+        "horses": 15,
+        "historyRecords": 60,
+        "rawSha256": "7c6e2400e28c9c4326369737df17de5c1128d1eb230406e348f18026bb4134a5"
+      },
+      {
+        "venue": "kyoto",
+        "race": 8,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "630a48f9b69fe974e58903841577ae275d5e5ba663b2832f846fbd2e56e7b962"
+      },
+      {
+        "venue": "kyoto",
+        "race": 9,
+        "horses": 8,
+        "historyRecords": 20,
+        "rawSha256": "fff48196898a8b36798d94b4fc3c2d483e5eb80597c00d5acee74d2d5d7459f6"
+      },
+      {
+        "venue": "kyoto",
+        "race": 10,
+        "horses": 13,
+        "historyRecords": 52,
+        "rawSha256": "5b0248e423a1ed38dc040f55842211e4e284cf044d5e396e679160294eb0b729"
+      },
+      {
+        "venue": "kyoto",
+        "race": 11,
+        "horses": 12,
+        "historyRecords": 48,
+        "rawSha256": "3c32206a18256ed4c1f997f9f8499b6390ff488c90c4fce5dfd42a9638c5a5f7"
+      },
+      {
+        "venue": "kyoto",
+        "race": 12,
+        "horses": 18,
+        "historyRecords": 72,
+        "rawSha256": "f5989a4515ac43e27b7bd78bee9ec696f6f8adaf65e4a06ccc77ecdd30a32392"
+      }
+    ],
+    "sourcePolicy": "DOM allowlist; odds and current/past popularity nodes never read; 11/29 results not fetched"
+  },
+  "domAllowlistAudit": {
+    "passed": true,
+    "jumpRaces": 1,
+    "horses": 327,
+    "active": 326,
+    "historyRecords": 908,
+    "races": 24,
+    "marketNodeReads": 0,
+    "guardedClasses": [
+      "odds",
+      "odds_line",
+      "pop",
+      "pop_rank"
+    ],
+    "horseNamesMatchCurrentNameLinks": true,
+    "allSexAgeWeightJockeyFromCurrentJockeyCell": true,
+    "allTrainersMatchCurrentHorseCell": true,
+    "allHistoryDatesBeforeTarget": true,
+    "allFlat": false,
+    "withdrawals": [
+      {
+        "venue": "京都",
+        "race": 12,
+        "number": 16,
+        "name": "ビッグシーザー",
+        "status": "取消"
+      }
+    ],
+    "declarationTimeOverrides": [
+      {
+        "venue": "東京",
+        "race": 1,
+        "calendarTime": "09:30",
+        "declarationTime": "09:31"
+      },
+      {
+        "venue": "東京",
+        "race": 11,
+        "calendarTime": "15:00",
+        "declarationTime": "15:01"
+      },
+      {
+        "venue": "京都",
+        "race": 7,
+        "calendarTime": "13:00",
+        "declarationTime": "13:01"
+      },
+      {
+        "venue": "京都",
+        "race": 10,
+        "calendarTime": "14:40",
+        "declarationTime": "14:41"
+      }
+    ],
+    "noSourceMutation": true
+  },
+  "latestCardAudit": {
+    "date": "2026-11-29",
+    "firstFetch": "2026-11-29T01:50:51.741302+00:00",
+    "lastFetch": "2026-11-29T01:50:53.791932+00:00",
+    "raceCount": 24,
+    "registeredHorses": 327,
+    "activeHorses": 326,
+    "allRaceFactsUnchanged": true,
+    "trainerFactsUnchanged": true,
+    "checks": [
+      {
+        "venue": "tokyo",
+        "race": 1,
+        "registered": 16,
+        "active": 16,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 2,
+        "registered": 15,
+        "active": 15,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 3,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 4,
+        "registered": 18,
+        "active": 18,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 5,
+        "registered": 11,
+        "active": 11,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 6,
+        "registered": 11,
+        "active": 11,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 7,
+        "registered": 16,
+        "active": 16,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 8,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 9,
+        "registered": 16,
+        "active": 16,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 10,
+        "registered": 16,
+        "active": 16,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 11,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "tokyo",
+        "race": 12,
+        "registered": 18,
+        "active": 18,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 1,
+        "registered": 12,
+        "active": 12,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 2,
+        "registered": 10,
+        "active": 10,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 3,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 4,
+        "registered": 14,
+        "active": 14,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 5,
+        "registered": 9,
+        "active": 9,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 6,
+        "registered": 14,
+        "active": 14,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 7,
+        "registered": 15,
+        "active": 15,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 8,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 9,
+        "registered": 8,
+        "active": 8,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 10,
+        "registered": 13,
+        "active": 13,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 11,
+        "registered": 12,
+        "active": 12,
+        "raceFactsUnchanged": true
+      },
+      {
+        "venue": "kyoto",
+        "race": 12,
+        "registered": 18,
+        "active": 17,
+        "raceFactsUnchanged": true
+      }
+    ],
+    "marketFieldsRead": false,
+    "targetDayResultsRead": false
+  },
+  "courseAudit": {
+    "date": "2026-11-29",
+    "checkedAt": "2026-11-29T10:44:30+09:00",
+    "raceCount": 24,
+    "flatRaces": 23,
+    "jumpRaces": 1,
+    "cardsMatched": true,
+    "rails": {
+      "東京": "C",
+      "京都": "C"
+    },
+    "currentGoing": {
+      "fetchedAt": "2026-11-29T01:43:15+00:00",
+      "sourceUrl": "https://www.jra.go.jp/JRADB/accessJ.html?CNAME=pw01iwtS3%2FCD",
+      "sourceScript": "https://www.jra.go.jp/keiba/baba/_js/baba2025.js",
+      "sha256": "ad4325ac75a9da52eaebdf4670d79c395b38e010b467a3a4091f3d9ed2a21e79",
+      "kaisai_info": [
+        {
+          "sort": "A",
+          "kaisai_ymd": "20261129",
+          "weather": "曇",
+          "ba_s": "良",
+          "ba_d": "良"
+        },
+        {
+          "sort": "B",
+          "kaisai_ymd": "20261129",
+          "weather": "曇",
+          "ba_s": "良",
+          "ba_d": "良"
+        }
+      ]
+    },
+    "sourcePageFetches": [
+      {
+        "name": "calendar",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1129.html",
+        "sha256": "6d91566d34731a6b5c37700086f6793475496c9650f24e3bc87c391d8786ba47",
+        "bytes": 66019,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:55+00:00"
+      },
+      {
+        "name": "tokyo-course",
+        "url": "https://www.jra.go.jp/facilities/race/tokyo/course/",
+        "sha256": "cbe7a5b86836fcd06db22206128949849b12545d3d87c8638ebb05e80173e8ad",
+        "bytes": 69289,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:55+00:00"
+      },
+      {
+        "name": "kyoto-course",
+        "url": "https://www.jra.go.jp/facilities/race/kyoto/course/",
+        "sha256": "5c1bf50afa87ab5462b11615fc56ff7b0fd8f2ec3531d6969e0942c300be3097",
+        "bytes": 71153,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:55+00:00"
+      },
+      {
+        "name": "tokyo-schedule",
+        "url": "https://www.jra.go.jp/keiba/baba/overview/2026_4-5_tokyo.html",
+        "sha256": "960268b69e1d2cc0cd6fa33c32d14d79f59732bc990e795b3a1e602e7cc46238",
+        "bytes": 63873,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:55+00:00"
+      },
+      {
+        "name": "kyoto-schedule",
+        "url": "https://www.jra.go.jp/keiba/baba/overview/2026_4-5_kyoto.html",
+        "sha256": "2beabf7e2dd41fd9685bfb28e74ffb89aedd05e5c379c422777fe6448c081d9d",
+        "bytes": 64496,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:56+00:00"
+      },
+      {
+        "name": "tokyo-baba",
+        "url": "https://www.jra.go.jp/keiba/baba/index.html",
+        "sha256": "a82410f12b3b444f1bef55c40a114ad4bc4e36d26e03ad987f1e072bffcd5f03",
+        "bytes": 75692,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:56+00:00"
+      },
+      {
+        "name": "kyoto-baba",
+        "url": "https://www.jra.go.jp/keiba/baba/index2.html",
+        "sha256": "df7c0ebb1428e61e881716c798dd830209eaa70b441f676ce3b5df31272fc192",
+        "bytes": 73684,
+        "encoding": "cp932",
+        "fetchedAt": "2026-11-29T01:41:56+00:00"
+      }
+    ],
+    "geometryPreservedFromVerifiedOfficialMap": true,
+    "targetDayResultsRead": false,
+    "marketDataRead": false,
+    "stagedOnly": true
+  },
+  "annualCoverageAudit": {
+    "generatedAt": "2026-11-29T01:46:06.845694+00:00",
+    "cutoff": "2026-11-28",
+    "checks": {
+      "jockey": {
+        "baselineRowsSevenIntegerVerified": 180,
+        "directProfileSplits": 129,
+        "splitIncrementsVerified": 132,
+        "unavailableSplits": 48,
+        "newRowsFullyObserved": 4,
+        "newRowsObservedSplits": 2,
+        "derivedSplits": 3,
+        "officialZeroSplits": 2
+      },
+      "trainer": {
+        "baselineRowsSevenIntegerVerified": 230,
+        "directProfileSplits": 187,
+        "splitIncrementsVerified": 189,
+        "unavailableSplits": 41,
+        "derivedSplits": 2,
+        "newRowsFullyObserved": 4,
+        "officialZeroSplits": 4
+      }
+    },
+    "courseRowsIncrementVerified": 259,
+    "currentRunnerCoverage": {
+      "registeredHorses": 327,
+      "activeHorses": 326,
+      "currentJockeys": 101,
+      "currentTrainers": 158,
+      "missingJockeys": [],
+      "missingTrainers": [],
+      "jockeySplits": 101,
+      "trainerSplits": 158,
+      "missingTrainerSplits": []
+    },
+    "increment": {
+      "cutoff": "2026-11-28",
+      "officialLeadingCutoff": "2026-11-28",
+      "baseCutoff": "2026-11-22",
+      "derivedCutoff": "2026-11-28",
+      "cutoffIsPartial": false,
+      "fullDay": true,
+      "asOf": "2026-11-29T01:46:06.845694+00:00",
+      "incrementRaces": 48,
+      "incrementRegistered": 697,
+      "incrementStarts": 696,
+      "incrementInput": "recent/added-results-clean.json",
+      "incrementHash": "391f2336a31298daeb6fb108958452aff76b85733e0abaa2147c9e3a9d524b93",
+      "raceIds": [
+        "2026-11-23-fukushima-1",
+        "2026-11-23-fukushima-10",
+        "2026-11-23-fukushima-11",
+        "2026-11-23-fukushima-12",
+        "2026-11-23-fukushima-2",
+        "2026-11-23-fukushima-3",
+        "2026-11-23-fukushima-4",
+        "2026-11-23-fukushima-5",
+        "2026-11-23-fukushima-6",
+        "2026-11-23-fukushima-7",
+        "2026-11-23-fukushima-8",
+        "2026-11-23-fukushima-9",
+        "2026-11-23-tokyo-1",
+        "2026-11-23-tokyo-10",
+        "2026-11-23-tokyo-11",
+        "2026-11-23-tokyo-12",
+        "2026-11-23-tokyo-2",
+        "2026-11-23-tokyo-3",
+        "2026-11-23-tokyo-4",
+        "2026-11-23-tokyo-5",
+        "2026-11-23-tokyo-6",
+        "2026-11-23-tokyo-7",
+        "2026-11-23-tokyo-8",
+        "2026-11-23-tokyo-9",
+        "2026-11-28-kyoto-1",
+        "2026-11-28-kyoto-10",
+        "2026-11-28-kyoto-11",
+        "2026-11-28-kyoto-12",
+        "2026-11-28-kyoto-2",
+        "2026-11-28-kyoto-3",
+        "2026-11-28-kyoto-4",
+        "2026-11-28-kyoto-5",
+        "2026-11-28-kyoto-6",
+        "2026-11-28-kyoto-7",
+        "2026-11-28-kyoto-8",
+        "2026-11-28-kyoto-9",
+        "2026-11-28-tokyo-1",
+        "2026-11-28-tokyo-10",
+        "2026-11-28-tokyo-11",
+        "2026-11-28-tokyo-12",
+        "2026-11-28-tokyo-2",
+        "2026-11-28-tokyo-3",
+        "2026-11-28-tokyo-4",
+        "2026-11-28-tokyo-5",
+        "2026-11-28-tokyo-6",
+        "2026-11-28-tokyo-7",
+        "2026-11-28-tokyo-8",
+        "2026-11-28-tokyo-9"
+      ],
+      "note": "11/28締めの公式年間表を取得。11/22確認済み年間値に11/23・11/28の全48Rを一度加え、公式表の7整数と照合。平地・障害別は11/28公式プロフィールを優先し、未掲載者のみ確認済み基準と全実走で補完。"
+    },
+    "marketDataUsed": false,
+    "targetDateResultsUsed": false,
+    "officialRankCopiedNotRecomputed": true,
+    "sourceProfileCutoffs": [
+      "2026-11-28"
+    ],
+    "outputHashes": {
+      "jockey-annual.json": "fdc720fce87d2c21eb230e1b2a9cd3c49ad98917e0c7191a2ca3c3045254cbcc",
+      "trainer-annual-all.json": "33d67add84bf3a6ae64152d144a85be92191e625d735ad228a37fc710c180ae4",
+      "trainer-annual.json": "d93a854d021186efccc77cc71c6024892c52a0946cfab01be6614125c43b3d56",
+      "jockey-annual-courses.json": "6f40d1a3b14483d0fbefbbc24aaa7817c51d43c16b010e27db91e4352c8ed8c6",
+      "leading-ranks-entry.json": "3932a66dc05990137128a576c5b6c7e4714f42c5d5941c35d8ce398cc0df46f7"
+    }
+  },
+  "recentAggregationAudit": {
+    "periodStart": "2026-11-01",
+    "periodEnd": "2026-11-28",
+    "lastRaceDate": "2026-11-28",
+    "calendarDays": 28,
+    "coverageStatus": "complete",
+    "snapshot": {
+      "type": "full-final-day",
+      "asOf": "2026-11-29T01:42:36+00:00",
+      "asOfJST": "2026-11-29T10:42:36+09:00",
+      "selectionFrozenAt": "2026-11-29T01:42:30+00:00",
+      "selectionFrozenAtJST": "2026-11-29T10:42:30+09:00",
+      "resultsFetchedThrough": "2026-11-29T01:42:36+00:00",
+      "completeThroughDate": "2026-11-28",
+      "partialDate": null,
+      "includedFinalDayRaces": 24,
+      "scheduledFinalDayRaces": 24,
+      "includedFinalDayStarts": 337,
+      "includedRaceSet": [
+        {
+          "venue": "tokyo",
+          "raceNumber": 1
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 2
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 3
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 4
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 5
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 6
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 7
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 8
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 9
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 10
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 11
+        },
+        {
+          "venue": "tokyo",
+          "raceNumber": 12
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 1
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 2
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 3
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 4
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 5
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 6
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 7
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 8
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 9
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 10
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 11
+        },
+        {
+          "venue": "kyoto",
+          "raceNumber": 12
+        }
+      ],
+      "excludedIncompleteResults": [],
+      "policy": "All JRA results through November 28; no November 29 result request. Final November 28 24 races are complete."
+    },
+    "races": 264,
+    "registered": 3715,
+    "starts": 3703,
+    "totals": {
+      "rides": 3703,
+      "starts": 3703,
+      "registered": 3715,
+      "wins": 264,
+      "seconds": 266,
+      "thirds": 263,
+      "nonFinishers": 12,
+      "withdrawn": 12,
+      "fieldAdjustedExpectedWins": 264.0,
+      "winRate": 0.07129354577369701,
+      "top2Rate": 0.1431271941668917,
+      "top3Rate": 0.21415068863083986,
+      "meanFieldSize": 14.55981636510937
+    },
+    "observedTrainerCount": 189,
+    "declaredTrainerCount": 158,
+    "declaredTrainerCoverageStatus": "complete",
+    "interpretation": "Observed usage and outcomes, not direct evidence of intent or causal trainer skill.",
+    "annualCrossCheck": {
+      "status": "passed",
+      "cutoff": "2026-11-28",
+      "jockeysChecked": 134,
+      "jockeysComparedOrExplicitlyMissing": 134,
+      "trainersChecked": 193,
+      "checks": {
+        "jockeyTotals": 536,
+        "jockeyDisciplineSplits": 532,
+        "trainerTotals": 772,
+        "trainerDisciplineSplits": 1528
+      },
+      "trainersWithUnavailableAnnualSplits": [
+        "山崎裕也",
+        "笹野博司"
+      ],
+      "jockeysWithUnavailableAnnualSplits": [
+        "岡田祥嗣",
+        "渡辺竜也",
+        "野畑凌"
+      ],
+      "jockeysAbsentAnnualTable": [],
+      "trainersAbsentAnnualTable": [],
+      "missingSplitPolicy": "All available annual totals/splits compared with recent counts. Missing historical-only category baselines remain unknown, never zero-filled. Current edition all riders/trainers have category baselines.",
+      "sourceJockeys": "https://www.jra.go.jp/JRAEN/AP/leading/jockeys",
+      "sourceTrainers": "https://www.jra.go.jp/JRADB/accessK.html",
+      "verifiedAt": "2026-11-29T01:47:31.648492+00:00",
+      "currentEditionTrainerSubsetMatchesFullAnnual": true,
+      "fullFinalDaySnapshotMatched": true,
+      "officialLeadingCutoff": "2026-11-28",
+      "asOf": "2026-11-29T10:42:36+09:00",
+      "incrementRaces": 48,
+      "incrementStarts": 696,
+      "incrementRegistered": 697,
+      "incrementHash": "391f2336a31298daeb6fb108958452aff76b85733e0abaa2147c9e3a9d524b93",
+      "excludedIncompleteResults": [],
+      "currentEditionTrainerCoverage": 158,
+      "currentEditionJockeyCoverage": 101,
+      "sourceHashes": {
+        "nov29-research/annual/jockey-annual.json": "fdc720fce87d2c21eb230e1b2a9cd3c49ad98917e0c7191a2ca3c3045254cbcc",
+        "nov29-research/annual/trainer-annual-all.json": "33d67add84bf3a6ae64152d144a85be92191e625d735ad228a37fc710c180ae4",
+        "nov29-research/annual/trainer-annual.json": "d93a854d021186efccc77cc71c6024892c52a0946cfab01be6614125c43b3d56"
+      }
+    },
+    "sourceIndex": "https://www.jra.go.jp/datafile/seiseki/report/2026.html",
+    "inputReuseSha256": "460b28cc779990a26338197a388b170bf3adee3475a559863edd2fe4655744cb",
+    "addedSources": [
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01srl10052026050720261128%2F42",
+        "rawSha256": "b2187ec44ee262df4a0fc057c752311523a8eb32af9d655dad32761b99b60155",
+        "races": 12,
+        "partialDay": false,
+        "fetchedAt": "2026-11-29T01:42:30+00:00",
+        "resultFetchStartedAt": "2026-11-29T01:42:30+00:00",
+        "resultFetchedThrough": "2026-11-29T01:42:31+00:00",
+        "method": "DOM allowlist with market-node text guard; final result horse names/numbers/trainers checked against declarations."
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01srl10082026050720261128%2F20",
+        "rawSha256": "cdc42cab5a19035218b4ebd44d4fab1472b1581b5a75c7c46041c88f4dc97cc2",
+        "races": 12,
+        "partialDay": false,
+        "fetchedAt": "2026-11-29T01:42:30+00:00",
+        "resultFetchStartedAt": "2026-11-29T01:42:32+00:00",
+        "resultFetchedThrough": "2026-11-29T01:42:33+00:00",
+        "method": "DOM allowlist with market-node text guard; final result horse names/numbers/trainers checked against declarations."
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01srl10052026050620261123%2F68",
+        "rawSha256": "1fe969413b939f14acecb79a16850bc7bfd5608eed6bc9e383e0f8d11c256042",
+        "races": 12,
+        "partialDay": false,
+        "fetchedAt": "2026-11-29T01:42:30+00:00",
+        "resultFetchStartedAt": "2026-11-29T01:42:33+00:00",
+        "resultFetchedThrough": "2026-11-29T01:42:34+00:00",
+        "method": "DOM allowlist with market-node text guard; final result horse names/numbers/trainers checked against declarations."
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "url": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01srl10032026030620261123%2F72",
+        "rawSha256": "1516cf0e940143a52f54372c6a5f0572f8935dbd6272c954a162a03011da354d",
+        "races": 12,
+        "partialDay": false,
+        "fetchedAt": "2026-11-29T01:42:30+00:00",
+        "resultFetchStartedAt": "2026-11-29T01:42:34+00:00",
+        "resultFetchedThrough": "2026-11-29T01:42:36+00:00",
+        "method": "DOM allowlist with market-node text guard; final result horse names/numbers/trainers checked against declarations."
+      }
+    ],
+    "ridersObserved": 132,
+    "ridersDeclared": 101,
+    "declaredJockeyCoverageStatus": "complete",
+    "registeredPairs": 2301,
+    "startedPairs": 2296,
+    "allRaceMetadataVerified": true,
+    "allAddedHorseNamesPriorCardMatched": true,
+    "allAddedTrainerNamesPriorCardMatched": true,
+    "officialMeetingIndexCoverage": {
+      "expectedDayVenues": 22,
+      "observedDayVenues": 22,
+      "matched": true
+    },
+    "pastOnly": true,
+    "marketFieldsAbsent": true,
+    "aggregateSumsMatch": true,
+    "pairShareSumsMatch": true,
+    "addedResultAudit": [
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 1,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 1,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "1935611ab55b9daf4c823cb9cffa46f47a820c281cc41804dfc4d3d02c729015"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 2,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "6cccbf2ff2b1ac546bf16e779582515f51e8dc3aad35ed60175a15cdb87eca59"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 3,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "78c08801660c564bab86585642a36787de946bfa892c085f4009aa0957b182f6"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 4,
+        "registered": 10,
+        "started": 10,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "f1fbbaba4b2cca2bc5cfba165b3a68fa97e8dd8227b57d36c9d86dee11656068"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 5,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "e98467d5ea020316c91ccb256f4ebc25ed5b3dacd48101ce53b0224c2c624c3f"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 6,
+        "registered": 8,
+        "started": 8,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "edab2f0ba8800dbcb37c316cbcb33d3700b9847b569b2cc264b99a438ced1b53"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 7,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "98995809a73fb5c4b6355da9dee030007e4c9d1690a2b498aec6c10029f6969c"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 8,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "ddd8131f3199463e5a7015e280fea9e77ba9b1b9d68dd0a9b23764e43cdab6db"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 9,
+        "registered": 14,
+        "started": 14,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 1,
+        "rawSha256": "d17836e71a0cde4cffd38eea59347321abb703513dadd4751cf8a49f80b03766"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 10,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "912efb69ec8b51c67b21b05ce73aebf1550e671adb0ca8ffd88511d339550f0b"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 11,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "84a90a3e56dd19cfabfc48a0bf163bf17a870d8a85e471e38f0c7232b6b1a1ea"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "tokyo",
+        "race": 12,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "6650ee3b705f782d68ea10a8d19189c9052085f54d2420a3232b26ca229ce80d"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 1,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "187d4e7157d1f7e0a2c2a510ebd1792883d894a8de1ea0c59aae91d8d620de13"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 2,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "ac2a2b6ead221ffaf42241841c06f2e71f8125bb5bbc866e59c1c69808dc58c3"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 3,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "d04845fae9dacadb647ebbe450958d3d6f132ca2c9fb4f89a19987780a0d59dc"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 4,
+        "registered": 7,
+        "started": 7,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "58e0694b765b14c532edaa353dcb0be08d5be8e41f945d2e2d25e5a3eb9d5a06"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 5,
+        "registered": 13,
+        "started": 13,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "636394d27ecbbb39917b2c50e8a9d399d861489c97e48a00fe645572fac1b5c0"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 6,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "c7ae49756216520c2e000fa572212c2d5e99a404dcf1a7b03ec500b570259333"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 7,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "f3e4ccf9e5aa23bce2cb43edbdfdb61ea592cd186bae0701eb450673de689eb1"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 8,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "9c9f35f30f515bd3abc0f03d9832ccaf7c0a44693c831929478e5288acc83f59"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 9,
+        "registered": 13,
+        "started": 13,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "9e322820e7c0c1ac000d293bf3cc559d24be415dc981d6e0028da11a71f2c6fb"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 10,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "ffcc31dc00ea8f44c99a367f7ed5d65b3431cd0ac7096bbab14dbc908e525504"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 11,
+        "registered": 11,
+        "started": 10,
+        "nonFinishers": 0,
+        "withdrawn": 1,
+        "tieWithPrevious": 0,
+        "rawSha256": "c5c782f76e775912067aac1fbbb46cab8631421db97117b930dc73e592156244"
+      },
+      {
+        "date": "2026-11-28",
+        "venue": "kyoto",
+        "race": 12,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "c8cb095f48f551e34e04397471e21e5ebb0699118a9cfff38e088059be574393"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 1,
+        "registered": 13,
+        "started": 13,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "b89f3088670f4d4e85c0fbb7bf748dfccc3c7e4ec96641252d8c630432975201"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 2,
+        "registered": 17,
+        "started": 17,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "e3362a9762954b7bcb05a06efff5f8fcd2c2d93cae7dc40f00862992473ae3ad"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 3,
+        "registered": 11,
+        "started": 11,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "bc5a3117bcb5112fe0475a4630f1e9228636cebfea95c081e5fa28ea6a7ef02b"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 4,
+        "registered": 14,
+        "started": 14,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "29239bcd17df44c71dddbdbb32ed1a197bcde68dfd9472ff51e1a3e388f25a30"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 5,
+        "registered": 14,
+        "started": 14,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "c06b17ddb53608753fe6709f7a0ddb7f652c818107d634ebb1dcc6005c18b0dc"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 6,
+        "registered": 13,
+        "started": 13,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "7594523bfe31501d6de8f8a75abfbfc27b1cdb71ddf67117768034bae784a612"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 7,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "e2edaeb751273817d5e50b02d88c08900788e65fb369e8a00cbb607cbf2f2515"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 8,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "1d60c5335c2ef081cf1438985de77ee53b71e8aea28c65cff4a5494bf52fe8e5"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 9,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "777cf3cf639b2a2893c41655b42fad875bdcb6200d9acf5883e1e39679030ba8"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 10,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "295b14134cd8698ad5e1fe99b236d4c8e3f382fe54dc425387088e5c47ef97db"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 11,
+        "registered": 12,
+        "started": 12,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "df249acb9c7c3024c10de2c83d7c763a21ca8f89b30da1581ab0a807d35e9a48"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "tokyo",
+        "race": 12,
+        "registered": 18,
+        "started": 18,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "ce56e54caaa9d9860ba73c81f9f91ea73b22c9eaf846df3539f50ff7663e6b87"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 1,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 1,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "06563086af08c294dca3d29dc002493879affb2688e56c5b5417bf629378355b"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 2,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "1a87cdc0cfc4a138bb88246f274e2b562eef6900d0839247f3cd5ecd80acfe6a"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 3,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "3b5e46d4420434ecf1068b10490c7349dddb98c2bb631f4d1572b6ebe3553ba5"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 4,
+        "registered": 14,
+        "started": 14,
+        "nonFinishers": 2,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "e3a63de3ab68cd745cb7fd4d69b06ff4d7c183250b7363004a74bec86ea58bf6"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 5,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "9fec9f27d6eda196042262d8f92bfe2aedfe5923b0185727a89aa2055253edaf"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 6,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "3567f50c3f75c25283e68bca4b454f958577b74adf8be4b84f7d3b7ae739c4f4"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 7,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "e33fcd9a16aa6348b4078b7bd7d50bf7bd10af5c3168305374a81d4fad48349f"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 8,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "ff9638908bddc6dd8c13cb7fab98d137ff13ca74904f47dd6596b656ebf3c43e"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 9,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "b72b0b03e27ebc6af35ed31ba1515e591c70a9e5f95c45785d5eea8c80f51321"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 10,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "1f88e20571a5fd534308a69896dcd8d5f9c182d3971077a4902e53055214b39c"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 11,
+        "registered": 15,
+        "started": 15,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "9c96a2d2f185f0ebb90b78cf68f83828ff53c178b03f1d70ab81445dc694d9f7"
+      },
+      {
+        "date": "2026-11-23",
+        "venue": "fukushima",
+        "race": 12,
+        "registered": 16,
+        "started": 16,
+        "nonFinishers": 0,
+        "withdrawn": 0,
+        "tieWithPrevious": 0,
+        "rawSha256": "da468cf9164e343ea2ec03564e3e3cc54bec9d2c1b216e2df5fe322601963568"
+      }
+    ],
+    "officialCalendarCrossCheck": {
+      "status": "passed",
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1101.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "4回東京11日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "4回京都11日"
+            }
+          ],
+          "sha256": "10e9bc24d52114c525d4e04110c739fb4e00f8269e5832ad02cac6f0b1a00521",
+          "fetchedAt": "2026-11-29T01:46:56.874060+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-07",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1107.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京1日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都1日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島1日"
+            }
+          ],
+          "sha256": "15dcea4373b0e902fc295c99d7c4c2ccf07a246d29a5e8a766df72af4c5aa051",
+          "fetchedAt": "2026-11-29T01:46:56.915481+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-08",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1108.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京2日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都2日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島2日"
+            }
+          ],
+          "sha256": "895b24f6dd3b9d2cc36112b72728e76a8f93eb51f503c0fd95a0996852e59b5a",
+          "fetchedAt": "2026-11-29T01:46:56.874174+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-14",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1114.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京3日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都3日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島3日"
+            }
+          ],
+          "sha256": "cad456a2a6b38cc7d016569d4a01b2fb16eb02284d212f37e4f8e4f84adf6030",
+          "fetchedAt": "2026-11-29T01:46:57.172440+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-15",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1115.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京4日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都4日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島4日"
+            }
+          ],
+          "sha256": "483854ea69ded309c72c0e9ff43617d913e181b51d6f7498827b32b2e7ea7ab0",
+          "fetchedAt": "2026-11-29T01:46:57.226441+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-21",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1121.html",
+          "meetings": [
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都5日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島5日"
+            }
+          ],
+          "sha256": "b763e2e12048ed6fd855dfc9858ffb28851ab1062cc3e24b82cf7cb95b890928",
+          "fetchedAt": "2026-11-29T01:46:57.185635+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-22",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1122.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京5日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都6日"
+            }
+          ],
+          "sha256": "208d906273f6bb834f8e3ed285a1a6bf65760a9b6f563c16059a5ff99c84840a",
+          "fetchedAt": "2026-11-29T01:46:57.328518+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-23",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1123.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京6日"
+            },
+            {
+              "venue": "fukushima",
+              "races": 12,
+              "meeting": "3回福島6日"
+            }
+          ],
+          "sha256": "c75c74270adc09fccaacad22bb026b2b7d48feaf4d8b9e611dcd713d87c0de4b",
+          "fetchedAt": "2026-11-29T01:46:57.342435+00:00",
+          "matchesResultIndex": true
+        },
+        {
+          "date": "2026-11-28",
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1128.html",
+          "meetings": [
+            {
+              "venue": "tokyo",
+              "races": 12,
+              "meeting": "5回東京7日"
+            },
+            {
+              "venue": "kyoto",
+              "races": 12,
+              "meeting": "5回京都7日"
+            }
+          ],
+          "sha256": "752fedff93048811fa9f62840fc5e92a2f60eb472365aa62a31120706323fe35",
+          "fetchedAt": "2026-11-29T01:46:57.424679+00:00",
+          "matchesResultIndex": true
+        }
+      ],
+      "racingDates": 9,
+      "meetingDays": 22,
+      "races": 264,
+      "marketFieldsRead": false,
+      "scope": "Every racing date in official result index within November 1–28 independently checked against JRA day calendar venue and race count."
+    }
+  },
+  "recentAnnualAudit": {
+    "status": "passed",
+    "cutoff": "2026-11-28",
+    "jockeysChecked": 134,
+    "jockeysComparedOrExplicitlyMissing": 134,
+    "trainersChecked": 193,
+    "checks": {
+      "jockeyTotals": 536,
+      "jockeyDisciplineSplits": 532,
+      "trainerTotals": 772,
+      "trainerDisciplineSplits": 1528
+    },
+    "trainersWithUnavailableAnnualSplits": [
+      "山崎裕也",
+      "笹野博司"
+    ],
+    "jockeysWithUnavailableAnnualSplits": [
+      "岡田祥嗣",
+      "渡辺竜也",
+      "野畑凌"
+    ],
+    "jockeysAbsentAnnualTable": [],
+    "trainersAbsentAnnualTable": [],
+    "missingSplitPolicy": "All available annual totals/splits compared with recent counts. Missing historical-only category baselines remain unknown, never zero-filled. Current edition all riders/trainers have category baselines.",
+    "sourceJockeys": "https://www.jra.go.jp/JRAEN/AP/leading/jockeys",
+    "sourceTrainers": "https://www.jra.go.jp/JRADB/accessK.html",
+    "verifiedAt": "2026-11-29T01:47:31.648492+00:00",
+    "currentEditionTrainerSubsetMatchesFullAnnual": true,
+    "fullFinalDaySnapshotMatched": true,
+    "officialLeadingCutoff": "2026-11-28",
+    "asOf": "2026-11-29T10:42:36+09:00",
+    "incrementRaces": 48,
+    "incrementStarts": 696,
+    "incrementRegistered": 697,
+    "incrementHash": "391f2336a31298daeb6fb108958452aff76b85733e0abaa2147c9e3a9d524b93",
+    "excludedIncompleteResults": [],
+    "currentEditionTrainerCoverage": 158,
+    "currentEditionJockeyCoverage": 101,
+    "sourceHashes": {
+      "nov29-research/annual/jockey-annual.json": "fdc720fce87d2c21eb230e1b2a9cd3c49ad98917e0c7191a2ca3c3045254cbcc",
+      "nov29-research/annual/trainer-annual-all.json": "33d67add84bf3a6ae64152d144a85be92191e625d735ad228a37fc710c180ae4",
+      "nov29-research/annual/trainer-annual.json": "d93a854d021186efccc77cc71c6024892c52a0946cfab01be6614125c43b3d56"
+    }
+  },
+  "recentCalendarAudit": {
+    "status": "passed",
+    "dates": [
+      {
+        "date": "2026-11-01",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1101.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "4回東京11日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "4回京都11日"
+          }
+        ],
+        "sha256": "10e9bc24d52114c525d4e04110c739fb4e00f8269e5832ad02cac6f0b1a00521",
+        "fetchedAt": "2026-11-29T01:46:56.874060+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-07",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1107.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京1日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都1日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島1日"
+          }
+        ],
+        "sha256": "15dcea4373b0e902fc295c99d7c4c2ccf07a246d29a5e8a766df72af4c5aa051",
+        "fetchedAt": "2026-11-29T01:46:56.915481+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-08",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1108.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京2日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都2日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島2日"
+          }
+        ],
+        "sha256": "895b24f6dd3b9d2cc36112b72728e76a8f93eb51f503c0fd95a0996852e59b5a",
+        "fetchedAt": "2026-11-29T01:46:56.874174+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-14",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1114.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京3日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都3日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島3日"
+          }
+        ],
+        "sha256": "cad456a2a6b38cc7d016569d4a01b2fb16eb02284d212f37e4f8e4f84adf6030",
+        "fetchedAt": "2026-11-29T01:46:57.172440+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-15",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1115.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京4日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都4日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島4日"
+          }
+        ],
+        "sha256": "483854ea69ded309c72c0e9ff43617d913e181b51d6f7498827b32b2e7ea7ab0",
+        "fetchedAt": "2026-11-29T01:46:57.226441+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-21",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1121.html",
+        "meetings": [
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都5日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島5日"
+          }
+        ],
+        "sha256": "b763e2e12048ed6fd855dfc9858ffb28851ab1062cc3e24b82cf7cb95b890928",
+        "fetchedAt": "2026-11-29T01:46:57.185635+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-22",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1122.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京5日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都6日"
+          }
+        ],
+        "sha256": "208d906273f6bb834f8e3ed285a1a6bf65760a9b6f563c16059a5ff99c84840a",
+        "fetchedAt": "2026-11-29T01:46:57.328518+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-23",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1123.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京6日"
+          },
+          {
+            "venue": "fukushima",
+            "races": 12,
+            "meeting": "3回福島6日"
+          }
+        ],
+        "sha256": "c75c74270adc09fccaacad22bb026b2b7d48feaf4d8b9e611dcd713d87c0de4b",
+        "fetchedAt": "2026-11-29T01:46:57.342435+00:00",
+        "matchesResultIndex": true
+      },
+      {
+        "date": "2026-11-28",
+        "url": "https://www.jra.go.jp/keiba/calendar2026/2026/11/1128.html",
+        "meetings": [
+          {
+            "venue": "tokyo",
+            "races": 12,
+            "meeting": "5回東京7日"
+          },
+          {
+            "venue": "kyoto",
+            "races": 12,
+            "meeting": "5回京都7日"
+          }
+        ],
+        "sha256": "752fedff93048811fa9f62840fc5e92a2f60eb472365aa62a31120706323fe35",
+        "fetchedAt": "2026-11-29T01:46:57.424679+00:00",
+        "matchesResultIndex": true
+      }
+    ],
+    "racingDates": 9,
+    "meetingDays": 22,
+    "races": 264,
+    "marketFieldsRead": false,
+    "scope": "Every racing date in official result index within November 1–28 independently checked against JRA day calendar venue and race count."
+  },
+  "numericVerification": {
+    "races": 24,
+    "registeredHorses": 327,
+    "activeHorses": 326,
+    "placeSlotRaces": {
+      "3": 24
+    },
+    "placePartnerCombinationsChecked": 26808,
+    "maximumProbabilityError": 7.771561172376096e-16,
+    "minimumPlace": 1.0,
+    "riderNoEvidenceNeutralHorses": 4,
+    "allFactsPreserved": true,
+    "allProbabilityAndOddsChecksPassed": true,
+    "nonFiniteValues": 0,
+    "floatValuesChecked": 45867,
+    "archiveFilesUnchanged": [
+      "dist/data.json",
+      "dist/input-audit.json",
+      "dist/course-data.json",
+      "dist/2026-11-15/data.json",
+      "dist/2026-11-15/input-audit.json",
+      "dist/2026-11-15/course-data.json",
+      "dist/2026-11-21/data.json",
+      "dist/2026-11-21/input-audit.json",
+      "dist/2026-11-21/course-data.json",
+      "dist/2026-11-22/data.json",
+      "dist/2026-11-22/input-audit.json",
+      "dist/2026-11-22/course-data.json",
+      "dist/2026-11-23/data.json",
+      "dist/2026-11-23/input-audit.json",
+      "dist/2026-11-23/course-data.json"
+    ],
+    "withdrawalsVerified": [
+      [
+        "kyoto",
+        12,
+        16,
+        "取消"
+      ]
+    ],
+    "returnRate": 0.8,
+    "takeoutRate": 0.2
+  },
+  "componentVerification": {
+    "status": "passed",
+    "horsesVerified": 327,
+    "counts": {
+      "historicalRiderFactorsVerified": 327,
+      "horsesVerified": 327,
+      "flatHorseRowsVerified": 318,
+      "verifiedZeroAnnualHorseRows": 4,
+      "neutralNoEvidence": 4,
+      "jumpHorseRowsVerified": 9
+    },
+    "maximumStableFactorError": 0.0,
+    "maximumRiderFactorError": 0.0,
+    "maximumHorseBaseError": 0.0,
+    "sourceHorseScoresCompared": true,
+    "expectedAnnualJockeyCoverage": 101,
+    "expectedAnnualTrainerCoverage": 158,
+    "nonStartEntriesExcluded": [
+      {
+        "horseId": "tokyo-04-04",
+        "sourceIndex": 1,
+        "status": "excluded"
+      },
+      {
+        "horseId": "tokyo-04-09",
+        "sourceIndex": 1,
+        "status": "excluded"
+      },
+      {
+        "horseId": "tokyo-08-05",
+        "sourceIndex": 1,
+        "status": "cancelled"
+      },
+      {
+        "horseId": "kyoto-07-13",
+        "sourceIndex": 2,
+        "status": "excluded"
+      },
+      {
+        "horseId": "kyoto-09-06",
+        "sourceIndex": 0,
+        "status": "excluded"
+      },
+      {
+        "horseId": "kyoto-12-14",
+        "sourceIndex": 3,
+        "status": "excluded"
+      }
+    ],
+    "annualIncrementChecks": {
+      "jockeyTotals": 184,
+      "jockeyDisciplineSplits": 264,
+      "trainerTotals": 158,
+      "trainerDisciplineSplits": 308
+    },
+    "kyotoJumpDisciplineSeparated": true,
+    "fullDayIncrementVerified": true,
+    "officialAnnualTotalsVerified": true,
+    "incrementStarted": 696,
+    "incrementRaces": 48,
+    "cutoffIsPartial": false,
+    "allRatePairsChecked": 14784,
+    "nullEvidenceCases": [
+      {
+        "horse": "コンフォルツァ",
+        "jockey": "C.スミヨン",
+        "annualMissing": false
+      },
+      {
+        "horse": "ログラール",
+        "jockey": "C.スミヨン",
+        "annualMissing": false
+      },
+      {
+        "horse": "テアオ",
+        "jockey": "L.トーレス",
+        "annualMissing": false
+      },
+      {
+        "horse": "ゴリアット",
+        "jockey": "C.スミヨン",
+        "annualMissing": false
+      }
+    ],
+    "originalRecentInputsAgree": true,
+    "allInputDatesBeforeEdition": true,
+    "horseBaseScoresRecomputed": true,
+    "forecastSharesMatch": true,
+    "currentRiderStagesRecomputed": true,
+    "stableFactorsRecomputed": true,
+    "reviewScope": "Data accounting and arithmetic, not out-of-sample predictive accuracy.",
+    "verifiedAt": "2026-11-29T01:56:25.958416+00:00",
+    "inputHashes": {
+      "dist/2026-11-29/data.json": "9b6f8af5c91c94d17ead24908776f7dcec5e8568635a677fffefefb4824605f7",
+      "editions/2026-11-29/input/jockey-recent.json": "819c4a657aa038e2fd34ad63ce964f4a88f53128aba99d48ca2b449891a3206e",
+      "editions/2026-11-29/input/trainer-enriched-recent.json": "51e488715538261f48c5b61bf2001d869c387c0cb663ca33011b39a8e253d558",
+      "editions/2026-11-29/input/jockey-history.json": "d66da47a7f5269ba8c3153d0b8313b9262b6bad6afcb9ee5e911eeb29f2619dc",
+      "editions/2026-11-29/input/jockey-annual.json": "fdc720fce87d2c21eb230e1b2a9cd3c49ad98917e0c7191a2ca3c3045254cbcc",
+      "editions/2026-11-29/input/trainer-annual.json": "d93a854d021186efccc77cc71c6024892c52a0946cfab01be6614125c43b3d56",
+      "editions/2026-11-29/scored/tokyo.json": "9f3fb9f6ed6a8f2e0731cbe1502960e0dfba7984b5a165fb45439cda8111df84",
+      "editions/2026-11-29/scored/kyoto.json": "4c5e617caf92deb7d7e1983d0f642cfa73f8978556337a30066f9d6004fe2ec9"
+    }
+  },
+  "uiVerification": {
+    "passed": true,
+    "browserVisualQA": false,
+    "verification": "VM/static only; browser unavailable",
+    "editions": 6,
+    "rankHorses": 2388,
+    "jockeyBadges": 2388,
+    "trainerBadges": 1872,
+    "latestRaceCount": 24,
+    "latestRegistered": 327,
+    "latestActive": 326,
+    "sortChecks": 72,
+    "searchChecks": 590,
+    "detailChecks": 327,
+    "startChecks": 24,
+    "scratched": 1,
+    "defaultAt1040": "東京-4",
+    "defaultAt1540": "京都-12",
+    "allDateNavigation": true,
+    "allSourceJSONUnchangedDuringVerification": true,
+    "rankColorCounts": {
+      "rank51to100": 163,
+      "top10": 56,
+      "rank101plus": 174,
+      "standard": 225,
+      "top3": 36
+    },
+    "roleColors": {
+      "rider": "#1e4f83",
+      "stable": "#70428a"
+    },
+    "rankColors": {
+      "top3": {
+        "color": "#725300",
+        "background": "#fff4cd"
+      },
+      "top10": {
+        "color": "#89431f",
+        "background": "#fff0e6"
+      },
+      "rank51to100": {
+        "color": "#465f74",
+        "background": "#edf2f7"
+      },
+      "rank101plus": {
+        "color": "#fff",
+        "background": "#4f5660"
+      },
+      "missing": {
+        "color": "#586575",
+        "background": "transparent"
+      }
+    },
+    "hashes": {
+      "data.json": "9adddcae9ded2c4a2dcdee39d3aa3414e16928edb269033a67155dc476871604",
+      "input-audit.json": "466062d994ec82745d35c93a62330bffeeca38bf71a542e7aede05046d475ea5",
+      "course-data.json": "378a81bf65631c9ae7dfdc816f84fb6a786f4f53661ed8f6c533716016f83dfe",
+      "2026-11-15/data.json": "050bfdaa39779ce9252a11c7ab15b590523e8a4c2cec2aad69bc4689db142e9c",
+      "2026-11-15/input-audit.json": "f26fd4b16fb02514b04e1895ce93aedf2fae5c749066b1f950f75e47a145c564",
+      "2026-11-15/course-data.json": "73a06392369276ef0a8dd86ae012efb50c23d5ce772e6b652c4cd6f407358eab",
+      "2026-11-21/data.json": "20acb81185ceca60baa21ed0c1867b6680a7838202a16e8c8fbfedcdb604935b",
+      "2026-11-21/input-audit.json": "29de243a870a840aeb18d6352bfc8b34af97353940e6f4c9ffc3ee95c5d57f0e",
+      "2026-11-21/course-data.json": "43a6a69eb467fd3fad6e02e73e324c48971760f01be020e1b6f6c10bc679c069",
+      "2026-11-22/data.json": "ee9fd6d3c1048114574f01c93312e4a34bf0ef33dc91744a9f9f0f79e239735a",
+      "2026-11-22/input-audit.json": "9e19619f9fd452390cfa1cb7319bc656dada8c543b3e174f7422e50872e24c63",
+      "2026-11-22/course-data.json": "4d45844eacc75e666d0ef962ae2b55b750e951ac457d984fe3b732855809dd9a",
+      "2026-11-23/data.json": "6d4ebdf57e67036e54c982ea6f4d2cbc9f67fc06481dc21a08617a12ec6d3108",
+      "2026-11-23/input-audit.json": "12a59c25c89d48ea215c1c77488eba96362555296eac2ff92dba6aeed6924f93",
+      "2026-11-23/course-data.json": "d2ea59e1aee690e87522058850ebe65f3322d0b86dab33447528db1f52e2fe91",
+      "2026-11-29/data.json": "9b6f8af5c91c94d17ead24908776f7dcec5e8568635a677fffefefb4824605f7",
+      "2026-11-29/input-audit.json": "d0e14886ff344d94873a517c7268204c5e69d15ea20d250a0afbd118a4d72595",
+      "2026-11-29/course-data.json": "9d69f74b615d8d09ccb7f491bcc940c0562bdcab786381ba90fbd696ebd3b449",
+      "leading-ranks.json": "880d91e889ff9b38c7b779a0ad4804f2df8d1af4073b0c7a91b2005aa6ab9f5a",
+      "index.html": "8ebf435230b363488e2a2466360d6d171b57cbb438028c1e3c022cfa9e5475df",
+      "styles.css": "9037709727f58722ae2ca096636dfdc86f3ce4f4550fadce4fb4f240ad301bc8",
+      "course-map.js": "39c77963f69e092fd19347e2e7c1dfcebf9bc4e75c326e710862d7fdf2ee9fd8",
+      "leading-view.js": "e4f560de182e9e3e8baa5c157aa35fc5bbe308aa771a6519f627a29f7771162f",
+      "jockey-view.js": "afbde6d4d441c8d867ca8883ed21c175bab0cb861862f1aa294d5fb4a69e23a5",
+      "stable-view.js": "1bb0a0f41a1cac9955ee93f424cfb10d2baf191ebbd98777d73cf23dfffb202d",
+      "app.js": "5fa1fd6437ec11e8eb139cef00166bb3f3d5cafdec33b3da9d47a8706f289e97"
+    }
+  },
+  "mapVerification": {
+    "dataSha256": "9b6f8af5c91c94d17ead24908776f7dcec5e8568635a677fffefefb4824605f7",
+    "courseSha256": "9d69f74b615d8d09ccb7f491bcc940c0562bdcab786381ba90fbd696ebd3b449",
+    "railCheckDate": "2026-11-29",
+    "railTargetDate": "2026-11-29",
+    "railDateLabelsVerifiedRaces": 24,
+    "rasterRenderAvailable": false,
+    "totals": {
+      "races": 24,
+      "total": 327,
+      "mapped": 265,
+      "unplaced": 62
+    },
+    "minimumCenterDistance": 12.001066619263472,
+    "markerOuterDiameter": 11.8,
+    "minimumEdgeGap": 0.20106661926347158,
+    "closestPair": {
+      "race": "東京-4",
+      "numbers": [
+        10,
+        12
+      ]
+    },
+    "allMarkersWithinViewBox": true,
+    "noOverlaps": true,
+    "sameColor": true,
+    "noOddsSelection": true,
+    "results": [
+      {
+        "race": "東京-1",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.191328885728604
+      },
+      {
+        "race": "東京-2",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.011203103769406
+      },
+      {
+        "race": "東京-3",
+        "total": 13,
+        "mapped": 13,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.030935125749815
+      },
+      {
+        "race": "東京-4",
+        "total": 18,
+        "mapped": 18,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.001066619263472
+      },
+      {
+        "race": "東京-5",
+        "total": 11,
+        "mapped": 0,
+        "unplaced": 11,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "東京-6",
+        "total": 11,
+        "mapped": 0,
+        "unplaced": 11,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "東京-7",
+        "total": 16,
+        "mapped": 15,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.10105780500203
+      },
+      {
+        "race": "東京-8",
+        "total": 13,
+        "mapped": 13,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.0711971237322
+      },
+      {
+        "race": "東京-9",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.002508071232478
+      },
+      {
+        "race": "東京-10",
+        "total": 16,
+        "mapped": 16,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.002508071232478
+      },
+      {
+        "race": "東京-11",
+        "total": 13,
+        "mapped": 13,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.049070503569986
+      },
+      {
+        "race": "東京-12",
+        "total": 18,
+        "mapped": 18,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.301792552307175
+      },
+      {
+        "race": "京都-1",
+        "total": 12,
+        "mapped": 12,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.121192185589642
+      },
+      {
+        "race": "京都-2",
+        "total": 10,
+        "mapped": 10,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.315262887977665
+      },
+      {
+        "race": "京都-3",
+        "total": 13,
+        "mapped": 0,
+        "unplaced": 13,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "京都-4",
+        "total": 14,
+        "mapped": 13,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.236617179596632
+      },
+      {
+        "race": "京都-5",
+        "total": 9,
+        "mapped": 0,
+        "unplaced": 9,
+        "reason": "obstacle",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "京都-6",
+        "total": 14,
+        "mapped": 0,
+        "unplaced": 14,
+        "reason": "debut",
+        "minimumCenterDistance": null
+      },
+      {
+        "race": "京都-7",
+        "total": 15,
+        "mapped": 15,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.041200106301718
+      },
+      {
+        "race": "京都-8",
+        "total": 13,
+        "mapped": 12,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.445886870769783
+      },
+      {
+        "race": "京都-9",
+        "total": 8,
+        "mapped": 8,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.498839946171012
+      },
+      {
+        "race": "京都-10",
+        "total": 13,
+        "mapped": 13,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.041200106301718
+      },
+      {
+        "race": "京都-11",
+        "total": 12,
+        "mapped": 12,
+        "unplaced": 0,
+        "reason": null,
+        "minimumCenterDistance": 12.021064844679923
+      },
+      {
+        "race": "京都-12",
+        "total": 18,
+        "mapped": 17,
+        "unplaced": 1,
+        "reason": "unknown",
+        "minimumCenterDistance": 12.010828447696682
+      }
+    ]
+  },
+  "browserVerification": {
+    "status": "unavailable",
+    "reason": "Local browser access is unavailable for this chat",
+    "checkedAt": "2026-11-29T10:49:00+09:00",
+    "browserVisualQA": false,
+    "fallback": "Static renderer and UI function verification; no live screenshot claim"
+  },
+  "tokyoEarlyProseAudit": {
+    "status": "passed",
+    "reviewedAt": "2026-11-29T01:49:16.796140+00:00",
+    "scope": "Tokyo races 1–6, all 84 horses; source histories and editorial assessments read and compared. Scores are judgmental, not independently validated for predictive calibration.",
+    "checks": {
+      "originalHorseFacts": 84,
+      "horsesManuallyCompared": 84,
+      "historyRecordsRead": 137,
+      "quotedFullClockMatches": 144,
+      "currentWeightClaims": 110,
+      "debutNeutralScores": 22,
+      "debutPedigreeFacts": 22
+    },
+    "findings": [
+      {
+        "id": "tokyo-4-1-prior-run-index",
+        "severity": "factual-correction",
+        "race": 4,
+        "number": 1,
+        "horse": "ビップラージャ",
+        "current": "2走前14着から改善",
+        "correction": "3走前14着から改善",
+        "evidence": [
+          "2026-11-07 3着",
+          "2026-10-12 5着",
+          "2026-10-04 14着"
+        ],
+        "status": "corrected-and-reverified"
+      },
+      {
+        "id": "tokyo-2-3-distance-reference",
+        "severity": "clarify-factual-reference",
+        "race": 2,
+        "number": 3,
+        "horse": "ラフエルガ",
+        "current": "200m延長と芝への再適応",
+        "correction": "前走比300m延長（芝初戦比200m）と芝への再適応",
+        "evidence": [
+          "前走2026-10-10 東京1300ダ",
+          "芝初戦2026-08-01 新潟1400芝",
+          "今回東京1600芝"
+        ],
+        "status": "corrected-and-reverified"
+      }
+    ],
+    "otherMaterialErrorsFound": false,
+    "marketDataRead": false,
+    "targetDateResultsRead": false,
+    "newHorsesPolicy": "22 debut runners use neutral 5 for all horse factors; no unsupported pedigree uplift; all route slots unknown.",
+    "sourceHashes": {
+      "clean/tokyo.json": "39cde36cf5ad8497cc08f49b232ce1026e7044071262976ea06bd5e811db1ba3",
+      "scored/tokyo-early.json": "dcb01364f0f42ba308416d67c9ce9c63f798292b9728b6d240488b30fce0e498"
+    },
+    "runners": [
+      {
+        "race": 1,
+        "number": 1,
+        "name": "ロジグローリー",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 2,
+        "name": "フェスティヴガッツ",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 3,
+        "name": "ヤマニンスペッキオ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 4,
+        "name": "グラスリズム",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 5,
+        "name": "シュートザワークス",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 6,
+        "name": "アイアンマン",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 7,
+        "name": "イチザサンダー",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 8,
+        "name": "ダノンアイコニック",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 9,
+        "name": "フクノブロッサム",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 10,
+        "name": "ディーヴァレギオン",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 11,
+        "name": "ゴーストミステリー",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 12,
+        "name": "セイウンウェルス",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 13,
+        "name": "アイデアルカット",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 14,
+        "name": "デスタンドレ",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 15,
+        "name": "コペルニクス",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 1,
+        "number": 16,
+        "name": "アイファーエリース",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 1,
+        "name": "ブラスオルケスター",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 2,
+        "name": "マルターズゴラッソ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 3,
+        "name": "ラフエルガ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 4,
+        "name": "ペイヴザウェイ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 5,
+        "name": "ジーティーストーム",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 6,
+        "name": "アルモワール",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 7,
+        "name": "コスモシグナス",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 8,
+        "name": "シネファイル",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 9,
+        "name": "ベニウタゲ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 10,
+        "name": "クレイン",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 11,
+        "name": "リリーリリー",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 12,
+        "name": "パウンドザロック",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 13,
+        "name": "コスモトップ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 14,
+        "name": "クリガーレ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 2,
+        "number": 15,
+        "name": "チリチョウズ",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 1,
+        "name": "カヤドーシュバルツ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 2,
+        "name": "イデアモッコス",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 3,
+        "name": "ナムラアラバイ",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 4,
+        "name": "ネバースリープ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 5,
+        "name": "ディスペアーホープ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 6,
+        "name": "トラストユウゼン",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 7,
+        "name": "ドッグズノーズ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 8,
+        "name": "コナパームス",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 9,
+        "name": "セイリュウ",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 10,
+        "name": "ソポティット",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 11,
+        "name": "クラウンサンダー",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 12,
+        "name": "エコロガルディア",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 3,
+        "number": 13,
+        "name": "インディジャズ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 1,
+        "name": "ビップラージャ",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 2,
+        "name": "ダブルスプリング",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 3,
+        "name": "ユリア",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 4,
+        "name": "ピリナカピリナ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 5,
+        "name": "キタノレイナ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 6,
+        "name": "ダンシングアワー",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 7,
+        "name": "フェロックス",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 8,
+        "name": "シエルフルール",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 9,
+        "name": "インワンズブラッド",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 10,
+        "name": "トーセンシントラ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 11,
+        "name": "エーアイクワイ",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 12,
+        "name": "バクソウシャチョウ",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 13,
+        "name": "ノルトハウゼン",
+        "historyRecords": 3,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 14,
+        "name": "ヴァルフォース",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 15,
+        "name": "トムキャット",
+        "historyRecords": 4,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 16,
+        "name": "スウィートルミナス",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 17,
+        "name": "レミニシング",
+        "historyRecords": 2,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 4,
+        "number": 18,
+        "name": "ピニドローマ",
+        "historyRecords": 1,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 1,
+        "name": "エフカイビーチ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 2,
+        "name": "キタノヴォイス",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 3,
+        "name": "バウンシースキップ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 4,
+        "name": "ニシノサキガケ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 5,
+        "name": "タイセイルーセント",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 6,
+        "name": "ダーラヘスト",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 7,
+        "name": "ウィアレギア",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 8,
+        "name": "クラウドレススカイ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 9,
+        "name": "オプレンシア",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 10,
+        "name": "ミスターケイ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 5,
+        "number": 11,
+        "name": "ジョンディミーレ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 1,
+        "name": "ローズエクエス",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 2,
+        "name": "ノードラマラマ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 3,
+        "name": "レジューノワール",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 4,
+        "name": "ガガインフェルノ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 5,
+        "name": "リアライズプリマ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 6,
+        "name": "マーズウェーブ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 7,
+        "name": "ヴェントディーオ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 8,
+        "name": "サーモダイナミクス",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 9,
+        "name": "ラスリーズプレミア",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 10,
+        "name": "ファインブレイヴ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      },
+      {
+        "race": 6,
+        "number": 11,
+        "name": "クドゥラカーミナ",
+        "historyRecords": 0,
+        "factsPreserved": true,
+        "manualReview": "completed"
+      }
+    ],
+    "correctionsReverifiedAt": "2026-11-29T01:50:32.535753+00:00"
+  },
+  "kyotoProseAudit": {
+    "auditedAt": "2026-11-29T01:55:16.713166+00:00",
+    "reviewer": "nov29_annual independent review",
+    "scope": "京都全12R・登録151頭の個別評価と展開・直線文面を、提供されたclean出馬表の近走履歴に照合。市場オッズ、人気、払戻、対象日結果は未使用。",
+    "sources": [
+      {
+        "path": "nov29-research/clean/kyoto.json",
+        "sha256": "2a0fa50f82563120372f0cea3194fd01feb94feb5724ee4a2729501452013122"
+      },
+      {
+        "path": "nov29-research/scored/kyoto.json",
+        "sha256": "4c5e617caf92deb7d7e1983d0f642cfa73f8978556337a30066f9d6004fe2ec9"
+      }
+    ],
+    "races": 12,
+    "registeredRunners": 151,
+    "activeRunners": 150,
+    "checks": {
+      "allOriginalRunnerFieldsPreserved": true,
+      "originalFieldDifferences": [],
+      "structuredFlatClockQuotesMatched": 219,
+      "verbatimObstacleHistoryQuotesMatched": 9,
+      "clockQuoteMismatches": 0,
+      "currentWeightAndRecentWeightChanges": "manual review completed",
+      "recentFinishMarginsAndClasses": "manual review completed",
+      "excludedOrScratchedRunHandling": "9R6の前回除外を実走成績に数えず、12R16の取消を予測対象外としていることを確認",
+      "raceLayout": "京都芝C内323.4m・外398.7m、ダ329.1m、障害座標保留の文面を確認。9R芝1600は内回りとして記述",
+      "newcomers": "3R・6Rは実戦履歴なしを明示し位置予測を不明としている"
+    },
+    "raceCoverage": [
+      {
+        "race": 1,
+        "horses": 12,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 2,
+        "horses": 10,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 3,
+        "horses": 13,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 4,
+        "horses": 14,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 5,
+        "horses": 9,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 6,
+        "horses": 14,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 7,
+        "horses": 15,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 8,
+        "horses": 13,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 9,
+        "horses": 8,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 10,
+        "horses": 13,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 11,
+        "horses": 12,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      },
+      {
+        "race": 12,
+        "horses": 18,
+        "manualProseAgainstSourceHistory": "completed",
+        "rawFieldsPreserved": true
+      }
+    ],
+    "materialFactualErrors": [],
+    "wordingIssues": [
+      {
+        "severity": "wording",
+        "race": 4,
+        "number": 14,
+        "name": "ワンダーイロネ",
+        "fields": [
+          "assessment",
+          "scoreReasons.suitability"
+        ],
+        "phrase": "初ダート",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "提示履歴は芝のみで、砂適性は未確認",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      },
+      {
+        "severity": "wording",
+        "race": 5,
+        "number": 5,
+        "name": "ヤコブセン",
+        "fields": [
+          "assessment",
+          "scoreReasons.ability",
+          "risks"
+        ],
+        "phrase": "障害初戦／初障害",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "前走の障害戦／提示履歴内の障害戦",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      },
+      {
+        "severity": "wording",
+        "race": 5,
+        "number": 6,
+        "name": "ノーブルスカイ",
+        "fields": [
+          "assessment",
+          "scoreReasons.ability",
+          "risks"
+        ],
+        "phrase": "障害初戦／障害実績1走",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "前走の障害戦／提示履歴内の障害戦は1走",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      },
+      {
+        "severity": "wording",
+        "race": 5,
+        "number": 7,
+        "name": "マイネルニコラス",
+        "fields": [
+          "assessment",
+          "scoreReasons.ability"
+        ],
+        "phrase": "障害初戦",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "前走の障害戦",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      },
+      {
+        "severity": "wording",
+        "race": 5,
+        "number": 8,
+        "name": "ビップジーニー",
+        "fields": [
+          "risks"
+        ],
+        "phrase": "初障害",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "提示履歴内に障害実戦なし",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      },
+      {
+        "severity": "wording",
+        "race": 8,
+        "number": 2,
+        "name": "シホノペルフェット",
+        "fields": [
+          "risks",
+          "race.paceAnalysis"
+        ],
+        "phrase": "初芝",
+        "problem": "直近4走からは生涯初の条件を確定できない。提示履歴に該当実績がないことと、生涯初は区別する。",
+        "recommendedWording": "提示履歴内に芝実戦なし",
+        "changesToScoresRequired": false,
+        "status": "resolved_by_root_and_rechecked"
+      }
+    ],
+    "limitations": [
+      "原出馬表自体の再取得・公式結果との再照合は本監査の範囲外。",
+      "近走4走から生涯成績や初条件は確定できない。",
+      "脚質・隊列・進路とスコアは予測判断であり、事実の一致は予測精度を保証しない。"
+    ],
+    "sourceFilesEdited": false,
+    "recheckedAt": "2026-11-29T01:55:41.063556+00:00",
+    "initialReviewedScoredSha256": "4c5e617caf92deb7d7e1983d0f642cfa73f8978556337a30066f9d6004fe2ec9",
+    "openIssues": [],
+    "sourceFilesEditedByReviewer": false,
+    "finalStatus": "pass_after_wording_corrections"
+  },
+  "horseEvaluationAudits": [
+    {
+      "evaluatedAt": "2026-11-29T01:56:01.853966+00:00",
+      "source": "clean/tokyo.json",
+      "sourceSha256": "39cde36cf5ad8497cc08f49b232ce1026e7044071262976ea06bd5e811db1ba3",
+      "races": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "horses": 92,
+      "marketDataUsed": false,
+      "targetDayResultsUsed": false,
+      "individualJudgment": true,
+      "jockeyScoreEmbedded": false,
+      "missingHistory": [
+        {
+          "race": 7,
+          "number": 5,
+          "name": "ヤスヒロゴーエン"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "venue": "京都",
+      "races": 12,
+      "horses": 151,
+      "sourceSha256": "2a0fa50f82563120372f0cea3194fd01feb94feb5724ee4a2729501452013122",
+      "outputSha256": "4c5e617caf92deb7d7e1983d0f642cfa73f8978556337a30066f9d6004fe2ec9",
+      "allSourceFactsPreserved": true,
+      "marketDataRead": false,
+      "targetDayResultsRead": false,
+      "unknownPositions": [
+        {
+          "race": 3,
+          "number": 1,
+          "name": "ヴィシュヌ"
+        },
+        {
+          "race": 3,
+          "number": 2,
+          "name": "ウインガウェイン"
+        },
+        {
+          "race": 3,
+          "number": 3,
+          "name": "メイショウカサミラ"
+        },
+        {
+          "race": 3,
+          "number": 4,
+          "name": "スチールラン"
+        },
+        {
+          "race": 3,
+          "number": 5,
+          "name": "クラナカン"
+        },
+        {
+          "race": 3,
+          "number": 6,
+          "name": "イロアセヌ"
+        },
+        {
+          "race": 3,
+          "number": 7,
+          "name": "ソヴァジーヌ"
+        },
+        {
+          "race": 3,
+          "number": 8,
+          "name": "スーサンウィナー"
+        },
+        {
+          "race": 3,
+          "number": 9,
+          "name": "フルスタック"
+        },
+        {
+          "race": 3,
+          "number": 10,
+          "name": "オタヴァ"
+        },
+        {
+          "race": 3,
+          "number": 11,
+          "name": "メイショウオニクス"
+        },
+        {
+          "race": 3,
+          "number": 12,
+          "name": "アビシニアン"
+        },
+        {
+          "race": 3,
+          "number": 13,
+          "name": "ナムラルピナス"
+        },
+        {
+          "race": 4,
+          "number": 10,
+          "name": "デリュージョン"
+        },
+        {
+          "race": 5,
+          "number": 1,
+          "name": "スノーリン"
+        },
+        {
+          "race": 5,
+          "number": 2,
+          "name": "サトノドルチェ"
+        },
+        {
+          "race": 5,
+          "number": 3,
+          "name": "コスモマルーン"
+        },
+        {
+          "race": 5,
+          "number": 4,
+          "name": "アレナリア"
+        },
+        {
+          "race": 5,
+          "number": 5,
+          "name": "ヤコブセン"
+        },
+        {
+          "race": 5,
+          "number": 6,
+          "name": "ノーブルスカイ"
+        },
+        {
+          "race": 5,
+          "number": 7,
+          "name": "マイネルニコラス"
+        },
+        {
+          "race": 5,
+          "number": 8,
+          "name": "ビップジーニー"
+        },
+        {
+          "race": 5,
+          "number": 9,
+          "name": "ダブルジャッジ"
+        },
+        {
+          "race": 6,
+          "number": 1,
+          "name": "ゼヴィウス"
+        },
+        {
+          "race": 6,
+          "number": 2,
+          "name": "ミッキーリチャード"
+        },
+        {
+          "race": 6,
+          "number": 3,
+          "name": "ウィスパーノート"
+        },
+        {
+          "race": 6,
+          "number": 4,
+          "name": "ドゥーンオール"
+        },
+        {
+          "race": 6,
+          "number": 5,
+          "name": "ゾーン"
+        },
+        {
+          "race": 6,
+          "number": 6,
+          "name": "フレアクラウン"
+        },
+        {
+          "race": 6,
+          "number": 7,
+          "name": "ジュンスターダム"
+        },
+        {
+          "race": 6,
+          "number": 8,
+          "name": "ロードマイラヴァー"
+        },
+        {
+          "race": 6,
+          "number": 9,
+          "name": "ゴールドバトラー"
+        },
+        {
+          "race": 6,
+          "number": 10,
+          "name": "リリークラウド"
+        },
+        {
+          "race": 6,
+          "number": 11,
+          "name": "アワードストーリー"
+        },
+        {
+          "race": 6,
+          "number": 12,
+          "name": "コパノプリンストン"
+        },
+        {
+          "race": 6,
+          "number": 13,
+          "name": "メネヴァード"
+        },
+        {
+          "race": 6,
+          "number": 14,
+          "name": "ジーティーチャーリ"
+        },
+        {
+          "race": 8,
+          "number": 2,
+          "name": "シホノペルフェット"
+        },
+        {
+          "race": 12,
+          "number": 16,
+          "name": "ビッグシーザー"
+        }
+      ],
+      "method": "各馬の提示最大4走について相手クラス、着差、時計、距離、斤量、通過順を独立に検討。騎手・厩舎は組立時の専用モデルで別途反映し、馬評価には重複計上しない。未校正の主観的相対評価。"
+    }
+  ],
+  "riderIdentityResolutions": [
+    {
+      "venue": "tokyo",
+      "race": 12,
+      "horseNumber": 9,
+      "historyIndex": 1,
+      "sourceIdentity": "M.バルザロー",
+      "resolvedIdentity": "M.バルザローナ",
+      "method": "unique current-name prefix; inferred, not ID-verified"
+    },
+    {
+      "venue": "tokyo",
+      "race": 12,
+      "horseNumber": 9,
+      "historyIndex": 2,
+      "sourceIdentity": "M.バルザロー",
+      "resolvedIdentity": "M.バルザローナ",
+      "method": "unique current-name prefix; inferred, not ID-verified"
+    },
+    {
+      "venue": "tokyo",
+      "race": 12,
+      "horseNumber": 9,
+      "historyIndex": 3,
+      "sourceIdentity": "M.バルザロー",
+      "resolvedIdentity": "M.バルザローナ",
+      "method": "unique current-name prefix; inferred, not ID-verified"
+    }
+  ],
+  "reviewScope": "Source extraction, arithmetic, and static renderer/UI behavior. Prediction accuracy and calibration are not established. Live browser verification was unavailable.",
+  "inputHashes": {
+    "editions/2026-11-29/input/current-trainers.json": "becf56ff1a80e5677dfec12fea20f9e87ba38a5764d46ece3f00251239864814",
+    "editions/2026-11-29/input/edition-config.json": "69b2293a55877db7de84bffb962932dd4381db0b48043853ab953ae7c1c34443",
+    "editions/2026-11-29/input/horse-demographics.json": "b67d152ac5d2ff6bb891fcbbd0e68f2583597eff50e193d8b03e0977b547bae1",
+    "editions/2026-11-29/input/jockey-annual-courses.json": "6f40d1a3b14483d0fbefbbc24aaa7817c51d43c16b010e27db91e4352c8ed8c6",
+    "editions/2026-11-29/input/jockey-annual.json": "fdc720fce87d2c21eb230e1b2a9cd3c49ad98917e0c7191a2ca3c3045254cbcc",
+    "editions/2026-11-29/input/jockey-history.json": "d66da47a7f5269ba8c3153d0b8313b9262b6bad6afcb9ee5e911eeb29f2619dc",
+    "editions/2026-11-29/input/jockey-recent.json": "819c4a657aa038e2fd34ad63ce964f4a88f53128aba99d48ca2b449891a3206e",
+    "editions/2026-11-29/input/kyoto.json": "2a0fa50f82563120372f0cea3194fd01feb94feb5724ee4a2729501452013122",
+    "editions/2026-11-29/input/tokyo.json": "39cde36cf5ad8497cc08f49b232ce1026e7044071262976ea06bd5e811db1ba3",
+    "editions/2026-11-29/input/trainer-annual.json": "d93a854d021186efccc77cc71c6024892c52a0946cfab01be6614125c43b3d56",
+    "editions/2026-11-29/input/trainer-enriched-recent.json": "51e488715538261f48c5b61bf2001d869c387c0cb663ca33011b39a8e253d558",
+    "editions/2026-11-29/input/trainer-recent.json": "32c86d778d596b52c60115591d88432a4574b64b2941a5ea38014170310e3afc",
+    "editions/2026-11-29/input/trainer-rider-pairs.json": "4d0d34afdf071e6faa22293f6e87355471a1f38a1268cf22141568c93a3c713d",
+    "editions/2026-11-29/scored/kyoto.json": "4c5e617caf92deb7d7e1983d0f642cfa73f8978556337a30066f9d6004fe2ec9",
+    "editions/2026-11-29/scored/tokyo.json": "9f3fb9f6ed6a8f2e0731cbe1502960e0dfba7984b5a165fb45439cda8111df84"
+  },
+  "modelHashes": {
+    "assemble-edition.py": "3d654a7d033e39e1c6b91bea884653e3a4df2a1728c00c3957bddeadfc3778c2",
+    "jockey_model.py": "10e992cc4658436ad752c10764933757262434bc5ae098f83e1c857106bcf30d",
+    "contextual_rider.py": "34b7c0b8a5f24a263153ecd4f5ea3a1327d0f435ab05bfc0bf81a12969933b9b",
+    "stable_model.py": "1e8b92fdd4b8c90f666b6d20a26824b69b817ef2bc66505a2738cd11c1271947",
+    "straight_model.py": "0a138491e5d7f732b807b9070458259d12ca53e8c286c4de9b1788e40d49fcb1",
+    "odds_forecast.py": "4cc9ae75b5c0de33bed40b9432c2ec08fe51d00365d995467f8e8a6e83098c02"
+  },
+  "outputHashes": {
+    "2026-11-29/data.json": "9b6f8af5c91c94d17ead24908776f7dcec5e8568635a677fffefefb4824605f7",
+    "2026-11-29/course-data.json": "9d69f74b615d8d09ccb7f491bcc940c0562bdcab786381ba90fbd696ebd3b449"
+  },
+  "archiveUnchanged": {
+    "dist/course-data.json": "378a81bf65631c9ae7dfdc816f84fb6a786f4f53661ed8f6c533716016f83dfe",
+    "dist/data.json": "9adddcae9ded2c4a2dcdee39d3aa3414e16928edb269033a67155dc476871604",
+    "dist/input-audit.json": "466062d994ec82745d35c93a62330bffeeca38bf71a542e7aede05046d475ea5",
+    "dist/2026-11-21/course-data.json": "43a6a69eb467fd3fad6e02e73e324c48971760f01be020e1b6f6c10bc679c069",
+    "dist/2026-11-21/data.json": "20acb81185ceca60baa21ed0c1867b6680a7838202a16e8c8fbfedcdb604935b",
+    "dist/2026-11-21/input-audit.json": "29de243a870a840aeb18d6352bfc8b34af97353940e6f4c9ffc3ee95c5d57f0e",
+    "dist/2026-11-22/course-data.json": "4d45844eacc75e666d0ef962ae2b55b750e951ac457d984fe3b732855809dd9a",
+    "dist/2026-11-22/data.json": "ee9fd6d3c1048114574f01c93312e4a34bf0ef33dc91744a9f9f0f79e239735a",
+    "dist/2026-11-22/input-audit.json": "9e19619f9fd452390cfa1cb7319bc656dada8c543b3e174f7422e50872e24c63",
+    "dist/2026-11-23/course-data.json": "d2ea59e1aee690e87522058850ebe65f3322d0b86dab33447528db1f52e2fe91",
+    "dist/2026-11-23/data.json": "6d4ebdf57e67036e54c982ea6f4d2cbc9f67fc06481dc21a08617a12ec6d3108",
+    "dist/2026-11-23/input-audit.json": "12a59c25c89d48ea215c1c77488eba96362555296eac2ff92dba6aeed6924f93",
+    "dist/2026-11-15/course-data.json": "73a06392369276ef0a8dd86ae012efb50c23d5ce772e6b652c4cd6f407358eab",
+    "dist/2026-11-15/data.json": "050bfdaa39779ce9252a11c7ab15b590523e8a4c2cec2aad69bc4689db142e9c",
+    "dist/2026-11-15/input-audit.json": "f26fd4b16fb02514b04e1895ce93aedf2fae5c749066b1f950f75e47a145c564"
+  }
+}

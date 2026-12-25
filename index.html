@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#183f35">
+  <meta name="description" content="中央競馬の開催日別・全レースの単勝と複勝予想オッズ。市場オッズ・人気を入力に使わず、馬の近走と騎手の起用・今回条件を評価。20％控除済み。">
+  <title>中央競馬の予想オッズ｜レースノート</title>
+  <link rel="stylesheet" href="styles.css?v=28"><script src="course-map.js?v=32" defer></script><script src="jockey-view.js?v=32" defer></script><script src="stable-view.js?v=34" defer></script><script src="leading-view.js?v=32" defer></script><script src="app.js?v=32" defer></script>
+</head>
+<body>
+  <a class="skip" href="#detail">レース分析へ</a>
+  <header class="masthead"><div class="brand"><span class="brand-mark" aria-hidden="true">RN</span><div>レースノート<small>CENTRAL RACING ANALYSIS</small></div></div><a href="#method" class="method-link">分析の読み方 <span>↗</span></a></header>
+  <main>
+    <div class="edition-picker"><label for="editionSelect">開催日</label><select id="editionSelect" aria-label="予想を見る開催日"><option>読み込み中</option></select><span>日付ごとの固定版</span></div>
+    <p id="editionError" class="edition-error" role="alert" hidden></p>
+    <section class="intro"><div><p class="eyebrow"><span id="editionDate">開催日を読み込み中</span> <span id="editionVenues"></span></p><h1><span id="editionHeading">中央競馬、</span><br class="mobile-only">全<span id="editionRaceCount">—</span>レースの予想オッズ。</h1><p class="lede">全<span id="editionHorseCount">—</span>頭の予想単勝・予想複勝。控除率20％（払戻率80％）を反映済み。</p></div><div id="dateStamp" class="date-stamp" aria-hidden="true">—<small>RACE DAY</small></div></section>
+    <div class="edition"><span><i></i> <strong>市場オッズ不使用版</strong> <span id="editionTime">データを読み込み中</span></span><span>固定版・自動更新なし</span></div>
+    <p id="editionSnapshot" class="edition-snapshot"></p>
+    <div class="notice"><span class="notice-mark">i</span><p id="analysisNotice">予想オッズはモデル確率から仮定した投票比率による計算値です。実売オッズの予測精度は未検証です。</p></div>
+    <div class="controls"><nav class="venue-tabs" aria-label="競馬場"><button data-venue="東京" aria-pressed="true">東京 <small>12</small></button><button data-venue="京都" aria-pressed="false">京都 <small>12</small></button><button data-venue="福島" aria-pressed="false">福島 <small>12</small></button><button data-venue="中山" aria-pressed="false" hidden>中山 <small>12</small></button><button data-venue="阪神" aria-pressed="false" hidden>阪神 <small>12</small></button><button data-venue="中京" aria-pressed="false" hidden>中京 <small>12</small></button><button data-venue="シャティン" aria-pressed="false" hidden>シャティン <small>3</small></button><button data-venue="all" aria-pressed="false">全場一覧 <small>—</small></button></nav><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="馬名・騎手・レース名を検索" aria-label="馬名・騎手・レース名を検索"></label></div>
+    <p id="scheduleStatus" class="tiny-note" role="status"></p>
+    <section id="overview" hidden aria-label="全レース一覧"></section>
+    <div id="workspace" class="workspace"><aside class="race-nav"><div class="nav-heading"><strong id="venueName">開催場</strong><span>発走時刻 / レース</span></div><div id="raceList"></div><p class="nav-foot">時刻はすべて日本時間。<br>発走済み判定は予定時刻によります。</p></aside><article id="detail" tabindex="-1"><div class="loading">出馬表と分析を読み込んでいます。</div></article></div>
+    <section id="method" class="method"><p class="eyebrow" id="methodVersion">INDEPENDENT ODDS FORECAST</p><h2>何を使い、どう計算したか</h2><div class="method-grid"><div><h3>市場情報を除いた資料で再評価</h3><p id="methodInputScope">元の出馬表から、当日の条件、馬番、馬名、騎手、斤量、過去最大4走の競走成績を抽出。現在と過去のオッズ・人気、前回の評価・指名・展開文を入力から除きました。</p><p id="methodProvenance">市場オッズ・人気を使わず、馬の近走と今回の条件、騎手の観測成績を照合します。</p></div><div><h3 id="methodContextHeading">馬・騎手・起用を合わせて評価</h3><p id="weightDescription">馬の近走と今回の条件を基礎に、騎手の条件別実績、起用と乗替、過去の騎手との違いを合わせて評価します。各馬に具体的な根拠を記載しています。</p><p>勝ち切りと2・3着の評価を分け、出走馬全頭を比較して確率を算出します。騎手の依頼先は馬の期待度を示す可能性もある材料ですが、依頼・辞退の経緯は未確認です。補正の幅と確率への変換は未校正です。</p></div><div><h3>新馬・時計・進路の限界</h3><p>新馬は実戦の根拠が少ないため、各馬の評価欄に仮定を記載しています。騎手・厩舎の確認済み実績を参考にしていますが、調教・パドックは未確認で、評価の確信度は低くなります。</p><p>時計は同条件・同一レースの直接比較を優先。日別の馬場差を補正した速度指数ではありません。相手馬のその後の成績は未検証です。直線図は相対位置と進路の仮説で、着順・着差を示しません。</p></div></div><p id="riderCoverage" class="rider-coverage"></p><p id="stableCoverage" class="rider-coverage" hidden></p><details class="method-detail"><summary>計算式・騎手成績・出典・入力の検証を見る</summary><div id="modelDetails"></div><div id="jockeyTable"></div><p class="source-links"><a id="calendarLink" href="https://www.jra.go.jp/keiba/calendar2026/" target="_blank" rel="noopener">JRA 開催日程</a><a href="https://www.jra.go.jp/faq/pop03/1_17.html" target="_blank" rel="noopener">JRA 払戻金の計算方法</a><a href="https://www.jra.go.jp/kouza/yougo/w432.html" target="_blank" rel="noopener">JRA 複勝の対象着順</a><a href="https://jra.jp/keiba/baba/index.html" target="_blank" rel="noopener">JRA 馬場情報</a></p></details></section>
+  </main><footer><span id="footerEdition">RACE NOTES</span><p>独立した分析ページです。JRAの公式サービスではありません。<br>出馬表・取消・変更事項は各レースの公式リンクでご確認ください。</p><a href="#">ページ上部へ ↑</a></footer>
+  <noscript>開催日・レースの切り替えにはJavaScriptが必要です。<a href="data.json">11月14日の分析データ</a> / <a href="2026-11-15/data.json">11月15日の分析データ</a> / <a href="2026-11-21/data.json">11月21日の分析データ</a> / <a href="2026-11-22/data.json">11月22日の分析データ</a> / <a href="2026-11-23/data.json">11月23日の分析データ</a></noscript>
+</body></html>
