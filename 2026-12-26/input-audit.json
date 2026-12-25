@@ -175,20 +175,20 @@
   },
   "latestCardCheck": {
     "initialFetchedAt": "2026-12-25T10:30:53+09:00",
-    "latestFetchedAt": "2026-12-25T10:31:36+09:00",
+    "latestFetchedAt": "2026-12-25T21:41:49+09:00",
     "unchangedFacts": true,
     "racesChecked": 24,
     "inputChanges": [],
-    "changesInSourceBytes": 0,
+    "changesInSourceBytes": 24,
     "trainerRosterUnchanged": true,
     "cardHashes": {
       "nakayama": [
         "fef597df5a40774443737cef80cb5151a2e9f60a68f507c3354f9ac746685d0f",
-        "18456c621db920fdf5d9bb62f0baa1c2a80a3c17a19477e0f832054c9a0f0f69"
+        "98c038a6b2c7dfb9d5ddeda2fe6764767c9d8bc11eff3fdbead68d30b8c6a90d"
       ],
       "hanshin": [
         "1066430310c050ee9aeb476f0e462cd9a8834103960d2dab1672145970c0a918",
-        "8ac494c658aedb1dfd287f8e8561b489a22bbaa8636ee388cc353bbe9a32bde2"
+        "984055dc50a5d98f9f6b2bf339c22661a69c58b15dbd8a56ab3b287c08dbbf20"
       ]
     },
     "declared": 363,
@@ -334,7 +334,7 @@
     },
     "marketDataRead": false
   },
-  "snapshot": "12月25日 10:31（日本時間）に照合したJRA出馬表。12月20日の全36レースの確定結果までを52週成績に反映。12月26日の馬場状態と当日の出走変更は各レースの公式発表で確認できます。",
+  "snapshot": "12月25日 21:41（日本時間）にJRA出馬表を再照合。馬の基礎評価と展開・位置取りを12月6日方式で再評価。騎手・厩舎・コンビの補正と表示成績は直近52週で、12月20日までの確定結果を反映。12月26日当日の馬場状態は未確認。",
   "statisticsWindow": {
     "kind": "rolling52Weeks",
     "start": "2025-12-27",
@@ -394,7 +394,6 @@
     }
   },
   "sourcePolicy": "出馬表の許可項目と集計時点で確定済みの12月20日までの競走成績を使用。市場オッズ・人気・払戻・投票情報と予想対象日の結果は入力にない。",
-  "featureNotesSha256": "73a598bc20ad4b4f7c8ee8cc38dafc43ec87776b399ccbf7468ef8cf516ed2ab",
   "historyRecords": 940,
   "historyIssues": [],
   "counts": {
@@ -404,7 +403,7 @@
   },
   "inputHashes": {
     "input/current-trainers.json": "42da036dba291b777ab84e884d6cba6bf4dd1f2da0c72215a940b4eabd780964",
-    "input/edition-config.json": "d3ddae2df0b3611f0a4905d9e2afef53c9950af95d004e16cc88958f31d8524e",
+    "input/edition-config.json": "8a63ceac8f41005df790cc6f166d754a2ef75164ce22dde07ed091640ac488fe",
     "input/hanshin.json": "5de108bcda4d8d574c7f33a8d0ea2eaf2a1f06032c57b7dd7bfac1afba7c6a5f",
     "input/horse-demographics.json": "4b3223ca0fcb6e5ebf0e5d91a557425a1c3cd225ad45f5f61b9a65747734b958",
     "input/jockey-annual-courses.json": "21af456ce6bc432efd3e2774a6ef4bd623073041de840dac7c619df9e33c4a23",
@@ -415,11 +414,11 @@
     "input/trainer-annual.json": "426106272547c149671905d77a405d3d2ef0eabf09027308d9dcc84fab3b885b",
     "input/trainer-enriched-recent.json": "83aeac998fc9a02723f130678969a1616acf8ce4511244215f95be489b6dd4d1",
     "input/trainer-pair-52w.json": "2b6d0efda5f766a6a799d57f3ba91467869dd9c827b5c25d73b45dcaa5a916d7",
-    "scored/hanshin.json": "fd20d5c9fd1c351351748bdc3bfd0b8e9a15b1a4e6e64d962ae568d08dbc1e04",
-    "scored/nakayama.json": "2a9592db70a99ae25899d68e33aac291755b6163a48021f98823c20bdf21415f"
+    "scored/hanshin.json": "d8818ce0a3ab98e9d07ce8326159155b12a4d7239667d227b5a26a95317d7856",
+    "scored/nakayama.json": "744088a4ae99ab6bb0ab69d3c53a618ceae4c56fbad3b9b2dfe8d78745e9750e"
   },
   "outputHashes": {
-    "2026-12-26/data.json": "075a825eeb1f3c61d5b6a97f8da1470e78ed6ef07d4f51942aa6b17ff8119a2c",
+    "2026-12-26/data.json": "076d061978154a77cdccc13556d419a20efd12cb26cf62248fa6d7cb0efd9abb",
     "2026-12-26/course-data.json": "79de7183639bf1ddd839a01df0ece7d89f2ab91e1637e86468c8b941900b8871",
     "rolling-52w/2026-12-26.json": "d4f69d809df3cb310ec31491413085555a0b434d2235147d1d58fbe81965f17d",
     "pair-results.json": "5ff7f55fcdec972cb216fa21dc77e30b116c24122e12b72b307e4c445ba75460"
@@ -618,31 +617,59 @@
     },
     "targetDayGoingVerified": false
   },
-  "arithmeticVerification": {
-    "verified": true,
-    "dataSha256": "075a825eeb1f3c61d5b6a97f8da1470e78ed6ef07d4f51942aa6b17ff8119a2c",
-    "races": 24,
-    "registeredRunners": 363,
-    "historyRecords": 940,
-    "activeRunners": 363,
-    "scratches": [],
-    "positionRecords": 363,
-    "positionsWithLane": 291,
-    "slotRaceCounts": {
-      "3": 23,
-      "2": 1
+  "recalculation": {
+    "horseBaseReferenceDate": "2026-12-06",
+    "horseBaseReferenceCommit": "65108a99a3cbd23858685692437296769a8971c7",
+    "previousEditionCommit": "770b6ccd5749b9bcbda1706c475ce90efdccaa1c",
+    "latestCardCheck": {
+      "initialFetchedAt": "2026-12-25T10:30:53+09:00",
+      "latestFetchedAt": "2026-12-25T21:41:49+09:00",
+      "unchangedFacts": true,
+      "racesChecked": 24,
+      "inputChanges": [],
+      "changesInSourceBytes": 24,
+      "trainerRosterUnchanged": true,
+      "cardHashes": {
+        "nakayama": [
+          "fef597df5a40774443737cef80cb5151a2e9f60a68f507c3354f9ac746685d0f",
+          "98c038a6b2c7dfb9d5ddeda2fe6764767c9d8bc11eff3fdbead68d30b8c6a90d"
+        ],
+        "hanshin": [
+          "1066430310c050ee9aeb476f0e462cd9a8834103960d2dab1672145970c0a918",
+          "984055dc50a5d98f9f6b2bf339c22661a69c58b15dbd8a56ab3b287c08dbbf20"
+        ]
+      },
+      "declared": 363,
+      "active": 363
     },
+    "reviewHashes": {
+      "nakayama.json": "744088a4ae99ab6bb0ab69d3c53a618ceae4c56fbad3b9b2dfe8d78745e9750e",
+      "hanshin.json": "d8818ce0a3ab98e9d07ce8326159155b12a4d7239667d227b5a26a95317d7856"
+    },
+    "rollingModelInputsUnchanged": true,
+    "marketOddsRead": false,
+    "targetDayResultsRead": false
+  },
+  "arithmeticVerification": {
+    "status": "passed",
+    "date": "2026-12-26",
+    "races": 24,
     "placePartnerCombinations": 36870,
-    "returnRate": 0.8,
-    "rollingPeriod": [
-      "2025-12-27",
-      "2026-12-25"
-    ],
-    "rollingRaceCount": 3462,
-    "rollingStarts": 47602,
-    "priorDayRaceCount": 36,
-    "individualAndPairRosterCoverage": 363,
-    "archiveFilesUnchanged": 49
+    "horses": 363,
+    "baseScoresChanged": 305,
+    "winOddsChanged": 304,
+    "placeOddsChanged": 305,
+    "positionChanged": 61,
+    "dataSha256": "076d061978154a77cdccc13556d419a20efd12cb26cf62248fa6d7cb0efd9abb",
+    "archiveHorseReviewBasis": "65108a99a3cbd23858685692437296769a8971c7",
+    "forecastAdjustmentReference": "770b6ccd5749b9bcbda1706c475ce90efdccaa1c",
+    "all52WeekNumericalFactorsMatch": true,
+    "horseScoreInputVerified": true,
+    "unchangedStatsAndCourseSha256": {
+      "rolling-52w/2026-12-26.json": "d4f69d809df3cb310ec31491413085555a0b434d2235147d1d58fbe81965f17d",
+      "pair-results.json": "5ff7f55fcdec972cb216fa21dc77e30b116c24122e12b72b307e4c445ba75460",
+      "2026-12-26/course-data.json": "79de7183639bf1ddd839a01df0ece7d89f2ab91e1637e86468c8b941900b8871"
+    }
   },
   "displayVerification": {
     "passed": true,
