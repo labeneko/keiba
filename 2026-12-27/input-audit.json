@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-27",
+  "declarations": {
+    "races": [
+      {
+        "venue": "nakayama",
+        "race": 1,
+        "horses": 16,
+        "historyRecords": 31,
+        "rawSha256": "dd0c490ea979ff719d34dd1171ce7a05c13e24e4699dbec7e79f44ee58be07e2"
+      },
+      {
+        "venue": "nakayama",
+        "race": 2,
+        "horses": 16,
+        "historyRecords": 37,
+        "rawSha256": "00a7be4fb5fece59305adc503c64cfa1d3d8af1a762028b3b849209c9ad74f8b"
+      },
+      {
+        "venue": "nakayama",
+        "race": 3,
+        "horses": 16,
+        "historyRecords": 27,
+        "rawSha256": "2f55453b06a9e1745d4b902701a7926f252e45d09f1d78deac191f015ff772c8"
+      },
+      {
+        "venue": "nakayama",
+        "race": 4,
+        "horses": 16,
+        "historyRecords": 51,
+        "rawSha256": "1a38b10ecd3b94f9af980c1fbba0d354a75107475bd4015c12446209fd5f74b5"
+      },
+      {
+        "venue": "nakayama",
+        "race": 5,
+        "horses": 15,
+        "historyRecords": 0,
+        "rawSha256": "be3929af4b0d06237d703cfd21e734ed3311130851141d18170bf4f52b6a2e79"
+      },
+      {
+        "venue": "nakayama",
+        "race": 6,
+        "horses": 14,
+        "historyRecords": 0,
+        "rawSha256": "af722ad9e7f0be90913527e9260f8ca8add945a5ab613abfa190d19749a4edf9"
+      },
+      {
+        "venue": "nakayama",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 63,
+        "rawSha256": "52abeffe217f21f29626c30767461d93bdf2f20da6ff4b637e19658458f139e7"
+      },
+      {
+        "venue": "nakayama",
+        "race": 8,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "b9373f9e35b33df85316f858c55827e539ae69441d91d9dbf92ffa285bd27817"
+      },
+      {
+        "venue": "nakayama",
+        "race": 9,
+        "horses": 14,
+        "historyRecords": 56,
+        "rawSha256": "582f7004df536a0fbbe0b041c87c1427f61dfe210b12571042f39fb3abcdc6d4"
+      },
+      {
+        "venue": "nakayama",
+        "race": 10,
+        "horses": 13,
+        "historyRecords": 51,
+        "rawSha256": "107371848ca192bebbca699b2b8ba9ab684a81b89afc8beb1c14b5163ed51afd"
+      },
+      {
+        "venue": "nakayama",
+        "race": 11,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "fb7176388a3fea2d2a8c1691a7fccf69a076f23da69677d78b50b2782612725e"
+      },
+      {
+        "venue": "nakayama",
+        "race": 12,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "a8940370b7d5b80ffbf2adb615f77e75a0ad06eff1b5cf1aa6d1e982118662ee"
+      },
+      {
+        "venue": "hanshin",
+        "race": 1,
+        "horses": 16,
+        "historyRecords": 37,
+        "rawSha256": "bd57f8573ee2cd346bc0baa7b50a0e1e9f6c41c5f69f916d8681b8ffbd81d9cd"
+      },
+      {
+        "venue": "hanshin",
+        "race": 2,
+        "horses": 11,
+        "historyRecords": 23,
+        "rawSha256": "32cb04c847d0781b521eb80bf56d2e9b809580e956bd81c5aec4c74d974a5f53"
+      },
+      {
+        "venue": "hanshin",
+        "race": 3,
+        "horses": 15,
+        "historyRecords": 28,
+        "rawSha256": "b3eb4ca0c9be5c92030c849b406c06f5cfeed2a73041a82469524066a1ff0e9c"
+      },
+      {
+        "venue": "hanshin",
+        "race": 4,
+        "horses": 11,
+        "historyRecords": 0,
+        "rawSha256": "d64d8099c8cfe80a3ad0164d8f4236bb2e54cdb82bf3b57e8ba7435eb92c4004"
+      },
+      {
+        "venue": "hanshin",
+        "race": 5,
+        "horses": 11,
+        "historyRecords": 44,
+        "rawSha256": "b99c80472757b16151cc3422c597db57ccbd3ea91053c1abc37b93b1a604b247"
+      },
+      {
+        "venue": "hanshin",
+        "race": 6,
+        "horses": 18,
+        "historyRecords": 0,
+        "rawSha256": "7474b173981900f0810e32a7cab22bc360ee6b3c34d1730e83ff5c32676d192b"
+      },
+      {
+        "venue": "hanshin",
+        "race": 7,
+        "horses": 16,
+        "historyRecords": 64,
+        "rawSha256": "c9d1022430080fbf473c3bdaaaea9e1a956823a6286c9fdda031adffe7595829"
+      },
+      {
+        "venue": "hanshin",
+        "race": 8,
+        "horses": 10,
+        "historyRecords": 40,
+        "rawSha256": "181528d00a5538bc259f9868f2e62499c42a03d05dd26b2f7287f75bb38a141d"
+      },
+      {
+        "venue": "hanshin",
+        "race": 9,
+        "horses": 14,
+        "historyRecords": 56,
+        "rawSha256": "a59b0dadcd224cc686ab220eee8901a428589cf3ce9bcc87a4fd421b7db5f272"
+      },
+      {
+        "venue": "hanshin",
+        "race": 10,
+        "horses": 12,
+        "historyRecords": 48,
+        "rawSha256": "498916e4b5dff6f6848c75d6a5e7ec254079316c4bcfe8f7c73a159bf6724ec6"
+      },
+      {
+        "venue": "hanshin",
+        "race": 11,
+        "horses": 15,
+        "historyRecords": 60,
+        "rawSha256": "3743dc7e8919f007157102f4778fc909b0040c929fb1ac7fcb4c7d2d2d1773e1"
+      },
+      {
+        "venue": "hanshin",
+        "race": 12,
+        "horses": 12,
+        "historyRecords": 48,
+        "rawSha256": "a949ba552960d051379c0ca392d5cd225438d1ec8aa4f217f84e333497a0ec38"
+      }
+    ],
+    "sourcePolicy": "DOM allowlist; odds and current/past popularity nodes never read; 12/27 results not fetched"
+  },
+  "latestCardCheck": {
+    "initialFetchedAt": "2026-12-26T10:30:27+09:00",
+    "latestFetchedAt": "2026-12-26T10:35:33+09:00",
+    "unchangedFacts": true,
+    "racesChecked": 24,
+    "inputChanges": [],
+    "changesInSourceBytes": 1,
+    "trainerRosterUnchanged": true,
+    "cardHashes": {
+      "nakayama": [
+        "6d3c985240d66b2955fcbeada2db89cc61f2fe0e9fca5454ffdf1871b7fa670d",
+        "6eb66495975dd5bfd92c4153cc84aa3f1905b1cd9b625249cdf7e61499b27f20"
+      ],
+      "hanshin": [
+        "90b5fe0612dd30a14c75d1574713b77fb7a0e1df9dba1fdda8b9cc071e992125",
+        "4131156d70a6c2a7df36fd2ccc41a9d964fafbb553547fbd5e22551ae09df660"
+      ]
+    },
+    "declared": 345,
+    "active": 345
+  },
+  "resultsSources": [
+    "https://www.jra.go.jp/datafile/seiseki/report/2025.html",
+    "https://www.jra.go.jp/datafile/seiseki/report/2026.html"
+  ],
+  "resultsVerification": {
+    "coverageStatus": "partialLatestDay",
+    "fullDayCoverage": {
+      "2026-12-19": {
+        "coverageStatus": "complete",
+        "cutoffIsPartial": false,
+        "fullDay": true,
+        "latestDay": {
+          "date": "2026-12-19",
+          "checkedAt": "2026-12-25T10:30:38+09:00",
+          "confirmedResults": 36,
+          "scheduledResults": 36,
+          "confirmedByVenue": {
+            "nakayama": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "chukyo": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "hanshin": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          "pending": []
+        }
+      },
+      "2026-12-20": {
+        "coverageStatus": "complete",
+        "cutoffIsPartial": false,
+        "fullDay": true,
+        "latestDay": {
+          "date": "2026-12-20",
+          "checkedAt": "2026-12-25T10:30:39+09:00",
+          "confirmedResults": 36,
+          "scheduledResults": 36,
+          "confirmedByVenue": {
+            "nakayama": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "chukyo": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "hanshin": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          "pending": []
+        }
+      }
+    },
+    "races": 3441,
+    "starts": 47303,
+    "recentModel": {
+      "start": "2026-11-29",
+      "end": "2026-12-26",
+      "lastRaceDate": "2026-12-26",
+      "races": 255,
+      "starts": 3539
+    },
+    "inputHashes": {
+      "cached-results.json": "4428994e1f8f3fc85491e89f76ffbf37b8f56ad56fa50350abcd976f9b5b44e2",
+      "parsed-results.json": "498b68ae75ee0b3134e0e6f9b98ad72e1122966e302353544e2c2dee24cee341",
+      "2026-12-06-results-clean.json": "5f861fdb5c844ecc555ee1a254d59e5d4fb30d25546adf41b76fca81c34be4ee",
+      "2026-12-12-results-clean.json": "503cc8312374e37324bed25f13da8d255ffdfd56201c90e7e2975aa8b17cb5c7",
+      "2026-12-13-results-clean.json": "9ace77f5425d875f7e8becfc5d60340170019f0fe688d20974b1830ed4262722",
+      "2026-12-19-results-clean.json": "1db60d6fbf024e588d7209b1437fd15f29cafa06749cf6c795e93f17054491e1",
+      "2026-12-20-results-clean.json": "9128086e52c314104b65db6cf4cc847b42936c7a2640d5890c1f6cc1e000abfe",
+      "2026-12-26-latest-results-clean.json": "056807c737aa637aa40cc495c246cb2a01b85316294a34924ff4e2420552b84c"
+    },
+    "marketDataRead": false
+  },
+  "snapshot": "12月26日 10:35（日本時間）に照合したJRA出馬表。12月26日 10:36（日本時間）時点で確定した同日の3/24レースを52週成績に反映。馬の基礎評価と展開・位置取りは12月6日方式。12月27日当日の馬場状態は未確認。",
+  "statisticsWindow": {
+    "kind": "rolling52Weeks",
+    "start": "2025-12-28",
+    "end": "2026-12-26",
+    "latestHeldAt": "2026-12-26",
+    "coverageStatus": "partialLatestDay",
+    "latestDay": {
+      "date": "2026-12-26",
+      "checkedAt": "2026-12-26T10:36:00+09:00",
+      "confirmedResults": 3,
+      "scheduledResults": 24,
+      "confirmedByVenue": {
+        "nakayama": [
+          1
+        ],
+        "hanshin": [
+          1,
+          2
+        ]
+      },
+      "pending": [
+        "hanshin-3: result link/time pending",
+        "hanshin-4: result link/time pending",
+        "hanshin-5: result link/time pending",
+        "hanshin-6: result link/time pending",
+        "hanshin-7: result link/time pending",
+        "hanshin-8: result link/time pending",
+        "hanshin-9: result link/time pending",
+        "hanshin-10: result link/time pending",
+        "hanshin-11: result link/time pending",
+        "hanshin-12: result link/time pending",
+        "nakayama-2: result link/time pending",
+        "nakayama-3: result link/time pending",
+        "nakayama-4: result link/time pending",
+        "nakayama-5: result link/time pending",
+        "nakayama-6: result link/time pending",
+        "nakayama-7: result link/time pending",
+        "nakayama-8: result link/time pending",
+        "nakayama-9: result link/time pending",
+        "nakayama-10: result link/time pending",
+        "nakayama-11: result link/time pending",
+        "nakayama-12: result link/time pending"
+      ]
+    }
+  },
+  "sourcePolicy": "公式出馬表の許可項目と、集計時点で確定していた競走成績を使用。市場オッズ・人気・払戻・投票情報と予想対象日の結果は入力にない。",
+  "horseReviewReference": {
+    "date": "2026-12-06",
+    "commit": "65108a99a3cbd23858685692437296769a8971c7"
+  },
+  "historyRecords": 956,
+  "historyIssues": [],
+  "counts": {
+    "races": 24,
+    "declared": 345,
+    "active": 345
+  },
+  "inputHashes": {
+    "input/current-trainers.json": "5afe30d0050012f36831e770cd9751ec15e3224bb0bdc0924382bda5321e7086",
+    "input/edition-config.json": "f6fdebf2d2730388b596f821cef602715cc40b47568f1f1e165cd8d2606a4411",
+    "input/hanshin.json": "d303649b61c0f63c871cc0b0794f04ee7165e6373ee801d0433723bd8ba06746",
+    "input/horse-demographics.json": "6c544b86cd0c1696ff476568305e37e7b4e62746752c274c35e61483d66bfcb9",
+    "input/jockey-annual-courses.json": "7535478847fd9e2022e36cff7363e7e2478baeeeaee0b14a4f630963ce1f609a",
+    "input/jockey-annual.json": "24fd53904bd267f36304dfa733f80089836628e432a1f7abf2bd93e6030638dd",
+    "input/jockey-history.json": "4d5f97cc1ff51fc6d89e1ca9c2bf3f79a6ad9ab0415fa8c097915d47ff337b3a",
+    "input/jockey-recent.json": "e89b9210af513b7b27864159bf978e2a9b2e9d5e79f91bd22ef0e984e9604b0f",
+    "input/nakayama.json": "778f69e6ccd4201c0429cfb577858e05fb1897606fa2dd396a2b627168f3ecd3",
+    "input/trainer-annual.json": "cff0ca9b03f2c2a9ecea755e21c2d103487d4a237d0ccf7e335667e747d7ad1f",
+    "input/trainer-enriched-recent.json": "7fabf47cc8e46359b641f52129a7dcc23e32202668787c3060691187c9df4b58",
+    "input/trainer-pair-52w.json": "761fedfd14abba9ebd9079e3a895ada1a9d4857a0aab994556ed84631a12bf64",
+    "scored/hanshin.json": "4858ffdda71223e8db21a2f0c3145113a105941847a0342c59aa732ae41eed65",
+    "scored/nakayama.json": "fc800f7800208ae96a253df9bb446f42035ab8210abe589a600e3d6f32f1e71f"
+  },
+  "outputHashes": {
+    "2026-12-27/data.json": "d13783191e027d254f727ee4541c7407bdc614c292f8b79eaba50ff79bc8eaac",
+    "2026-12-27/course-data.json": "50a6bb29a70d514f12b3009bc1755f16c53e167ccfb7cda5d50616e8236b6ded",
+    "rolling-52w/2026-12-27.json": "6eaa7878d5767e2a5c936cdb543c9b64dc05c740227c5c96b5f2c59c37337803",
+    "pair-results.json": "6270dd79a3137705ed10b3e36f231f6e999e73ac848babbbc41d9b2361f542fd"
+  },
+  "modelHashes": {
+    "assemble-edition.py": "17bcd2bb633a13fb0437346e5ff16813d8dacf566e6ba71eb04c2eaafa908170",
+    "jockey_model.py": "daddc77962c3e951efb10cbf13b8ac6930f25ae13ad95db3a1a2173944503249",
+    "contextual_rider.py": "e3af556b8d789a80171d5c4ae6bdb27a4ac77e45a88770be8da6131ca438efa8",
+    "stable_model.py": "54cbd035e07d9c777601a49a258dbe29c5bb6a95766ba8b80dd81cc2b5aa6f3b",
+    "straight_model.py": "9dbfbed9f244f88b25a2c1332e99aa80a8278314d5813e6ebaf1bb4ccc8548af",
+    "odds_forecast.py": "4cc9ae75b5c0de33bed40b9432c2ec08fe51d00365d995467f8e8a6e83098c02"
+  },
+  "jraWindow": {
+    "start": "2025-12-28",
+    "end": "2026-12-26",
+    "races": 3441,
+    "starts": 47303,
+    "coverageStatus": "partialLatestDay",
+    "latestDay": {
+      "date": "2026-12-26",
+      "checkedAt": "2026-12-26T10:36:00+09:00",
+      "confirmedResults": 3,
+      "scheduledResults": 24,
+      "confirmedByVenue": {
+        "nakayama": [
+          1
+        ],
+        "hanshin": [
+          1,
+          2
+        ]
+      },
+      "pending": [
+        "hanshin-3: result link/time pending",
+        "hanshin-4: result link/time pending",
+        "hanshin-5: result link/time pending",
+        "hanshin-6: result link/time pending",
+        "hanshin-7: result link/time pending",
+        "hanshin-8: result link/time pending",
+        "hanshin-9: result link/time pending",
+        "hanshin-10: result link/time pending",
+        "hanshin-11: result link/time pending",
+        "hanshin-12: result link/time pending",
+        "nakayama-2: result link/time pending",
+        "nakayama-3: result link/time pending",
+        "nakayama-4: result link/time pending",
+        "nakayama-5: result link/time pending",
+        "nakayama-6: result link/time pending",
+        "nakayama-7: result link/time pending",
+        "nakayama-8: result link/time pending",
+        "nakayama-9: result link/time pending",
+        "nakayama-10: result link/time pending",
+        "nakayama-11: result link/time pending",
+        "nakayama-12: result link/time pending"
+      ]
+    }
+  },
+  "courseVerification": {
+    "passed": true,
+    "checkedRaces": 24,
+    "checkedHorses": 345,
+    "checkedWithdrawals": 0,
+    "checkedMarkerHorses": 272,
+    "checkedUnplacedHorses": 73,
+    "rails": {
+      "nakayama": "A",
+      "hanshin": "B"
+    },
+    "hanshinJumpDirtFinish": true,
+    "courseSha256": "50a6bb29a70d514f12b3009bc1755f16c53e167ccfb7cda5d50616e8236b6ded"
+  },
+  "courseSources": {
+    "checkedAt": "2026-12-26T10:32:00+09:00",
+    "programDifferences": [],
+    "rails": {
+      "中山": "A",
+      "阪神": "B"
+    },
+    "sourceSnapshot": {
+      "checkedAt": "2026-12-26T10:31:39+09:00",
+      "date": "2026-12-27",
+      "sources": {
+        "calendar": {
+          "url": "https://www.jra.go.jp/keiba/calendar2026/2026/12/1227.html",
+          "sha256": "d30e77c17eab6ddec64b32446bc5406fd8ac6ed58e719f1067271852c49a871f"
+        },
+        "nakayama-rails": {
+          "url": "https://www.jra.go.jp/keiba/baba/overview/2026_5_nakayama.html",
+          "sha256": "37768b27a992b52f110097b097e5c2f25de6ac31bf06fc7797a75ab3dc9284c0"
+        },
+        "hanshin-rails": {
+          "url": "https://www.jra.go.jp/keiba/baba/overview/2026_5_hanshin.html",
+          "sha256": "596f3d665a33631697572f5d8cf0c3ad2ea334cb7a562878c3b3c332755d28b9"
+        },
+        "nakayama-notice": {
+          "url": "https://www.jra.go.jp/keiba/baba/index.html",
+          "sha256": "7d21e81ed3a006337371d59ab4ed2eb8eaba4d894101540f9dbcc9e17bb8c918"
+        },
+        "hanshin-notice": {
+          "url": "https://www.jra.go.jp/keiba/baba/index2.html",
+          "sha256": "74991e5328301ab57ae5f020ce7acc79bdd7a52b51e790203d29f582e8ef8fe3"
+        },
+        "nakayama-map": {
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/course/img/pic_course_heimenzu.gif",
+          "sha256": "f53f65245716d44a8494dbf1ad8c9e94d0c8b1faf52cd4ce4d28cc44541f1be2"
+        },
+        "hanshin-map": {
+          "url": "https://www.jra.go.jp/facilities/race/hanshin/course/img/pic_course_heimenzu.gif",
+          "sha256": "1c2db45c8f10246e3feb7caf8770e240cc6ae0a593c0f9c5a01e72765652505a"
+        },
+        "nakayama-description": {
+          "url": "https://www.jra.go.jp/facilities/race/nakayama/course/",
+          "sha256": "616cd5ee81c886dba6b9a0eeaef1394cc8a070a07a647e4d6478ecf14f3c1dd3"
+        },
+        "hanshin-description": {
+          "url": "https://www.jra.go.jp/facilities/race/hanshin/course/",
+          "sha256": "a786f0c0459278b2a42c0f68282b000bb2e67769cdd4b625193a8474f75b84ce"
+        }
+      },
+      "railRows": {
+        "nakayama": [
+          "第5回中山 全8日",
+          "A",
+          "（内）1,667.1 メートル （外）1,839.7 メートル",
+          "310.0 メートル",
+          "20から32 メートル",
+          "内柵を最内に設置"
+        ],
+        "hanshin": [
+          "第5回阪神 後2日",
+          "B",
+          "（内）1,713.2 メートル （外）2,113.2 メートル",
+          "（内）359.1 メートル （外）476.3 メートル",
+          "20から25 メートル",
+          "Aコースから直線部3メートル、 曲線部4メートル外に内柵を設置"
+        ]
+      },
+      "notices": {
+        "nakayama": {
+          "meeting": "第5回中山競馬第7日 （2026年12月26日（土曜））",
+          "observation": "馬場状態 （12月25日（金曜）正午現在）",
+          "observedAt": "2026-12-25T12:00:00+09:00",
+          "rail": "使用コース A コース（内柵を最内に設置）",
+          "turfNote": "コース全体の内側に傷みがあります。特に、3コーナーから正面直線の内側は傷みが目立ちます。",
+          "turf": "重",
+          "dirt": "不良"
+        },
+        "hanshin": {
+          "meeting": "第5回阪神競馬第7日 （2026年12月26日（土曜））",
+          "observation": "馬場状態 （12月25日（金曜）正午現在）",
+          "observedAt": "2026-12-25T12:00:00+09:00",
+          "rail": "使用コース B コース（Aコースから直線部3メートル、曲線部4メートル外に内柵を設置）",
+          "turfNote": "今週からBコースを使用します。向正面直線および正面直線の内柵沿いに傷みがあります。",
+          "turf": "稍重",
+          "dirt": "重"
+        }
+      }
+    },
+    "targetDayGoingVerified": false
+  },
+  "arithmeticVerification": {
+    "verified": true,
+    "dataSha256": "d13783191e027d254f727ee4541c7407bdc614c292f8b79eaba50ff79bc8eaac",
+    "races": 24,
+    "registeredRunners": 345,
+    "historyRecords": 956,
+    "activeRunners": 345,
+    "scratches": [],
+    "positionRecords": 345,
+    "positionsWithLane": 272,
+    "slotRaceCounts": {
+      "3": 24
+    },
+    "placePartnerCombinations": 30642,
+    "returnRate": 0.8,
+    "rollingPeriod": [
+      "2025-12-28",
+      "2026-12-26"
+    ],
+    "rollingRaceCount": 3441,
+    "rollingStarts": 47303,
+    "priorDayRaceCount": 3,
+    "individualAndPairRosterCoverage": 345,
+    "archiveFilesUnchanged": 53
+  },
+  "displayVerification": {
+    "passed": true,
+    "rowCount": 345,
+    "pairCount": 345,
+    "trackCount": 345,
+    "scratchCount": 0,
+    "nextRaceChecks": 24,
+    "previousHongKongRetained": true
+  },
+  "rollingVerification": {
+    "status": "passed",
+    "date": "2026-12-27",
+    "window": [
+      "2025-12-28",
+      "2026-12-26"
+    ],
+    "races": 3441,
+    "starts": 47303,
+    "jockeys": 196,
+    "trainers": 237,
+    "targetPairs": 316,
+    "targetHorseConditionPartitions": 173,
+    "latestDay": {
+      "date": "2026-12-26",
+      "checkedAt": "2026-12-26T10:36:00+09:00",
+      "confirmedResults": 3,
+      "scheduledResults": 24,
+      "confirmedByVenue": {
+        "nakayama": [
+          1
+        ],
+        "hanshin": [
+          1,
+          2
+        ]
+      },
+      "pending": [
+        "hanshin-3: result link/time pending",
+        "hanshin-4: result link/time pending",
+        "hanshin-5: result link/time pending",
+        "hanshin-6: result link/time pending",
+        "hanshin-7: result link/time pending",
+        "hanshin-8: result link/time pending",
+        "hanshin-9: result link/time pending",
+        "hanshin-10: result link/time pending",
+        "hanshin-11: result link/time pending",
+        "hanshin-12: result link/time pending",
+        "nakayama-2: result link/time pending",
+        "nakayama-3: result link/time pending",
+        "nakayama-4: result link/time pending",
+        "nakayama-5: result link/time pending",
+        "nakayama-6: result link/time pending",
+        "nakayama-7: result link/time pending",
+        "nakayama-8: result link/time pending",
+        "nakayama-9: result link/time pending",
+        "nakayama-10: result link/time pending",
+        "nakayama-11: result link/time pending",
+        "nakayama-12: result link/time pending"
+      ]
+    },
+    "pairModelSha256": "761fedfd14abba9ebd9079e3a895ada1a9d4857a0aab994556ed84631a12bf64"
+  }
+}

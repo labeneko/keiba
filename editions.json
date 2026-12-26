@@ -105,6 +105,14 @@
       "coursePath": "2026-12-26/course-data.json",
       "lastStartAt": "2026-12-26T16:25:00+09:00",
       "revision": "independent-odds-v7-20261226-dec06-horse-review"
+    },
+    {
+      "date": "2026-12-27",
+      "dataPath": "2026-12-27/data.json",
+      "auditPath": "2026-12-27/input-audit.json",
+      "coursePath": "2026-12-27/course-data.json",
+      "lastStartAt": "2026-12-27T16:25:00+09:00",
+      "revision": "independent-odds-v7-20261227"
     }
   ]
 }
